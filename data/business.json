@@ -463,7 +463,14 @@
     "ex": "Let me check and [get back to you].",
     "exKo": "확인해 보고 다시 연락드릴게요.",
     "tag": "business",
-    "lv": 1
+    "lv": 1,
+    "group": "get",
+    "nuance": "back to(돌아감) → \"다시 연락하다\"",
+    "trap": [
+      "get over",
+      "get along",
+      "get by"
+    ]
   },
   {
     "id": "b041",
@@ -1728,6 +1735,270 @@
       "to be on the safe side",
       "by any chance",
       "do you happen to"
+    ]
+  },
+  {
+    "id": "b143",
+    "en": "ultimately",
+    "alt": [],
+    "ko": "궁극적으로, 최종적으로",
+    "ex": "[Ultimately], it's your decision.",
+    "exKo": "최종적으로는 네가 결정할 일이야.",
+    "tag": "business",
+    "lv": 2,
+    "group": "eventually",
+    "nuance": "\"최종적으로·근본적으로\" 격식",
+    "trap": [
+      "at last",
+      "sooner or later",
+      "eventually"
+    ]
+  },
+  {
+    "id": "b144",
+    "en": "however",
+    "alt": [],
+    "ko": "하지만, 그러나 (격식)",
+    "ex": "Sales rose. [However], profits fell.",
+    "exKo": "매출은 늘었다. 그러나 이익은 줄었다.",
+    "tag": "business",
+    "lv": 1,
+    "group": "though",
+    "nuance": "격식. 문장 앞에서 쉼표와 함께",
+    "trap": [
+      "although",
+      "even though",
+      "despite"
+    ]
+  },
+  {
+    "id": "b145",
+    "en": "that said",
+    "alt": [
+      "having said that",
+      "even so"
+    ],
+    "ko": "그렇긴 하지만",
+    "ex": "The plan is risky. [That said], it's our best option.",
+    "exKo": "계획이 위험하긴 해. 그렇긴 하지만 최선의 선택이야.",
+    "tag": "business",
+    "lv": 2,
+    "group": "though",
+    "nuance": "앞말을 인정한 뒤 반론. 회의에서 자주",
+    "trap": [
+      "although",
+      "despite",
+      "even though"
+    ]
+  },
+  {
+    "id": "b146",
+    "en": "make the call",
+    "alt": [
+      "make a call"
+    ],
+    "ko": "(최종) 결정을 내리다",
+    "ex": "The manager will [make the call] tomorrow.",
+    "exKo": "팀장님이 내일 결정을 내리실 거예요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "call",
+    "nuance": "결정: \"최종 결정을 내리다\"",
+    "trap": [
+      "call it a day",
+      "call off",
+      "call out"
+    ]
+  },
+  {
+    "id": "b147",
+    "en": "tough call",
+    "alt": [
+      "hard call",
+      "difficult call"
+    ],
+    "ko": "어려운 결정",
+    "ex": "Choosing between the two offers was a [tough call].",
+    "exKo": "두 제안 중에 고르는 건 어려운 결정이었어요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "call",
+    "nuance": "결정: \"고르기 어려운 결정\"",
+    "trap": [
+      "close call",
+      "good call",
+      "wake-up call"
+    ]
+  },
+  {
+    "id": "b148",
+    "en": "judgment call",
+    "alt": [
+      "judgement call"
+    ],
+    "ko": "(정답 없이) 판단에 맡길 문제",
+    "ex": "Whether to cancel the event is a [judgment call].",
+    "exKo": "행사를 취소할지는 판단에 맡길 문제예요.",
+    "tag": "business",
+    "lv": 3,
+    "group": "call",
+    "nuance": "결정: 정답 없는 \"판단의 문제\"",
+    "trap": [
+      "close call",
+      "wake-up call",
+      "good call"
+    ]
+  },
+  {
+    "id": "b149",
+    "en": "call the shots",
+    "alt": [
+      "calls the shots"
+    ],
+    "ko": "결정권을 쥐다, 좌지우지하다",
+    "ex": "She [calls the shots] on this project.",
+    "exKo": "이 프로젝트는 그녀가 결정권을 쥐고 있어요.",
+    "tag": "business",
+    "lv": 3,
+    "group": "call",
+    "nuance": "결정: \"결정권을 쥐다\"",
+    "trap": [
+      "call it a day",
+      "call for",
+      "call in sick"
+    ]
+  },
+  {
+    "id": "b150",
+    "en": "call in sick",
+    "alt": [
+      "called in sick"
+    ],
+    "ko": "아파서 결근 연락을 하다",
+    "ex": "I had a fever, so I [called in sick].",
+    "exKo": "열이 나서 결근한다고 연락했어요.",
+    "tag": "business",
+    "lv": 1,
+    "group": "call",
+    "nuance": "회사: \"병가 연락\"",
+    "trap": [
+      "call it quits",
+      "call off",
+      "call out"
+    ]
+  },
+  {
+    "id": "b151",
+    "en": "on call",
+    "alt": [],
+    "ko": "호출 대기 근무 중인",
+    "ex": "The doctor is [on call] tonight.",
+    "exKo": "그 의사는 오늘 밤 호출 대기 근무예요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "call",
+    "nuance": "\"대기 근무 중\"",
+    "trap": [
+      "close call",
+      "uncalled-for",
+      "good call"
+    ]
+  },
+  {
+    "id": "b152",
+    "en": "put together",
+    "alt": [
+      "putting together"
+    ],
+    "ko": "(자료를 모아) 만들다, 준비하다",
+    "ex": "Can you [put together] a short report by Friday?",
+    "exKo": "금요일까지 짧은 보고서 하나 준비해 줄래요?",
+    "tag": "business",
+    "lv": 2,
+    "group": "put",
+    "nuance": "together(모음) → \"모아서 만들다\"",
+    "trap": [
+      "put off",
+      "put out",
+      "put on"
+    ]
+  },
+  {
+    "id": "b153",
+    "en": "put forward",
+    "alt": [
+      "propose"
+    ],
+    "ko": "(안·의견을) 내놓다, 제안하다",
+    "ex": "She [put forward] a new proposal at the meeting.",
+    "exKo": "그녀는 회의에서 새 제안을 내놓았다.",
+    "tag": "business",
+    "lv": 3,
+    "group": "put",
+    "nuance": "forward(앞으로) → \"제안을 내놓다\"",
+    "trap": [
+      "put off",
+      "put on",
+      "put up with"
+    ]
+  },
+  {
+    "id": "b154",
+    "en": "take over",
+    "alt": [
+      "took over"
+    ],
+    "ko": "인수하다, (일을) 넘겨받다",
+    "ex": "A big company [took over] the startup.",
+    "exKo": "대기업이 그 스타트업을 인수했다.",
+    "tag": "business",
+    "lv": 2,
+    "group": "take",
+    "nuance": "over(넘어옴) → \"넘겨받다, 인수하다\"",
+    "trap": [
+      "take after",
+      "take off",
+      "take up"
+    ]
+  },
+  {
+    "id": "b155",
+    "en": "take on",
+    "alt": [
+      "took on"
+    ],
+    "ko": "(일·책임을) 떠맡다",
+    "ex": "I can't [take on] any more projects right now.",
+    "exKo": "지금은 프로젝트를 더 맡을 수가 없어요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "take",
+    "nuance": "on(얹음) → \"떠맡다\"",
+    "trap": [
+      "take off",
+      "take after",
+      "take down"
+    ]
+  },
+  {
+    "id": "b156",
+    "en": "turn in",
+    "alt": [
+      "turned in",
+      "hand in",
+      "submit"
+    ],
+    "ko": "제출하다",
+    "ex": "Please [turn in] your reports by Monday.",
+    "exKo": "월요일까지 보고서를 제출해 주세요.",
+    "tag": "business",
+    "lv": 1,
+    "group": "turn",
+    "nuance": "in(안으로 넣음) → \"제출하다\"",
+    "trap": [
+      "turn up",
+      "turn out",
+      "turn down"
     ]
   }
 ]

@@ -176,7 +176,14 @@
     "ex": "It's almost nine. Let's [call it a day].",
     "exKo": "벌써 9시 다 됐네. 오늘은 여기까지 하자.",
     "tag": "conversation",
-    "lv": 1
+    "lv": 1,
+    "group": "call",
+    "nuance": "끝내기: \"오늘 (일은) 여기까지\"",
+    "trap": [
+      "call off",
+      "call out",
+      "call for"
+    ]
   },
   {
     "id": "d016",
@@ -674,7 +681,14 @@
     "ex": "It [turned out] to be a mistake.",
     "exKo": "알고 보니 실수였어.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "turn",
+    "nuance": "out(드러남) → \"~로 밝혀지다\"",
+    "trap": [
+      "turn up",
+      "turn down",
+      "turn in"
+    ]
   },
   {
     "id": "d060",
@@ -686,7 +700,14 @@
     "ex": "We [ended up] staying home.",
     "exKo": "결국 집에 있었어.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "eventually",
+    "nuance": "의도와 다르게 \"결국 ~하게 되다\" + -ing",
+    "trap": [
+      "eventually",
+      "finally",
+      "in the end"
+    ]
   },
   {
     "id": "d061",
@@ -696,7 +717,14 @@
     "ex": "Can you [come up with] a better idea?",
     "exKo": "더 좋은 아이디어 생각해 낼 수 있어?",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "come",
+    "nuance": "up with(떠올려 가져옴) → \"생각해 내다\"",
+    "trap": [
+      "come up",
+      "come down with",
+      "come through"
+    ]
   },
   {
     "id": "d062",
@@ -716,7 +744,14 @@
     "ex": "I can't [get over] the breakup.",
     "exKo": "이별을 극복하기 힘들어.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "get",
+    "nuance": "over(넘어감) → \"극복하다\"",
+    "trap": [
+      "get along",
+      "get by",
+      "get back to"
+    ]
   },
   {
     "id": "d064",
@@ -726,7 +761,14 @@
     "ex": "We'll [get through] this together.",
     "exKo": "같이 이겨 내자.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "get",
+    "nuance": "through(통과) → \"끝까지 견뎌 내다\"",
+    "trap": [
+      "get by",
+      "get along",
+      "get back to"
+    ]
   },
   {
     "id": "d065",
@@ -736,7 +778,14 @@
     "ex": "I can't [put up with] that noise.",
     "exKo": "저 소음 못 참겠어.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "put",
+    "nuance": "up with → \"참고 견디다\"",
+    "trap": [
+      "put off",
+      "put out",
+      "put together"
+    ]
   },
   {
     "id": "d066",
@@ -2244,6 +2293,802 @@
       "by any chance",
       "in the event that",
       "do you happen to"
+    ]
+  },
+  {
+    "id": "d188",
+    "en": "eventually",
+    "alt": [],
+    "ko": "(오래 걸려서) 결국, 마침내",
+    "ex": "It took a while, but [eventually] we found the problem.",
+    "exKo": "시간은 좀 걸렸지만 결국 문제를 찾았어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "eventually",
+    "nuance": "시간이 \"오래 걸린 끝에\" 결국",
+    "trap": [
+      "after all",
+      "sooner or later",
+      "anyway"
+    ]
+  },
+  {
+    "id": "d189",
+    "en": "finally",
+    "alt": [],
+    "ko": "드디어, 마침내",
+    "ex": "The package [finally] arrived after two weeks.",
+    "exKo": "2주 만에 드디어 택배가 왔어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "eventually",
+    "nuance": "기다리던 일이 \"드디어\"",
+    "trap": [
+      "after all",
+      "sooner or later",
+      "even so"
+    ]
+  },
+  {
+    "id": "d190",
+    "en": "at last",
+    "alt": [],
+    "ko": "드디어! (기다렸던 감탄)",
+    "ex": "[At last]! I've been waiting all day.",
+    "exKo": "드디어! 하루 종일 기다렸어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "eventually",
+    "nuance": "\"드디어!\" 감탄. 문장 맨 앞이나 단독으로",
+    "trap": [
+      "eventually",
+      "after all",
+      "in the end"
+    ]
+  },
+  {
+    "id": "d191",
+    "en": "in the end",
+    "alt": [],
+    "ko": "(여러 일 끝에) 결국",
+    "ex": "We argued for hours, but [in the end] we ordered pizza.",
+    "exKo": "몇 시간을 다퉜지만 결국 피자를 시켰어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "eventually",
+    "nuance": "우여곡절 끝의 \"결과\"",
+    "trap": [
+      "after all",
+      "sooner or later",
+      "so far"
+    ]
+  },
+  {
+    "id": "d192",
+    "en": "sooner or later",
+    "alt": [],
+    "ko": "언젠가는, 조만간 결국",
+    "ex": "[Sooner or later], you'll have to tell her.",
+    "exKo": "언젠가는 그녀에게 말해야 할 거야.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "eventually",
+    "nuance": "앞으로 \"언젠가는\" 결국 (미래)",
+    "trap": [
+      "at last",
+      "after all",
+      "so far"
+    ]
+  },
+  {
+    "id": "d193",
+    "en": "after all",
+    "alt": [],
+    "ko": "어쨌든 ~잖아, 역시 (결국 아님!)",
+    "ex": "Don't be too hard on him. He's only a kid, [after all].",
+    "exKo": "너무 뭐라 하지 마. 어쨌든 아직 애잖아.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "eventually",
+    "nuance": "⚠️ \"결국\"이 아니라 \"어쨌든 ~잖아 / 역시\"",
+    "confuse": true,
+    "trap": [
+      "eventually",
+      "in the end",
+      "at last"
+    ]
+  },
+  {
+    "id": "d194",
+    "en": "though",
+    "alt": [],
+    "ko": "근데, 그래도 (문장 끝에, 구어)",
+    "ex": "The food was great. The service was slow, [though].",
+    "exKo": "음식은 좋았어. 근데 서비스가 느렸어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "though",
+    "nuance": "구어. 문장 \"끝\"에 , though.",
+    "trap": [
+      "although",
+      "even though",
+      "despite"
+    ]
+  },
+  {
+    "id": "d195",
+    "en": "even though",
+    "alt": [
+      "although",
+      "though"
+    ],
+    "ko": "비록 ~지만, ~인데도 (+ 주어 동사)",
+    "ex": "[Even though] it was raining, we went hiking.",
+    "exKo": "비가 왔는데도 우리는 하이킹을 갔어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "though",
+    "nuance": "뒤에 \"주어 + 동사\"",
+    "trap": [
+      "despite",
+      "however",
+      "even so"
+    ]
+  },
+  {
+    "id": "d196",
+    "en": "still",
+    "alt": [
+      "even so"
+    ],
+    "ko": "그래도, 그렇다 해도",
+    "ex": "It's expensive. [Still], I think it's worth it.",
+    "exKo": "비싸긴 해. 그래도 그만한 가치는 있는 것 같아.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "though",
+    "nuance": "\"그래도\" 앞말을 인정하고 반전",
+    "trap": [
+      "although",
+      "despite",
+      "even though"
+    ]
+  },
+  {
+    "id": "d197",
+    "en": "on the other hand",
+    "alt": [],
+    "ko": "반면에, 다른 한편으로는",
+    "ex": "It's cheap. [On the other hand], it breaks easily.",
+    "exKo": "싸긴 해. 반면에 잘 고장 나.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "though",
+    "nuance": "두 가지를 \"비교\"할 때",
+    "trap": [
+      "despite",
+      "even though",
+      "after all"
+    ]
+  },
+  {
+    "id": "d198",
+    "en": "anyway",
+    "alt": [
+      "anyhow"
+    ],
+    "ko": "아무튼, 어쨌든 (화제 정리)",
+    "ex": "[Anyway], let's get back to work.",
+    "exKo": "아무튼, 다시 일하자.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "though",
+    "nuance": "말을 정리하거나 \"화제 돌릴 때\"",
+    "trap": [
+      "although",
+      "despite",
+      "on the other hand"
+    ]
+  },
+  {
+    "id": "d199",
+    "en": "it's your call",
+    "alt": [
+      "your call",
+      "its your call"
+    ],
+    "ko": "네가 정해 (결정은 너한테 맡길게)",
+    "ex": "Pizza or sushi? [It's your call].",
+    "exKo": "피자 아니면 초밥? 네가 정해.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "call",
+    "nuance": "결정: \"네가 정해\"",
+    "trap": [
+      "good call",
+      "close call",
+      "I called it"
+    ]
+  },
+  {
+    "id": "d200",
+    "en": "good call",
+    "alt": [
+      "great call"
+    ],
+    "ko": "잘 생각했어, 탁월한 선택",
+    "ex": "Bringing an umbrella was a [good call].",
+    "exKo": "우산 챙겨 온 건 탁월한 선택이었어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "call",
+    "nuance": "결정: \"잘한 판단\"이라고 칭찬",
+    "trap": [
+      "close call",
+      "wake-up call",
+      "judgment call"
+    ]
+  },
+  {
+    "id": "d201",
+    "en": "I called it",
+    "alt": [
+      "called it"
+    ],
+    "ko": "내가 그럴 줄 알았지 (예측 적중)",
+    "ex": "They broke up? [I called it]!",
+    "exKo": "걔네 헤어졌어? 내가 그럴 줄 알았어!",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "call",
+    "nuance": "예측: \"내 말이 맞았지!\"",
+    "trap": [
+      "It's your call",
+      "Good call",
+      "Close call"
+    ]
+  },
+  {
+    "id": "d202",
+    "en": "call it a night",
+    "alt": [],
+    "ko": "오늘 밤은 여기까지 하다",
+    "ex": "It's almost midnight. Let's [call it a night].",
+    "exKo": "벌써 자정이 다 됐네. 오늘 밤은 여기까지 하자.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "call",
+    "nuance": "끝내기: \"밤\" 버전",
+    "trap": [
+      "call off",
+      "call out",
+      "call for"
+    ]
+  },
+  {
+    "id": "d203",
+    "en": "call off",
+    "alt": [
+      "called off",
+      "cancel"
+    ],
+    "ko": "취소하다",
+    "ex": "They [called off] the wedding.",
+    "exKo": "그들은 결혼식을 취소했다.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "call",
+    "nuance": "끝내기: \"취소하다\" (call out과 헷갈림 주의)",
+    "trap": [
+      "call out",
+      "call for",
+      "call on"
+    ]
+  },
+  {
+    "id": "d204",
+    "en": "call it quits",
+    "alt": [
+      "called it quits"
+    ],
+    "ko": "그만두다, 손을 떼다",
+    "ex": "After ten years in the business, he [called it quits].",
+    "exKo": "그 업계에서 10년을 일한 뒤 그는 손을 뗐다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "call",
+    "nuance": "끝내기: 아예 \"그만두다\"",
+    "trap": [
+      "call off",
+      "call out",
+      "call for"
+    ]
+  },
+  {
+    "id": "d205",
+    "en": "call for",
+    "alt": [
+      "calls for"
+    ],
+    "ko": "필요로 하다, ~해야 할 일이다",
+    "ex": "You got the job? This [calls for] a celebration!",
+    "exKo": "합격했어? 이건 축하해야지!",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "call",
+    "nuance": "필요: \"~가 필요한 일이다\"",
+    "trap": [
+      "call off",
+      "call on",
+      "call out"
+    ]
+  },
+  {
+    "id": "d206",
+    "en": "uncalled-for",
+    "alt": [
+      "uncalled for"
+    ],
+    "ko": "(말·행동이) 부적절한, 선 넘은",
+    "ex": "That comment was totally [uncalled-for].",
+    "exKo": "그 말은 정말 선 넘었어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "call",
+    "nuance": "필요 없는 → \"선 넘은, 부적절한\"",
+    "trap": [
+      "close call",
+      "on call",
+      "good call"
+    ]
+  },
+  {
+    "id": "d207",
+    "en": "call on",
+    "alt": [
+      "called on"
+    ],
+    "ko": "(수업·회의에서) 지명하다",
+    "ex": "The teacher [called on] me to answer.",
+    "exKo": "선생님이 나를 지명해서 대답하게 했어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "call",
+    "nuance": "\"지명하다\" (call for와 헷갈림 주의)",
+    "trap": [
+      "call out",
+      "call off",
+      "call in sick"
+    ]
+  },
+  {
+    "id": "d208",
+    "en": "call someone out",
+    "alt": [
+      "call out",
+      "called out",
+      "called him out",
+      "called her out"
+    ],
+    "ko": "(잘못을) 대놓고 지적하다",
+    "ex": "She [called him out] for lying.",
+    "exKo": "그녀는 그가 거짓말한 걸 대놓고 지적했다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "call",
+    "nuance": "지적: \"대놓고 지적하다\" (call off와 헷갈림 주의)",
+    "trap": [
+      "call off",
+      "call on",
+      "call for"
+    ]
+  },
+  {
+    "id": "d209",
+    "en": "close call",
+    "alt": [
+      "near miss",
+      "close shave"
+    ],
+    "ko": "아슬아슬했던 순간, 십년감수",
+    "ex": "That car almost hit us. That was a [close call]!",
+    "exKo": "차에 치일 뻔했어. 정말 아슬아슬했다!",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "call",
+    "nuance": "명사: \"아슬아슬\" (tough call과 헷갈림 주의)",
+    "trap": [
+      "tough call",
+      "good call",
+      "judgment call"
+    ]
+  },
+  {
+    "id": "d210",
+    "en": "wake-up call",
+    "alt": [
+      "wake up call"
+    ],
+    "ko": "정신이 번쩍 드는 경고",
+    "ex": "Failing the exam was a [wake-up call] for me.",
+    "exKo": "시험에 떨어진 게 나한테는 정신 번쩍 드는 계기였어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "call",
+    "nuance": "명사: \"경종, 따끔한 경고\"",
+    "trap": [
+      "good call",
+      "judgment call",
+      "tough call"
+    ]
+  },
+  {
+    "id": "d211",
+    "en": "call dibs",
+    "alt": [
+      "dibs",
+      "call dibs on"
+    ],
+    "ko": "찜하다 (구어)",
+    "ex": "I [call dibs] on the window seat!",
+    "exKo": "창가 자리 내가 찜!",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "call",
+    "nuance": "구어: \"찜!\"",
+    "trap": [
+      "call for",
+      "call on",
+      "call out"
+    ]
+  },
+  {
+    "id": "d212",
+    "en": "put off",
+    "alt": [
+      "putting off",
+      "put it off",
+      "postpone"
+    ],
+    "ko": "미루다",
+    "ex": "Stop [putting off] your homework.",
+    "exKo": "숙제 좀 그만 미뤄.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "put",
+    "nuance": "off(떨어뜨림) → \"뒤로 미루다\"",
+    "trap": [
+      "put up with",
+      "put out",
+      "put on"
+    ]
+  },
+  {
+    "id": "d213",
+    "en": "put out",
+    "alt": [
+      "extinguish"
+    ],
+    "ko": "(불을) 끄다",
+    "ex": "Firefighters [put out] the fire in an hour.",
+    "exKo": "소방관들이 한 시간 만에 불을 껐다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "put",
+    "nuance": "out(꺼짐) → \"불을 끄다\"",
+    "trap": [
+      "put off",
+      "put on",
+      "put up with"
+    ]
+  },
+  {
+    "id": "d214",
+    "en": "put on",
+    "alt": [
+      "wear"
+    ],
+    "ko": "(옷을) 입다, 걸치다",
+    "ex": "[Put on] a jacket. It's cold outside.",
+    "exKo": "재킷 입어. 밖에 추워.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "put",
+    "nuance": "on(붙임) → \"입다\" (put on weight = 살찌다)",
+    "trap": [
+      "put off",
+      "put out",
+      "put up with"
+    ]
+  },
+  {
+    "id": "d215",
+    "en": "take off",
+    "alt": [
+      "took off"
+    ],
+    "ko": "이륙하다",
+    "ex": "The plane [took off] on time.",
+    "exKo": "비행기가 제시간에 이륙했다.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "take",
+    "nuance": "off(떨어짐) → \"이륙하다\" / 옷을 \"벗다\"",
+    "trap": [
+      "take over",
+      "take after",
+      "take up"
+    ]
+  },
+  {
+    "id": "d216",
+    "en": "take off",
+    "alt": [
+      "took off"
+    ],
+    "ko": "(인기·사업이) 확 뜨다",
+    "ex": "Her career really [took off] after that movie.",
+    "exKo": "그 영화 이후 그녀의 경력이 확 떴다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "take",
+    "nuance": "off(날아오름) → \"확 뜨다\"",
+    "trap": [
+      "take after",
+      "take on",
+      "take in"
+    ]
+  },
+  {
+    "id": "d217",
+    "en": "take after",
+    "alt": [
+      "takes after"
+    ],
+    "ko": "(부모를) 닮다",
+    "ex": "She [takes after] her mother.",
+    "exKo": "그녀는 엄마를 닮았다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "take",
+    "nuance": "after(뒤따름) → \"닮다\"",
+    "trap": [
+      "take over",
+      "take on",
+      "take off"
+    ]
+  },
+  {
+    "id": "d218",
+    "en": "take up",
+    "alt": [
+      "took up"
+    ],
+    "ko": "(취미를) 시작하다",
+    "ex": "I [took up] yoga last year.",
+    "exKo": "작년에 요가를 시작했어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "take",
+    "nuance": "up(생겨남) → \"새로 시작하다\" / 공간을 \"차지하다\"",
+    "trap": [
+      "take after",
+      "take over",
+      "take off"
+    ]
+  },
+  {
+    "id": "d219",
+    "en": "turn down",
+    "alt": [
+      "turned down",
+      "reject"
+    ],
+    "ko": "거절하다",
+    "ex": "She [turned down] the job offer.",
+    "exKo": "그녀는 일자리 제안을 거절했다.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "turn",
+    "nuance": "down(내림) → \"거절하다\" / 소리를 \"줄이다\"",
+    "trap": [
+      "turn up",
+      "turn out",
+      "turn in"
+    ]
+  },
+  {
+    "id": "d220",
+    "en": "turn up",
+    "alt": [
+      "turned up",
+      "show up"
+    ],
+    "ko": "(예고 없이) 나타나다",
+    "ex": "He [turned up] an hour late.",
+    "exKo": "그는 한 시간 늦게 나타났다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "turn",
+    "nuance": "up(나타남) → \"나타나다\" / 소리를 \"키우다\"",
+    "trap": [
+      "turn down",
+      "turn out",
+      "turn into"
+    ]
+  },
+  {
+    "id": "d221",
+    "en": "turn into",
+    "alt": [
+      "turned into"
+    ],
+    "ko": "~로 변하다",
+    "ex": "The small café [turned into] a popular restaurant.",
+    "exKo": "작은 카페가 인기 식당으로 변했다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "turn",
+    "nuance": "into(~속으로) → \"~로 변하다\"",
+    "trap": [
+      "turn up",
+      "turn in",
+      "turn down"
+    ]
+  },
+  {
+    "id": "d222",
+    "en": "turn off",
+    "alt": [
+      "switch off"
+    ],
+    "ko": "(전원을) 끄다",
+    "ex": "[Turn off] the lights when you leave.",
+    "exKo": "나갈 때 불 꺼.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "turn",
+    "nuance": "off(끊음) → \"끄다\" / 정떨어지게 하다",
+    "trap": [
+      "turn up",
+      "turn in",
+      "turn into"
+    ]
+  },
+  {
+    "id": "d223",
+    "en": "get along",
+    "alt": [
+      "get along with",
+      "get on"
+    ],
+    "ko": "(사람과) 잘 지내다",
+    "ex": "I [get along] well with my coworkers.",
+    "exKo": "나는 동료들이랑 잘 지내.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "get",
+    "nuance": "along(나란히) → \"잘 지내다\"",
+    "trap": [
+      "get over",
+      "get by",
+      "get back to"
+    ]
+  },
+  {
+    "id": "d224",
+    "en": "get by",
+    "alt": [
+      "getting by",
+      "manage"
+    ],
+    "ko": "그럭저럭 살아가다, 버티다",
+    "ex": "I can [get by] on a small salary.",
+    "exKo": "적은 월급으로도 그럭저럭 살 수 있어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "get",
+    "nuance": "by(곁을 지나감) → \"그럭저럭 버티다\"",
+    "trap": [
+      "get over",
+      "get back to",
+      "get through to"
+    ]
+  },
+  {
+    "id": "d225",
+    "en": "come up",
+    "alt": [
+      "came up"
+    ],
+    "ko": "(일·문제가) 생기다",
+    "ex": "Something [came up], so I can't make it.",
+    "exKo": "일이 좀 생겨서 못 갈 것 같아.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "come",
+    "nuance": "up(떠오름) → \"일이 생기다\"",
+    "trap": [
+      "come across",
+      "come down with",
+      "come up with"
+    ]
+  },
+  {
+    "id": "d226",
+    "en": "come across",
+    "alt": [
+      "came across",
+      "run into"
+    ],
+    "ko": "우연히 발견하다, 마주치다",
+    "ex": "I [came across] an old photo while cleaning.",
+    "exKo": "청소하다가 옛날 사진을 우연히 발견했어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "come",
+    "nuance": "across(가로질러 마주침) → \"우연히 발견하다\"",
+    "trap": [
+      "come up with",
+      "come up",
+      "come down with"
+    ]
+  },
+  {
+    "id": "d227",
+    "en": "come down with",
+    "alt": [
+      "coming down with"
+    ],
+    "ko": "(병에) 걸리다",
+    "ex": "I think I'm [coming down with] a cold.",
+    "exKo": "감기 기운이 있는 것 같아.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "come",
+    "nuance": "down with → \"(병에) 걸리다\"",
+    "trap": [
+      "come up with",
+      "come across",
+      "come up"
+    ]
+  },
+  {
+    "id": "d228",
+    "en": "come through",
+    "alt": [
+      "came through"
+    ],
+    "ko": "(약속대로) 해내다, 지켜 주다",
+    "ex": "Thanks for [coming through] for me.",
+    "exKo": "날 위해 해내 줘서 고마워.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "come",
+    "nuance": "through(통과) → \"끝까지 해내다\"",
+    "trap": [
+      "come across",
+      "come up",
+      "come down with"
+    ]
+  },
+  {
+    "id": "d229",
+    "en": "come around",
+    "alt": [
+      "come round"
+    ],
+    "ko": "(결국) 생각을 바꾸다, 동의하게 되다",
+    "ex": "Don't worry. He'll [come around] eventually.",
+    "exKo": "걱정 마. 그도 결국 마음을 바꿀 거야.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "come",
+    "nuance": "around(돌아옴) → \"마음을 바꾸다\"",
+    "trap": [
+      "come across",
+      "come down with",
+      "come up with"
     ]
   }
 ]

@@ -1512,7 +1512,14 @@
     "ex": "Sales rose [despite] higher prices.",
     "exKo": "가격 상승에도 매출이 증가했다.",
     "tag": "news",
-    "lv": 1
+    "lv": 1,
+    "group": "though",
+    "nuance": "뒤에 \"명사\" (despite of ✕)",
+    "trap": [
+      "although",
+      "even though",
+      "however"
+    ]
   },
   {
     "id": "n141",
@@ -1760,6 +1767,25 @@
       "tend to",
       "likely to",
       "inclined to"
+    ]
+  },
+  {
+    "id": "n155",
+    "en": "call into question",
+    "alt": [
+      "calls into question"
+    ],
+    "ko": "의문을 제기하다 (격식)",
+    "ex": "The new data [calls into question] the original theory.",
+    "exKo": "새 데이터는 기존 이론에 의문을 제기한다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "call",
+    "nuance": "지적: \"의문을 제기하다\" 격식",
+    "trap": [
+      "call for",
+      "call off",
+      "call on"
     ]
   }
 ]

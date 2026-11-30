@@ -26,5 +26,43 @@
   "hoksi": {
     "title": "‘혹시’ 표현",
     "tip": "묻는 ‘혹시’: by any chance(질문 끝) · do you happen to · is there any chance + 주어 동사 · would it be possible to + 동사 · I was wondering if + 주어 동사(가장 공손) / 대비하는 ‘혹시’: just in case · in case + 주어 동사 · to be on the safe side · in the event that(격식). ⚠️ by chance = 우연히."
+  },
+  "eventually": {
+    "title": "결국 · 마침내",
+    "tip": "오래 걸린 끝에: eventually / 기다리던 ‘드디어’: finally · At last!(감탄) / 결과: in the end · end up + -ing(의도와 다르게) · ultimately(최종적으로) / 앞으로: sooner or later. ⚠️ after all은 ‘결국’이 아니라 ‘어쨌든 ~잖아’."
+  },
+  "though": {
+    "title": "그래도 · 하지만 (말 잇기)",
+    "tip": "뒤에 오는 말: even though·although + 주어 동사 / despite + 명사(despite of ✕). 문장 앞 + 쉼표: However, · Still, · That said, · On the other hand, · Anyway,. 구어에선 문장 끝에 ‘…, though.’"
+  },
+  "call": {
+    "title": "call의 여러 얼굴",
+    "kind": "faces",
+    "tip": "결정: It's your call · Good call · make the call · tough call · judgment call · call the shots / 끝내기: call it a day·a night · call off(취소) · call it quits / 필요: call for · uncalled-for / 지적: call someone out · call into question / 명사: close call(아슬아슬) · wake-up call(경종) · on call(대기 근무). ⚠️ call off(취소) ≠ call out(지적) · close call(아슬아슬) ≠ tough call(어려운 결정) · call for(필요) ≠ call on(지명)."
+  },
+  "put": {
+    "title": "put의 여러 얼굴",
+    "kind": "faces",
+    "tip": "off 미루다 · up with 참다 · out (불을) 끄다 · on 입다 · together 모아서 만들다 · forward 제안하다. ⚠️ put off(미루다) ≠ put out(끄다)."
+  },
+  "take": {
+    "title": "take의 여러 얼굴",
+    "kind": "faces",
+    "tip": "off 이륙하다·벗다·확 뜨다 · over 인수하다 · on 떠맡다 · after 닮다 · up (취미를) 시작하다. ⚠️ take over(넘겨받다) ≠ take on(떠맡다)."
+  },
+  "turn": {
+    "title": "turn의 여러 얼굴",
+    "kind": "faces",
+    "tip": "down 거절하다·줄이다 · up 나타나다·키우다 · out ~로 밝혀지다 · in 제출하다 · into ~로 변하다 · off 끄다. ⚠️ turn down(거절) ≠ turn up(나타나다)."
+  },
+  "get": {
+    "title": "get의 여러 얼굴",
+    "kind": "faces",
+    "tip": "over 극복하다 · along 잘 지내다 · by 그럭저럭 버티다 · through 견뎌 내다 · back to 다시 연락하다. ⚠️ get over(극복) ≠ get through(견뎌 내는 중)."
+  },
+  "come": {
+    "title": "come의 여러 얼굴",
+    "kind": "faces",
+    "tip": "up 일이 생기다 · up with 생각해 내다 · across 우연히 발견하다 · down with (병에) 걸리다 · through 해내다 · around 마음을 바꾸다. ⚠️ come up(생기다) ≠ come up with(생각해 내다)."
   }
 }

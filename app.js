@@ -254,7 +254,7 @@ function check(card, raw) {
     for (const a of [w.en, ...(w.alt || [])]) { const n = norm(a); if (n === inp || lev(n, inp) <= tolerance(n.length)) return 'form'; }
   }
   // 같은 묶음의 비슷한 말로 답했을 때 (반대말은 오답)
-  if (w.group && !w.confuse) for (const sib of siblings(w).filter(x => !x.confuse && !!x.opp === !!w.opp)) {
+  if (w.group && !w.confuse && (GROUPS[w.group] || {}).kind !== 'faces') for (const sib of siblings(w).filter(x => !x.confuse && !!x.opp === !!w.opp)) {
     for (const a of [sib.en, ...(sib.alt || [])]) if (norm(a) === inp) return 'sib';
   }
   return 'bad';
@@ -277,8 +277,8 @@ function relHtml(w) {
     <p class="rel-h">${esc(g.title || '비슷한 말')}</p>
     ${w.nuance ? `<p class="rel-me"><b>${esc(w.en)}</b> ${esc(w.nuance)}</p>` : ''}
     ${(() => {
-      const lists = `${same.length ? `<p class="rel-sub">비슷한 말</p><ul>${same.map(row).join('')}</ul>` : ''}${other.length ? `<p class="rel-sub opp">반대 · 헷갈리는 말</p><ul>${other.map(row).join('')}</ul>` : ''}${look.length ? `<p class="rel-sub opp">⚠️ 생김새만 비슷한 말</p><ul>${look.map(row).join('')}</ul>` : ''}`;
-      const sum = [same.length && `비슷한 말 ${same.length}개`, (other.length + look.length) && `${same.length ? '반대·' : ''}헷갈리는 말 ${other.length + look.length}개`].filter(Boolean).join(' · ');
+      const lists = `${same.length ? `<p class="rel-sub">${g.kind === 'faces' ? '같은 단어, 다른 쓰임' : '비슷한 말'}</p><ul>${same.map(row).join('')}</ul>` : ''}${other.length ? `<p class="rel-sub opp">반대 · 헷갈리는 말</p><ul>${other.map(row).join('')}</ul>` : ''}${look.length ? `<p class="rel-sub opp">⚠️ 생김새만 비슷한 말</p><ul>${look.map(row).join('')}</ul>` : ''}`;
+      const sum = [same.length && `${g.kind === 'faces' ? '다른 쓰임' : '비슷한 말'} ${same.length}개`, (other.length + look.length) && `${same.length ? '반대·' : ''}헷갈리는 말 ${other.length + look.length}개`].filter(Boolean).join(' · ');
       return sibs.length > 6 ? `<details class="rel-more"><summary>${sum} 보기</summary>${lists}</details>` : lists;
     })()}
     ${g.tip ? `<p class="rel-tip">${esc(g.tip)}</p>` : ''}
@@ -310,7 +310,7 @@ function renderHome() {
       <span class="n">${done}/${list.length} 학습<br>${due ? `복습 ${due}` : '&nbsp;'}</span></button>`;
   }).join('');
   const modes = [['word', '단어'], ['sentence', '문장 빈칸'], ['choice', '골라 쓰기'], ['mix', '섞어서']];
-  const modeNote = { word: '한국어 뜻을 보고 영어로 써요', sentence: '예문 빈칸에 들어갈 표현을 써요', choice: `비슷한 말 묶음(${new Set(pool().filter(canChoose).map(w => w.group)).size}묶음 · ${pool().filter(canChoose).length}개) 중 빈칸에 맞는 표현을 골라요`, mix: '단어 · 빈칸 · 골라 쓰기를 섞어서 나와요' }[S.settings.mode];
+  const modeNote = { word: '한국어 뜻을 보고 영어로 써요', sentence: '예문 빈칸에 들어갈 표현을 써요', choice: `표현 묶음(비슷한 말 · 여러 얼굴 ${new Set(pool().filter(canChoose).map(w => w.group)).size}묶음 · ${pool().filter(canChoose).length}개) 중 빈칸에 맞는 표현을 골라요`, mix: '단어 · 빈칸 · 골라 쓰기를 섞어서 나와요' }[S.settings.mode];
   const levels = [[1, '쉬움'], [2, '보통까지'], [3, '전체']];
   const resume = session && !session.finished;
   const count = p.review + p.nNew;

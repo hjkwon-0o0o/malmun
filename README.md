@@ -190,6 +190,8 @@ GitHub에서 `data/daily.json` 같은 파일을 열고 ✏️로 수정한 뒤 C
 ```json
 "almost": { "title": "‘거의’ 표현", "tip": "정도: more or less < nearly < practically < as good as" }
 ```
+한 단어의 여러 뜻을 묶을 때(예: call의 여러 얼굴)는 `"kind": "faces"`를 넣으면 정답 화면에 '같은 단어, 다른 쓰임'으로 표시돼요.
+
 ⚠️ `trap`에 그 문장에서도 맞는 표현(예: almost 자리에 nearly)을 넣으면 정답이 둘이 돼요. 직접 만들기 어려우면 Claude에게 "○○ 묶음 만들어 줘"라고 요청하세요.
 
 ⚠️ JSON은 쉼표 하나만 빠져도 그 카테고리 전체를 못 읽어요. 줄과 줄 사이에 쉼표, 마지막 줄 뒤에는 쉼표 없이 쓰세요.
