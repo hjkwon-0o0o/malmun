@@ -1507,14 +1507,16 @@
   {
     "id": "n140",
     "en": "despite",
-    "alt": [],
+    "alt": [
+      "in spite of"
+    ],
     "ko": "~에도 불구하고",
     "ex": "Sales rose [despite] higher prices.",
     "exKo": "가격 상승에도 매출이 증가했다.",
     "tag": "news",
     "lv": 1,
     "group": "though",
-    "nuance": "뒤에 \"명사\" (despite of ✕)",
+    "nuance": "뒤에 \"명사\" (= in spite of, despite of ✕)",
     "trap": [
       "although",
       "even though",

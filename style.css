@@ -132,6 +132,9 @@ h2{font-size:15px;font-weight:700;margin:30px 0 10px;padding-bottom:6px;border-b
 .verdict{display:flex;align-items:center;gap:10px;font-family:var(--hand);font-weight:700;font-size:32px;line-height:1.2;margin:2px 0 12px;color:var(--good)}
 .verdict.typo,.verdict.form,.verdict.hint{color:var(--warn)}
 .verdict.bad{color:var(--red)}
+.verdict-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 12px}
+.verdict-row .verdict{margin:0;min-width:0}
+.next-top{flex:none;min-height:44px;padding:0 16px;font-size:15px}
 .verdict .mk{flex:none;width:30px;height:30px}
 .verdict.typo[style] .mk{width:24px;height:24px}
 .mine{font-size:14px;color:var(--muted);margin:-6px 0 14px}

@@ -4272,5 +4272,24 @@
     "exKo": "공짜 폰이라고? 숨은 조건이 뭔데?",
     "tag": "conversation",
     "lv": 2
+  },
+  {
+    "id": "d300",
+    "en": "in spite of",
+    "alt": [
+      "despite"
+    ],
+    "ko": "~에도 불구하고 (+ 명사)",
+    "ex": "We went hiking [in spite of] the rain.",
+    "exKo": "비가 왔는데도 우리는 하이킹을 갔어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "though",
+    "nuance": "despite와 같은 뜻. of까지 한 덩어리 (despite of ✕)",
+    "trap": [
+      "although",
+      "even though",
+      "despite of"
+    ]
   }
 ]

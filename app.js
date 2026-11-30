@@ -386,7 +386,8 @@ function renderStudy() {
     const next = S.items[w.id];
     const nextTxt = next ? (diffDays(ymd(), next.due) <= 1 ? '내일' : `${diffDays(ymd(), next.due)}일 뒤`) : '';
     body = `<div class="pop">
-      <p class="verdict ${V[0]}">${markOf(V[0])}${V[1]}</p>
+      <div class="verdict-row"><p class="verdict ${V[0]}">${markOf(V[0])}${V[1]}</p>
+        <button class="btn primary small next-top" data-act="next" id="nextTop">다음 →</button></div>
       ${session.draft && r !== 'good' && r !== 'hint' ? `<p class="mine">${card.mode === 'choice' ? '내 선택' : '내 답'}: <s>${esc(session.draft)}</s></p>` : ''}
       <div class="answer"><span class="en">${esc(card.mode === 'word' ? w.en : ex.ans)}</span>
         <button class="say" data-act="say" data-t="${esc(card.mode === 'word' ? w.en : ex.ans)}" aria-label="발음 듣기">${ICON_SPK}</button></div>
@@ -403,7 +404,7 @@ function renderStudy() {
   }
   $app.innerHTML = `<div class="prog"><button data-go="home" aria-label="그만하기">✕</button><div class="bar"><i style="width:${pct}%"></i></div><span>${done}/${total}</span></div>
     <div class="card study-card">${meta}${prompt}${body}</div>`;
-  const f = document.getElementById(session.phase === 'ask' ? 'ansInput' : 'nextBtn');
+  const f = document.getElementById(session.phase === 'ask' ? 'ansInput' : 'nextTop');
   if (f) f.focus({ preventScroll: true });
 }
 function submit(raw, gaveUp) {
