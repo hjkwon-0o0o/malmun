@@ -198,13 +198,15 @@ const canChoose = w => hasEx(w) && Array.isArray(w.trap) && w.trap.length > 0;
 function pickMode(w) {
   if (!hasEx(w)) return 'word';
   const m = S.settings.mode;
+  if (m === 'choice') return canChoose(w) ? 'choice' : 'sentence';
   // 비슷한 말 묶음 단어는 '골라 쓰기'도 섞어서 출제
   if (canChoose(w) && m !== 'word' && Math.random() < .4) return 'choice';
   return m === 'mix' ? (Math.random() < .5 ? 'word' : 'sentence') : m;
 }
-const groupWords = () => pool().filter(w => w.group);
+// '골라 쓰기' 방식이면 묶음 단어(오답 보기가 있는 것)만 출제
+const studyPool = () => S.settings.mode === 'choice' ? pool().filter(canChoose) : pool();
 function buildSession(opt = {}) {
-  const t = ymd(), size = S.settings.size, all = pool();
+  const t = ymd(), size = S.settings.size, all = studyPool();
   let list;
   if (opt.wrongOnly) {
     list = all.filter(isWrongNote).sort((a, b) => S.items[a.id].box - S.items[b.id].box).slice(0, size);
@@ -227,7 +229,7 @@ function buildSession(opt = {}) {
   return shuffle(list).map(w => ({ w, mode: pickMode(w), first: true, hints: 0, tries: 0, second: false, firstLetters: false }));
 }
 function plan() {
-  const t = ymd(), all = pool(), size = S.settings.size;
+  const t = ymd(), all = studyPool(), size = S.settings.size;
   const due = all.filter(w => S.items[w.id] && S.items[w.id].due <= t).length;
   const fresh = all.filter(w => !S.items[w.id]).length;
   const r = Math.min(due, size);
@@ -303,7 +305,8 @@ function renderHome() {
       <span class="t"><b>${esc(c.name)}</b><span>${k === 'mine' && !list.length ? '단어장 탭에서 표현을 추가해요' : esc(c.desc)}</span></span>
       <span class="n">${done}/${list.length} 학습<br>${due ? `복습 ${due}` : '&nbsp;'}</span></button>`;
   }).join('');
-  const modes = [['word', '단어 (한→영)'], ['sentence', '문장 빈칸'], ['mix', '섞어서']];
+  const modes = [['word', '단어'], ['sentence', '문장 빈칸'], ['choice', '골라 쓰기'], ['mix', '섞어서']];
+  const modeNote = { word: '한국어 뜻을 보고 영어로 써요', sentence: '예문 빈칸에 들어갈 표현을 써요', choice: `비슷한 말 묶음(${new Set(pool().filter(canChoose).map(w => w.group)).size}묶음 · ${pool().filter(canChoose).length}개) 중 빈칸에 맞는 표현을 골라요`, mix: '단어 · 빈칸 · 골라 쓰기를 섞어서 나와요' }[S.settings.mode];
   const levels = [[1, '쉬움'], [2, '보통까지'], [3, '전체']];
   const resume = session && !session.finished;
   const count = p.review + p.nNew;
@@ -319,7 +322,8 @@ function renderHome() {
     <h2>카테고리</h2>
     <div class="cats">${catHtml}</div>
     <h2>문제 방식</h2>
-    <div class="seg" role="radiogroup">${modes.map(([k, l]) => `<button role="radio" aria-checked="${S.settings.mode === k}" class="${S.settings.mode === k ? 'on' : ''}" data-act="mode" data-k="${k}">${l}</button>`).join('')}</div>
+    <div class="seg four" role="radiogroup">${modes.map(([k, l]) => `<button role="radio" aria-checked="${S.settings.mode === k}" class="${S.settings.mode === k ? 'on' : ''}" data-act="mode" data-k="${k}">${l}</button>`).join('')}</div>
+    <p class="seg-note">${esc(modeNote)}</p>
     <h2>난이도</h2>
     <div class="seg" role="radiogroup">${levels.map(([k, l]) => `<button role="radio" aria-checked="${S.settings.level === k}" class="${S.settings.level === k ? 'on' : ''}" data-act="level" data-k="${k}">${l}</button>`).join('')}</div>
     <div class="plan">
@@ -331,7 +335,6 @@ function renderHome() {
       ${count ? `<button class="btn ${resume ? '' : 'primary'} wide" data-act="start">학습 시작</button>`
               : (sel.length && p.fresh ? `<button class="btn primary wide" data-act="more">새 표현 더 학습하기</button>` : '')}
       ${p.wrong ? `<button class="btn wide" data-act="wrong">오답만 다시 풀기 (${p.wrong})</button>` : ''}
-      ${(() => { const gw = groupWords(); const n = new Set(gw.map(w => w.group)).size; return gw.length ? `<button class="btn wide" data-act="groups">비슷한 말 골라 쓰기 (${n}묶음 · ${gw.length}개)</button>` : ''; })()}
     </div>`;
 }
 
@@ -609,8 +612,10 @@ function renderMyList() {
 }
 
 /* ---------- 화면: 로그인 ---------- */
-let lastEmail = '';
+let lastEmail = (() => { try { return localStorage.getItem(KEY + '.email') || ''; } catch (e) { return ''; } })();
 function authField(id, label, type, ac, extra = '') {
+  // name 속성: 사파리·아이폰 키체인이 이메일/비밀번호를 자동 입력·저장하도록
+  extra += ` name="${type === 'email' ? 'email' : ac === 'new-password' ? 'new-password' : 'password'}"`;
   const val = type === 'email' && lastEmail ? ` value="${esc(lastEmail)}"` : '';
   return `<label class="fl" for="${id}"><span>${label}</span><input id="${id}" class="inp" type="${type}" autocomplete="${ac}" required${val} ${extra}></label>`;
 }
@@ -725,6 +730,9 @@ async function doReset(p1, p2, change) {
 }
 // 로그인 직후 공통 처리: 다른 계정 기록과 분리 + 서버 기록 가져오기
 async function afterAuth() {
+  try { localStorage.setItem(KEY + '.email', user.email || ''); } catch (e) {}
+  // 브라우저에 '이 사이트 데이터는 오래 보관해 달라'고 요청 (사파리 자동 삭제 완화)
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) {}
   const owner = localStorage.getItem(KEY + '.owner');
   if (owner && owner !== user.id) { S = defaults(); refreshMine(); }
   try { localStorage.setItem(KEY + '.owner', user.id); } catch (e) {}

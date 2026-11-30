@@ -90,6 +90,8 @@ h2{font-size:15px;font-weight:700;margin:30px 0 10px;padding-bottom:6px;border-b
 .seg button{border:0;border-left:1px solid var(--ink);background:none;min-height:46px;font-weight:500;font-size:15px;border-radius:0}
 .seg button:first-child{border-left:0}
 .seg button.on{background:var(--ink);color:var(--paper)}
+.seg.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.seg-note{margin:8px 0 0;font-size:13px;color:var(--muted)}
 .plan{margin:24px 0 10px;padding:14px 0;border-top:2px solid var(--ink);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
 .plan p{margin:0}
 .plan small{color:var(--muted)}
