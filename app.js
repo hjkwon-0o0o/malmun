@@ -36,7 +36,19 @@ let editId = null, pendingDel = null, wordQuery = '';
 const CFG = window.MALMUN_CONFIG || {};
 const CLOUD = !!(CFG.supabaseUrl && CFG.supabaseKey);
 let sb = null;
-try { if (CLOUD && window.supabase) sb = window.supabase.createClient(CFG.supabaseUrl.trim(), CFG.supabaseKey.trim()); } catch (e) { console.warn(e); }
+// 비밀번호 재설정 메일의 링크로 들어왔는지 (Supabase가 주소 뒤 #… 를 지우기 전에 확인)
+const START_HASH = location.hash;
+const HASH_P = new URLSearchParams(START_HASH.replace(/^#/, ''));
+let recovering = HASH_P.get('type') === 'recovery';
+const LINK_ERR = HASH_P.get('error_code') || HASH_P.get('error');
+try {
+  if (CLOUD && window.supabase) {
+    sb = window.supabase.createClient(CFG.supabaseUrl.trim(), CFG.supabaseKey.trim(), { auth: { flowType: 'implicit', detectSessionInUrl: true, persistSession: true } });
+    sb.auth.onAuthStateChange(ev => { if (ev === 'PASSWORD_RECOVERY') recovering = true; });
+  }
+} catch (e) { console.warn(e); }
+const cleanHash = () => { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} };
+const inpStyle = 'width:100%;margin-top:6px;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px';
 let user = null, pushTimer = null, sync = 'idle', lastSync = null;
 
 /* ---------- 저장 ---------- */
@@ -427,7 +439,7 @@ function renderSettings() {
   const opt = (arr, v) => arr.map(x => `<option value="${x}"${+v === x ? ' selected' : ''}>${x}개</option>`).join('');
   const acct = sb && user ? `<h2>계정</h2>
     <div class="field"><label>${esc(user.email)}<small id="syncState"></small></label>
-      <div class="row"><button class="btn small" data-act="syncnow">지금 동기화</button><button class="btn small" data-act="logout">로그아웃</button></div></div>` : '';
+      <div class="row"><button class="btn small" data-act="syncnow">지금 동기화</button><button class="btn small" data-act="chpw">비밀번호 변경</button><button class="btn small" data-act="logout">로그아웃</button></div></div>` : '';
   $app.innerHTML = `
     <h1>설정</h1>${acct}
     <div class="field"><label for="size">한 세트 카드 수<small>복습이 많으면 복습만으로 채워져요</small></label><select id="size" data-set="size">${opt([10, 15, 20, 30], s.size)}</select></div>
@@ -542,7 +554,7 @@ function renderMyList() {
 }
 
 /* ---------- 화면: 로그인 ---------- */
-function renderLogin(msg) {
+function renderLogin(msg, info) {
   $app.innerHTML = `
     <h1>로그인</h1>
     <p class="sub">학습 기록은 계정에 저장돼서 폰·PC 어디서든 이어서 할 수 있어요.</p>
@@ -552,9 +564,77 @@ function renderLogin(msg) {
       <div class="field" style="border:0;display:block;padding-top:0"><label for="pw">비밀번호</label>
         <input id="pw" type="password" autocomplete="current-password" required style="width:100%;margin-top:6px;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px"></div>
       ${msg ? `<p style="color:var(--bad);margin:0 0 12px">${esc(msg)}</p>` : ''}
+      ${info ? `<p style="color:var(--good);margin:0 0 12px">${esc(info)}</p>` : ''}
       <button class="btn primary wide" type="submit" id="loginBtn">로그인</button>
+      <button class="btn ghost wide" type="button" data-act="forgot" style="margin-top:8px">비밀번호를 잊었어요</button>
     </form>
     <p class="sub" style="margin-top:14px;font-size:14px">계정은 관리자가 Supabase에서 직접 만들어요 (README 참고).</p>`;
+}
+function renderForgot(msg, ok) {
+  document.querySelector('.nav').style.visibility = 'hidden';
+  $app.innerHTML = `
+    <h1>비밀번호 찾기</h1>
+    <p class="sub">가입한 이메일을 입력하면 비밀번호를 새로 정하는 링크를 보내 드려요.</p>
+    <form class="card" data-form="forgot">
+      <div class="field" style="border:0;display:block"><label for="fem">이메일</label>
+        <input id="fem" type="email" autocomplete="username" required style="${inpStyle}"></div>
+      ${msg ? `<p style="color:var(--bad);margin:0 0 12px">${esc(msg)}</p>` : ''}
+      ${ok ? `<p style="color:var(--good);margin:0 0 12px">${esc(ok)}</p>` : ''}
+      <button class="btn primary wide" type="submit" id="forgotBtn">재설정 링크 보내기</button>
+      <button class="btn ghost wide" type="button" data-act="tologin" style="margin-top:8px">로그인으로 돌아가기</button>
+    </form>
+    <p class="sub" style="margin-top:14px;font-size:14px">메일이 안 보이면 스팸함을 확인해 주세요. 링크는 한 번만, 짧은 시간 동안만 쓸 수 있어요.</p>`;
+}
+function renderReset(msg, change) {
+  document.querySelector('.nav').style.visibility = change ? '' : 'hidden';
+  $app.innerHTML = `
+    <h1>${change ? '비밀번호 변경' : '새 비밀번호 정하기'}</h1>
+    <p class="sub">${user ? esc(user.email) + ' 계정의 ' : ''}새 비밀번호를 입력해 주세요. 6자 이상이에요.</p>
+    <form class="card" data-form="reset" data-change="${change ? 1 : ''}">
+      <div class="field" style="border:0;display:block"><label for="np1">새 비밀번호</label>
+        <input id="np1" type="password" autocomplete="new-password" minlength="6" required style="${inpStyle}"></div>
+      <div class="field" style="border:0;display:block;padding-top:0"><label for="np2">한 번 더</label>
+        <input id="np2" type="password" autocomplete="new-password" minlength="6" required style="${inpStyle}"></div>
+      ${msg ? `<p style="color:var(--bad);margin:0 0 12px">${esc(msg)}</p>` : ''}
+      <button class="btn primary wide" type="submit" id="resetBtn">비밀번호 저장</button>
+      ${change ? '<button class="btn ghost wide" type="button" data-go="settings" style="margin-top:8px">취소</button>' : ''}
+    </form>`;
+  const f = document.getElementById('np1'); if (f) f.focus();
+}
+async function doForgot(email) {
+  const btn = document.getElementById('forgotBtn'); if (btn) { btn.disabled = true; btn.textContent = '보내는 중…'; }
+  try {
+    const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
+    if (error) throw error;
+    renderForgot('', '메일을 보냈어요. 메일의 링크를 이 기기에서 열어 새 비밀번호를 정하세요. (등록된 이메일일 때만 도착해요)');
+  } catch (e) {
+    const m = String(e && e.message || e);
+    renderForgot(/rate|seconds|too many/i.test(m) ? '메일 요청이 너무 잦아요. 잠시 후 다시 시도해 주세요.' : /fetch|network/i.test(m) ? '서버에 연결할 수 없어요. 인터넷 연결이나 Supabase 상태를 확인하세요.' : m);
+  }
+}
+async function doReset(p1, p2, change) {
+  if (p1.length < 6) return renderReset('비밀번호는 6자 이상이어야 해요.', change);
+  if (p1 !== p2) return renderReset('두 비밀번호가 서로 달라요.', change);
+  const btn = document.getElementById('resetBtn'); if (btn) { btn.disabled = true; btn.textContent = '저장 중…'; }
+  try {
+    const { error } = await sb.auth.updateUser({ password: p1 });
+    if (error) throw error;
+    recovering = false;
+    toast('비밀번호를 바꿨어요');
+    if (change) { go('settings'); return; }
+    await afterAuth();
+    go('home');
+  } catch (e) {
+    const m = String(e && e.message || e);
+    renderReset(/different from the old/i.test(m) ? '이전과 다른 비밀번호를 입력해 주세요.' : /session|jwt|expired/i.test(m) ? '링크가 만료됐어요. 비밀번호 찾기를 다시 해 주세요.' : /weak|at least/i.test(m) ? '비밀번호가 너무 짧거나 쉬워요.' : m, change);
+  }
+}
+// 로그인 직후 공통 처리: 다른 계정 기록과 분리 + 서버 기록 가져오기
+async function afterAuth() {
+  const owner = localStorage.getItem(KEY + '.owner');
+  if (owner && owner !== user.id) { S = defaults(); refreshMine(); }
+  try { localStorage.setItem(KEY + '.owner', user.id); } catch (e) {}
+  try { await pull(); } catch (e) { sync = 'error'; }
 }
 async function doLogin(email, password) {
   const btn = document.getElementById('loginBtn'); if (btn) { btn.disabled = true; btn.textContent = '로그인 중…'; }
@@ -562,11 +642,7 @@ async function doLogin(email, password) {
     const { data, error } = await sb.auth.signInWithPassword({ email, password });
     if (error) throw error;
     user = data.user;
-    // 이 기기에 남아 있던 다른 계정의 기록과 섞이지 않게
-    const owner = localStorage.getItem(KEY + '.owner');
-    if (owner && owner !== user.id) { S = defaults(); refreshMine(); }
-    try { localStorage.setItem(KEY + '.owner', user.id); } catch (e) {}
-    await pull();
+    await afterAuth();
     toast('로그인했어요'); go('home');
   } catch (e) {
     const m = String(e && e.message || e);
@@ -647,6 +723,9 @@ document.addEventListener('click', e => {
   else if (act === 'import') $file.click();
   else if (act === 'syncnow') { (async () => { try { await pull(); toast('동기화했어요'); } catch (e) { sync = 'error'; syncBadge(); } })(); }
   else if (act === 'logout') doLogout();
+  else if (act === 'forgot') renderForgot();
+  else if (act === 'tologin') renderLogin();
+  else if (act === 'chpw') renderReset('', true);
   else if (act === 'wedit') { editId = b.dataset.id; pendingDel = null; renderWords(); window.scrollTo(0, 0); }
   else if (act === 'wcancel') { editId = null; renderWords(); }
   else if (act === 'wdel') {
@@ -685,6 +764,8 @@ document.addEventListener('submit', e => {
     const first = document.querySelector('[name=en]'); if (first) first.focus();
     return;
   }
+  if (e.target.dataset.form === 'forgot') { e.preventDefault(); doForgot(document.getElementById('fem').value.trim()); return; }
+  if (e.target.dataset.form === 'reset') { e.preventDefault(); doReset(document.getElementById('np1').value, document.getElementById('np2').value, !!e.target.dataset.change); return; }
   if (e.target.dataset.form === 'login') {
     e.preventDefault();
     doLogin(document.getElementById('em').value.trim(), document.getElementById('pw').value);
@@ -726,6 +807,9 @@ async function init() {
       try {
         const { data } = await sb.auth.getSession();
         user = data.session ? data.session.user : null;
+        if (recovering || LINK_ERR) cleanHash();
+        if (recovering && user) { renderReset(); return; }          // 재설정 메일 링크로 들어옴
+        if (LINK_ERR && !user) { renderLogin('메일 링크가 만료됐거나 이미 사용됐어요. 비밀번호 찾기를 다시 해 주세요.'); document.querySelector('.nav').style.visibility = 'hidden'; return; }
         if (user) { try { await pull(); } catch (e) { sync = 'error'; toast('클라우드 동기화 실패 — 이 기기에 임시 저장 중이에요'); } }
       } catch (e) { console.warn(e); }
     }

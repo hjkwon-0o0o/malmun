@@ -118,8 +118,26 @@ GitHub에서 `data/daily.json` 같은 파일을 열고 ✏️로 수정한 뒤 C
 로그인할 때 '서버에 연결할 수 없어요'가 나오면 Supabase 대시보드에서 프로젝트를 열고 **Restore**(재개)를 누르면 돼요.
 그동안 학습한 기록은 그 기기에 임시 저장됐다가 다시 연결되면 합쳐져요.
 
-**비밀번호를 바꾸려면**
-Supabase → Authentication → Users에서 해당 사용자 → **Reset password** 또는 새로 만들기.
+**비밀번호 찾기 / 변경**
+- 로그인 화면의 **비밀번호를 잊었어요** → 이메일 입력 → 메일의 링크를 열면 새 비밀번호를 정하는 화면이 나와요.
+- 로그인한 상태에서는 **설정 → 비밀번호 변경**으로 바로 바꿀 수 있어요.
+- 이 기능을 쓰려면 Supabase에 사이트 주소를 한 번 등록해야 해요 (아래 '비밀번호 찾기 설정').
+- 메일이 안 오거나 급하면, 관리자가 SQL Editor에서 바로 바꿀 수 있어요.
+  ```sql
+  update auth.users
+  set encrypted_password = extensions.crypt('새비밀번호', extensions.gen_salt('bf'))
+  where email = 'me@example.com';
+  ```
+- ⚠️ 사용자를 **삭제했다가 다시 만들면 학습 기록과 내 단어장이 함께 지워져요.**
+
+### 비밀번호 찾기 설정 (한 번만)
+1. Supabase → **Authentication → URL Configuration**으로 가요.
+2. **Site URL**에 Render 주소를 넣어요. 예: `https://malmun-xxxx.onrender.com`
+3. **Redirect URLs**에 **Add URL** → 같은 Render 주소를 추가해요.
+4. 저장하면 끝이에요. git push는 필요 없어요.
+
+> Supabase 기본 메일 발송은 시간당 보낼 수 있는 횟수가 적어요. 1~2명이 가끔 쓰기엔 충분해요.
+> 메일이 안 보이면 스팸함을 확인하세요. 링크는 한 번만, 짧은 시간 동안만 쓸 수 있어요.
 
 **여러 기기에서 쓸 때**
 기기마다 같은 계정으로 로그인하면 돼요. 두 기기의 기록은 표현마다 더 최근에 푼 쪽 기준으로 자동으로 합쳐져요.
