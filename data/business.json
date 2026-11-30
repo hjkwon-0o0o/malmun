@@ -1432,5 +1432,224 @@
       "scale up",
       "accelerate"
     ]
+  },
+  {
+    "id": "b128",
+    "en": "test the waters",
+    "alt": [
+      "test the water"
+    ],
+    "ko": "(본격적으로 하기 전에) 반응을 떠보다, 간을 보다",
+    "ex": "Let's [test the waters] with a small launch first.",
+    "exKo": "먼저 소규모로 출시해서 반응을 떠보자.",
+    "tag": "business",
+    "lv": 2,
+    "group": "testwater",
+    "nuance": "시장·상황의 \"반응을 미리 떠보다\"",
+    "trap": [
+      "sound out",
+      "take the plunge",
+      "go all in"
+    ]
+  },
+  {
+    "id": "b129",
+    "en": "sound out",
+    "alt": [
+      "sound someone out"
+    ],
+    "ko": "(사람의 생각을) 넌지시 떠보다",
+    "ex": "Can you [sound out] the client about a price increase?",
+    "exKo": "가격 인상에 대해 고객 의중을 넌지시 떠봐 줄래요?",
+    "tag": "business",
+    "lv": 3,
+    "group": "testwater",
+    "nuance": "\"사람\"의 의중을 떠보다 (+ 사람)",
+    "trap": [
+      "test the waters",
+      "take the plunge",
+      "dip a toe in"
+    ]
+  },
+  {
+    "id": "b130",
+    "en": "float an idea",
+    "alt": [
+      "float",
+      "floated",
+      "float the idea"
+    ],
+    "ko": "(아이디어를) 슬쩍 꺼내 보다",
+    "ex": "She [floated] the idea of a four-day week.",
+    "exKo": "그녀는 주 4일제 아이디어를 슬쩍 꺼내 봤다.",
+    "tag": "business",
+    "lv": 3,
+    "group": "testwater",
+    "nuance": "회의에서 \"아이디어를 띄워 보다\"",
+    "trap": [
+      "dip a toe in",
+      "get a feel for",
+      "take the plunge"
+    ]
+  },
+  {
+    "id": "b131",
+    "en": "dry run",
+    "alt": [
+      "trial run",
+      "rehearsal",
+      "run-through"
+    ],
+    "ko": "예행연습, 리허설",
+    "ex": "Let's do a [dry run] before the real presentation.",
+    "exKo": "실제 발표 전에 리허설 한번 하자.",
+    "tag": "business",
+    "lv": 2,
+    "group": "testwater",
+    "nuance": "본 무대 전에 \"실전처럼 미리 해 보기\"",
+    "trap": [
+      "test the waters",
+      "sound out",
+      "take the plunge"
+    ]
+  },
+  {
+    "id": "b132",
+    "en": "pilot",
+    "alt": [
+      "piloted",
+      "trial"
+    ],
+    "ko": "시범 운영하다",
+    "ex": "We'll [pilot] the app in two cities first.",
+    "exKo": "먼저 두 도시에서 앱을 시범 운영할 거예요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "testwater",
+    "nuance": "작게 \"시범 운영\"해 보다",
+    "trap": [
+      "sound out",
+      "take the plunge",
+      "go all in"
+    ]
+  },
+  {
+    "id": "b133",
+    "en": "hit a snag",
+    "alt": [
+      "run into a snag"
+    ],
+    "ko": "(예상 못한) 걸림돌에 부딪히다",
+    "ex": "The deal [hit a snag] over pricing.",
+    "exKo": "거래가 가격 문제로 걸림돌에 부딪혔다.",
+    "tag": "business",
+    "lv": 2,
+    "group": "snag",
+    "nuance": "예상 못한 \"작은 문제\"가 생기다",
+    "trap": [
+      "make headway",
+      "get back on track",
+      "smooth sailing"
+    ]
+  },
+  {
+    "id": "b134",
+    "en": "get bogged down",
+    "alt": [
+      "bogged down",
+      "getting bogged down"
+    ],
+    "ko": "(세부 사항 등에) 발목 잡혀 진척이 없다",
+    "ex": "Let's not [get bogged down] in the details.",
+    "exKo": "세부 사항에 발목 잡히지 말자.",
+    "tag": "business",
+    "lv": 2,
+    "group": "snag",
+    "nuance": "늪에 빠진 듯 \"질질 끌리다\"",
+    "trap": [
+      "hit a snag",
+      "hit a wall",
+      "make headway"
+    ]
+  },
+  {
+    "id": "b135",
+    "en": "make headway",
+    "alt": [
+      "make progress",
+      "making headway",
+      "making progress"
+    ],
+    "ko": "진전을 보이다",
+    "ex": "We're finally [making headway] on the project.",
+    "exKo": "드디어 프로젝트에 진전이 보이고 있어요.",
+    "tag": "business",
+    "lv": 3,
+    "group": "snag",
+    "nuance": "반대: 막혔던 일이 \"앞으로 나아가다\"",
+    "opp": true,
+    "trap": [
+      "hit a snag",
+      "get bogged down",
+      "hit a wall"
+    ]
+  },
+  {
+    "id": "b136",
+    "en": "back on track",
+    "alt": [
+      "get back on track"
+    ],
+    "ko": "정상 궤도로 돌아온",
+    "ex": "After the delay, the project is [back on track].",
+    "exKo": "지연 이후 프로젝트가 다시 정상 궤도로 돌아왔다.",
+    "tag": "business",
+    "lv": 2,
+    "group": "snag",
+    "nuance": "반대: 문제 후 \"다시 정상으로\"",
+    "opp": true,
+    "trap": [
+      "bogged down",
+      "at a deadlock",
+      "hitting a wall"
+    ]
+  },
+  {
+    "id": "b137",
+    "en": "liable to",
+    "alt": [
+      "be liable to"
+    ],
+    "ko": "(나쁜 일이) 일어날 수 있는, ~할 위험이 있는",
+    "ex": "The old bridge is [liable to] collapse in heavy rain.",
+    "exKo": "그 낡은 다리는 폭우에 무너질 위험이 있다.",
+    "tag": "business",
+    "lv": 3,
+    "group": "prone",
+    "nuance": "격식. \"위험·가능성\" + 동사 (liable for = 책임)",
+    "trap": [
+      "tend to",
+      "immune to",
+      "unlikely to"
+    ]
+  },
+  {
+    "id": "b138",
+    "en": "subject to",
+    "alt": [
+      "be subject to"
+    ],
+    "ko": "(변경 등이) 될 수 있는, ~의 대상인",
+    "ex": "Prices are [subject to] change without notice.",
+    "exKo": "가격은 예고 없이 변경될 수 있습니다.",
+    "tag": "business",
+    "lv": 3,
+    "group": "prone",
+    "nuance": "규정·공지 말투. + 명사 (change·approval)",
+    "trap": [
+      "tend to",
+      "inclined to",
+      "immune to"
+    ]
   }
 ]

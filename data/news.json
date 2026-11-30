@@ -1644,5 +1644,122 @@
       "nearly",
       "practically"
     ]
+  },
+  {
+    "id": "n149",
+    "en": "grind to a halt",
+    "alt": [
+      "ground to a halt",
+      "come to a standstill"
+    ],
+    "ko": "(서서히) 완전히 멈춰 서다",
+    "ex": "Traffic [ground to a halt] after the accident.",
+    "exKo": "사고 후 교통이 완전히 멈춰 섰다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "snag",
+    "nuance": "\"완전히 멈추다\" (교통·생산·경제)",
+    "trap": [
+      "get back on track",
+      "hit a snag",
+      "make headway"
+    ]
+  },
+  {
+    "id": "n150",
+    "en": "deadlock",
+    "alt": [
+      "stalemate",
+      "impasse"
+    ],
+    "ko": "교착 상태",
+    "ex": "Negotiations have reached a [deadlock].",
+    "exKo": "협상이 교착 상태에 빠졌다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "snag",
+    "nuance": "양쪽이 버텨 \"꼼짝 못하는 상태\" (명사)",
+    "trap": [
+      "headway",
+      "bump in the road",
+      "breakthrough"
+    ]
+  },
+  {
+    "id": "n151",
+    "en": "prone to",
+    "alt": [
+      "be prone to"
+    ],
+    "ko": "(나쁜 일을) 잘 겪는, ~하기 쉬운 체질·성향인",
+    "ex": "He's [prone to] headaches when he's stressed.",
+    "exKo": "그는 스트레스를 받으면 두통이 잘 생긴다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "prone",
+    "nuance": "주로 나쁜 것. + 명사(동사도 가능)",
+    "trap": [
+      "tend to",
+      "likely to",
+      "bound to"
+    ]
+  },
+  {
+    "id": "n152",
+    "en": "susceptible to",
+    "alt": [
+      "be susceptible to"
+    ],
+    "ko": "(질병·영향에) 걸리기·휩쓸리기 쉬운",
+    "ex": "Young children are more [susceptible to] infections.",
+    "exKo": "어린아이들은 감염에 더 취약하다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "prone",
+    "nuance": "질병·영향을 \"받기 쉬운\". + 명사",
+    "trap": [
+      "tend to",
+      "likely to",
+      "immune to"
+    ]
+  },
+  {
+    "id": "n153",
+    "en": "vulnerable to",
+    "alt": [
+      "be vulnerable to"
+    ],
+    "ko": "(공격·위험에) 취약한",
+    "ex": "The system is [vulnerable to] cyberattacks.",
+    "exKo": "그 시스템은 사이버 공격에 취약하다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "prone",
+    "nuance": "공격·위험에 \"뚫리기 쉬운\". + 명사",
+    "trap": [
+      "tend to",
+      "inclined to",
+      "immune to"
+    ]
+  },
+  {
+    "id": "n154",
+    "en": "immune to",
+    "alt": [
+      "be immune to"
+    ],
+    "ko": "(~에) 영향을 받지 않는, 면역인",
+    "ex": "No one is [immune to] stress.",
+    "exKo": "스트레스에서 자유로운 사람은 없다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "prone",
+    "nuance": "반대: 영향을 \"안 받는\". + 명사",
+    "opp": true,
+    "trap": [
+      "tend to",
+      "likely to",
+      "inclined to"
+    ]
   }
 ]

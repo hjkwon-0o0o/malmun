@@ -10,5 +10,17 @@
   "escalate": {
     "title": "escalate의 두 얼굴",
     "tip": "뉴스에선 ‘갈등이 고조되다’, 회사에선 ‘문제를 윗선에 올리다’. 반대는 de-escalate(완화하다)."
+  },
+  "testwater": {
+    "title": "간 보기 ↔ 과감히 뛰어들기",
+    "tip": "반응 떠보기: test the waters(시장·상황) · sound out(사람) · float an idea(아이디어). 조금만 해 보기: dip a toe in · pilot · dry run. 반대: take the plunge(과감히) · go all in(올인)."
+  },
+  "snag": {
+    "title": "막히다 ↔ 풀리다",
+    "tip": "작은 걸림돌: hit a snag · a bump in the road / 한계에 막힘: hit a wall / 질질 끌림: get bogged down / 꼼짝 못함: deadlock / 완전히 멈춤: grind to a halt. 반대: make headway · back on track · smooth sailing."
+  },
+  "prone": {
+    "title": "‘~하기 쉽다’ 경향 표현",
+    "tip": "뒤에 오는 말: tend·likely·liable·bound·inclined to + 동사 / susceptible·vulnerable·subject·immune to + 명사 / prone to + 명사(동사도 가능). 뉘앙스: prone·liable·susceptible = 나쁜 일, tend = 중립적 습관, likely = 가능성, bound = 틀림없이."
   }
 }

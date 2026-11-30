@@ -1867,5 +1867,262 @@
       "nearly",
       "practically"
     ]
+  },
+  {
+    "id": "d169",
+    "en": "dip a toe in",
+    "alt": [
+      "dip my toe in",
+      "dip a toe into",
+      "dip my toe into",
+      "dip a toe in the water"
+    ],
+    "ko": "(조심스럽게) 살짝 발을 담가 보다",
+    "ex": "I'm [dipping my toe into] investing with a small amount.",
+    "exKo": "소액으로 투자에 살짝 발을 담가 보는 중이야.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "testwater",
+    "nuance": "아주 조금만 \"맛보기로 시작\"",
+    "trap": [
+      "sound out",
+      "go all in",
+      "take the plunge"
+    ]
+  },
+  {
+    "id": "d170",
+    "en": "get a feel for",
+    "alt": [
+      "getting a feel for",
+      "get the feel of"
+    ],
+    "ko": "(~에 대한) 감을 잡다",
+    "ex": "Spend your first week [getting a feel for] the team.",
+    "exKo": "첫 주는 팀 분위기 감을 잡는 데 써요.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "testwater",
+    "nuance": "겪어 보면서 \"감을 잡다\"",
+    "trap": [
+      "take the plunge",
+      "float",
+      "go all in"
+    ]
+  },
+  {
+    "id": "d171",
+    "en": "take the plunge",
+    "alt": [
+      "took the plunge"
+    ],
+    "ko": "(고민 끝에) 과감히 결정하다, 뛰어들다",
+    "ex": "After years of thinking about it, she finally [took the plunge] and started her own business.",
+    "exKo": "몇 년을 고민하다 그녀는 마침내 과감히 창업했다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "testwater",
+    "nuance": "반대: 망설이다 \"과감히 뛰어들다\"",
+    "opp": true,
+    "trap": [
+      "test the waters",
+      "dip a toe in",
+      "sound out"
+    ]
+  },
+  {
+    "id": "d172",
+    "en": "go all in",
+    "alt": [
+      "all in"
+    ],
+    "ko": "(모든 걸 걸고) 올인하다",
+    "ex": "We decided to [go all in] on the new product.",
+    "exKo": "우리는 신제품에 올인하기로 했다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "testwater",
+    "nuance": "반대: 조금씩이 아니라 \"전부 걸다\"",
+    "opp": true,
+    "trap": [
+      "test the waters",
+      "sound out",
+      "get a feel for"
+    ]
+  },
+  {
+    "id": "d173",
+    "en": "hit a wall",
+    "alt": [
+      "hit the wall"
+    ],
+    "ko": "(한계에 부딪혀) 더는 진전이 없다",
+    "ex": "I've [hit a wall] with this essay. I can't write another word.",
+    "exKo": "이 에세이 완전히 막혔어. 한 줄도 더 못 쓰겠어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "snag",
+    "nuance": "한계에 막혀 \"더는 못 나아감\"",
+    "trap": [
+      "make headway",
+      "smooth sailing",
+      "get back on track"
+    ]
+  },
+  {
+    "id": "d174",
+    "en": "run into",
+    "alt": [
+      "ran into",
+      "run into trouble"
+    ],
+    "ko": "(문제에) 부딪히다, 맞닥뜨리다",
+    "ex": "We [ran into] some technical problems.",
+    "exKo": "기술적인 문제에 좀 부딪혔어요.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "snag",
+    "nuance": "가장 기본. run into + 문제",
+    "trap": [
+      "get bogged down",
+      "hit a wall",
+      "get back on track"
+    ]
+  },
+  {
+    "id": "d175",
+    "en": "a bump in the road",
+    "alt": [
+      "bump in the road"
+    ],
+    "ko": "일시적인 작은 난관",
+    "ex": "It's just [a bump in the road]. We'll be fine.",
+    "exKo": "그냥 잠깐의 걸림돌일 뿐이야. 괜찮을 거야.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "snag",
+    "nuance": "\"잠깐의\" 작은 걸림돌 (명사)",
+    "trap": [
+      "a deadlock",
+      "smooth sailing",
+      "headway"
+    ]
+  },
+  {
+    "id": "d176",
+    "en": "smooth sailing",
+    "alt": [
+      "plain sailing"
+    ],
+    "ko": "순조로운 진행",
+    "ex": "Once we fixed the bug, it was [smooth sailing].",
+    "exKo": "버그를 고친 뒤로는 순조로웠어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "snag",
+    "nuance": "반대: 걸림돌 없이 \"순항\"",
+    "opp": true,
+    "trap": [
+      "a bump in the road",
+      "a deadlock",
+      "a snag"
+    ]
+  },
+  {
+    "id": "d177",
+    "en": "tend to",
+    "alt": [
+      "tends to"
+    ],
+    "ko": "~하는 편이다, ~하는 경향이 있다",
+    "ex": "I [tend to] wake up early on weekends.",
+    "exKo": "나는 주말에 일찍 깨는 편이야.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "prone",
+    "nuance": "중립적 \"습관·경향\". + 동사 (⚠️ tend to + 명사 = 돌보다)",
+    "trap": [
+      "susceptible to",
+      "subject to",
+      "immune to"
+    ]
+  },
+  {
+    "id": "d178",
+    "en": "be likely to",
+    "alt": [
+      "likely to"
+    ],
+    "ko": "~할 것 같다, ~할 가능성이 높다",
+    "ex": "It's [likely to] rain this afternoon.",
+    "exKo": "오후에 비가 올 것 같아.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "prone",
+    "nuance": "중립적 \"가능성\". + 동사",
+    "trap": [
+      "prone to",
+      "tend to",
+      "subject to"
+    ]
+  },
+  {
+    "id": "d179",
+    "en": "be inclined to",
+    "alt": [
+      "inclined to"
+    ],
+    "ko": "~하고 싶은 마음이 들다, ~하는 쪽이다",
+    "ex": "I'm [inclined to] agree with you.",
+    "exKo": "네 말에 동의하는 쪽이야.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "prone",
+    "nuance": "\"마음·의향\"이 기울다. + 동사",
+    "trap": [
+      "prone to",
+      "liable to",
+      "subject to"
+    ]
+  },
+  {
+    "id": "d180",
+    "en": "be bound to",
+    "alt": [
+      "bound to"
+    ],
+    "ko": "틀림없이 ~하게 되어 있다",
+    "ex": "If you keep practicing, you're [bound to] improve.",
+    "exKo": "계속 연습하면 실력은 늘게 되어 있어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "prone",
+    "nuance": "\"틀림없이\" 그렇게 된다. + 동사",
+    "trap": [
+      "prone to",
+      "subject to",
+      "susceptible to"
+    ]
+  },
+  {
+    "id": "d181",
+    "en": "be unlikely to",
+    "alt": [
+      "unlikely to",
+      "not likely to"
+    ],
+    "ko": "~할 것 같지 않다",
+    "ex": "He's [unlikely to] change his mind.",
+    "exKo": "그가 마음을 바꿀 것 같지는 않아.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "prone",
+    "nuance": "반대: 가능성이 \"낮다\". + 동사",
+    "opp": true,
+    "trap": [
+      "prone to",
+      "bound to",
+      "subject to"
+    ]
   }
 ]
