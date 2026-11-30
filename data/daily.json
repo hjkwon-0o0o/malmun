@@ -107,7 +107,14 @@
     "ex": "Pizza tonight? — Yeah, [I'm down].",
     "exKo": "오늘 밤 피자 어때? — 응, 콜.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "im",
+    "nuance": "\"나도 할래, 콜\"",
+    "trap": [
+      "I'm good",
+      "I'm beat",
+      "I'm all set"
+    ]
   },
   {
     "id": "d010",
@@ -154,7 +161,14 @@
     "ex": "I forgot to book the table. [That's on me].",
     "exKo": "내가 예약하는 걸 깜빡했어. 그건 내 탓이야.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "onme",
+    "nuance": "⚠️ \"내 탓이야\" (계산 아님)",
+    "trap": [
+      "It's on me",
+      "I'm sold",
+      "Be my guest"
+    ]
   },
   {
     "id": "d014",
@@ -296,7 +310,14 @@
     "ex": "[Keep me posted] on how the interview goes.",
     "exKo": "면접 어떻게 되는지 계속 알려줘.",
     "tag": "conversation",
-    "lv": 1
+    "lv": 1,
+    "group": "update",
+    "nuance": "\"앞으로\" 계속 알려줘",
+    "trap": [
+      "hear me out",
+      "bear with me",
+      "walk me through"
+    ]
   },
   {
     "id": "d026",
@@ -943,7 +964,14 @@
     "ex": "[Fair enough], I get your point.",
     "exKo": "일리 있네, 무슨 말인지 알겠어.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "agree",
+    "nuance": "이유를 듣고 \"인정\"",
+    "trap": [
+      "You can say that again",
+      "I'm not buying it",
+      "Beats me"
+    ]
   },
   {
     "id": "d081",
@@ -963,7 +991,14 @@
     "ex": "[Don't get me wrong], I like him.",
     "exKo": "오해하지 마, 나 걔 좋아해.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "segue",
+    "nuance": "불만 말하기 전 \"오해는 마\"",
+    "trap": [
+      "Speaking of which",
+      "Let me get this straight",
+      "So much for"
+    ]
   },
   {
     "id": "d083",
@@ -973,7 +1008,14 @@
     "ex": "[For what it's worth], I think you did well.",
     "exKo": "도움이 될지 모르겠지만 난 네가 잘했다고 생각해.",
     "tag": "conversation",
-    "lv": 3
+    "lv": 3,
+    "group": "segue",
+    "nuance": "조심스럽게 의견 낼 때",
+    "trap": [
+      "Speaking of which",
+      "Let me get this straight",
+      "So much for"
+    ]
   },
   {
     "id": "d084",
@@ -1043,7 +1085,14 @@
     "ex": "Work is exhausting. — [Tell me about it].",
     "exKo": "일 너무 힘들어. — 그러니까 말이야.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "tell",
+    "nuance": "\"내 말이!\" (말해 달라는 뜻 아님)",
+    "trap": [
+      "I told you so",
+      "I can't tell",
+      "You never can tell"
+    ]
   },
   {
     "id": "d091",
@@ -1247,7 +1296,15 @@
     "ex": "He says he forgot, but [I'm not buying it].",
     "exKo": "깜빡했다는데 난 못 믿겠어.",
     "tag": "conversation",
-    "lv": 2
+    "lv": 2,
+    "group": "agree",
+    "nuance": "반대: \"안 믿어\"",
+    "trap": [
+      "Fair enough",
+      "You have a point",
+      "I feel you"
+    ],
+    "opp": true
   },
   {
     "id": "d111",
@@ -1379,7 +1436,14 @@
     "ex": "Don't worry, [it's on me].",
     "exKo": "걱정 마, 내가 쏠게.",
     "tag": "conversation",
-    "lv": 1
+    "lv": 1,
+    "group": "onme",
+    "nuance": "\"내가 쏠게\"",
+    "trap": [
+      "That's on me",
+      "I'm in",
+      "My bad"
+    ]
   },
   {
     "id": "d123",
@@ -1389,7 +1453,14 @@
     "ex": "[Help yourself] to some snacks.",
     "exKo": "간식 마음껏 먹어.",
     "tag": "conversation",
-    "lv": 1
+    "lv": 1,
+    "group": "permit",
+    "nuance": "음식·물건을 \"편하게 가져가\"",
+    "trap": [
+      "Suit yourself",
+      "Have it your way",
+      "You do you"
+    ]
   },
   {
     "id": "d124",
@@ -3090,5 +3161,1116 @@
       "come down with",
       "come up with"
     ]
+  },
+  {
+    "id": "d230",
+    "en": "I can tell",
+    "alt": [],
+    "ko": "딱 봐도 알겠어",
+    "ex": "I'm so exhausted today. — [I can tell].",
+    "exKo": "오늘 진짜 피곤해. — 딱 봐도 알겠어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "tell",
+    "nuance": "\"지금\" 보니까 알겠어",
+    "trap": [
+      "I could tell",
+      "I told you so",
+      "You never can tell"
+    ]
+  },
+  {
+    "id": "d231",
+    "en": "I could tell",
+    "alt": [],
+    "ko": "(그때) 나도 알아챘어",
+    "ex": "She was upset yesterday. — Yeah, [I could tell].",
+    "exKo": "어제 걔 기분 안 좋았어. — 응, 나도 그때 알아챘어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "tell",
+    "nuance": "과거: \"그때 알아챘어\"",
+    "trap": [
+      "I can't tell",
+      "I told you so",
+      "You're telling me"
+    ]
+  },
+  {
+    "id": "d232",
+    "en": "I can't tell",
+    "alt": [],
+    "ko": "잘 모르겠어, 구분이 안 돼",
+    "ex": "Is this real leather? — Honestly, [I can't tell].",
+    "exKo": "이거 진짜 가죽이야? — 솔직히 구분이 안 돼.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "tell",
+    "nuance": "\"봐도 모르겠어 / 구분 안 돼\"",
+    "trap": [
+      "I could tell",
+      "I told you so",
+      "You're telling me"
+    ]
+  },
+  {
+    "id": "d233",
+    "en": "I told you so",
+    "alt": [
+      "told you so"
+    ],
+    "ko": "내가 뭐랬어, 그럴 거라고 했잖아",
+    "ex": "The store was closed. — See? [I told you so].",
+    "exKo": "가게 문 닫았더라. — 봐, 내가 뭐랬어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "tell",
+    "nuance": "\"내 말 맞았지?\"",
+    "trap": [
+      "I can tell",
+      "You never can tell",
+      "Tell me about it"
+    ]
+  },
+  {
+    "id": "d234",
+    "en": "You never can tell",
+    "alt": [
+      "you never know",
+      "you can never tell"
+    ],
+    "ko": "사람 일은 모르는 거야",
+    "ex": "He might change his mind. [You never can tell].",
+    "exKo": "걔 마음 바꿀 수도 있어. 사람 일은 모르는 거야.",
+    "tag": "conversation",
+    "lv": 3,
+    "group": "tell",
+    "nuance": "\"앞일은 모르는 거야\"",
+    "trap": [
+      "I told you so",
+      "I can tell",
+      "You're telling me"
+    ]
+  },
+  {
+    "id": "d235",
+    "en": "You're telling me",
+    "alt": [],
+    "ko": "내 말이! (나도 완전 겪어 봐서 알아)",
+    "ex": "This exam is so hard. — [You're telling me]!",
+    "exKo": "이 시험 진짜 어렵다. — 내 말이!",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "tell",
+    "nuance": "\"내 말이!\" (Tell me about it과 같은 뜻)",
+    "trap": [
+      "I told you so",
+      "I can't tell",
+      "You never can tell"
+    ]
+  },
+  {
+    "id": "d236",
+    "en": "I see where you're coming from",
+    "alt": [
+      "i see where youre coming from"
+    ],
+    "ko": "네가 왜 그렇게 생각하는지 알겠어",
+    "ex": "[I see where you're coming from], but I still disagree.",
+    "exKo": "네가 왜 그렇게 생각하는지는 알겠는데, 그래도 난 반대야.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "agree",
+    "nuance": "상대 입장을 \"이해\"한다 (동의까지는 아님)",
+    "trap": [
+      "You can say that again",
+      "I couldn't care less",
+      "I'm not buying it"
+    ]
+  },
+  {
+    "id": "d237",
+    "en": "You can say that again",
+    "alt": [],
+    "ko": "완전 동감이야",
+    "ex": "It's freezing today. — [You can say that again].",
+    "exKo": "오늘 진짜 춥다. — 완전 동감이야.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "agree",
+    "nuance": "\"완전 동감\" 강한 맞장구",
+    "trap": [
+      "I wouldn't go that far",
+      "I'm not buying it",
+      "Fair enough"
+    ]
+  },
+  {
+    "id": "d238",
+    "en": "You have a point",
+    "alt": [
+      "you've got a point",
+      "good point"
+    ],
+    "ko": "일리 있네",
+    "ex": "We should leave early to avoid traffic. — Hmm, [you have a point].",
+    "exKo": "차 막히니까 일찍 나가야 해. — 음, 일리 있네.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "agree",
+    "nuance": "의견에 \"일리 있다\"",
+    "trap": [
+      "I feel you",
+      "I'm not buying it",
+      "I wouldn't go that far"
+    ]
+  },
+  {
+    "id": "d239",
+    "en": "I feel you",
+    "alt": [],
+    "ko": "네 마음 이해해",
+    "ex": "I'm so stressed about this exam. — [I feel you].",
+    "exKo": "이번 시험 때문에 너무 스트레스야. — 그 마음 알지.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "agree",
+    "nuance": "\"감정\"에 공감",
+    "trap": [
+      "You have a point",
+      "I'm not buying it",
+      "I wouldn't go that far"
+    ]
+  },
+  {
+    "id": "d240",
+    "en": "I wouldn't go that far",
+    "alt": [],
+    "ko": "그 정도까지는 아닌 것 같아",
+    "ex": "He's the worst boss ever. — Hmm, [I wouldn't go that far].",
+    "exKo": "걔 역대 최악의 상사야. — 음, 그 정도까진 아닌 것 같은데.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "agree",
+    "nuance": "반대: 부드럽게 \"그 정도는 아냐\"",
+    "opp": true,
+    "trap": [
+      "You can say that again",
+      "I feel you",
+      "Fair enough"
+    ]
+  },
+  {
+    "id": "d241",
+    "en": "I figured",
+    "alt": [],
+    "ko": "그럴 줄 알았어",
+    "ex": "The meeting got canceled. — Yeah, [I figured].",
+    "exKo": "회의 취소됐대. — 응, 그럴 줄 알았어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "figure",
+    "nuance": "\"그럴 줄 알았어\" (예상했음)",
+    "trap": [
+      "Go figure",
+      "I take it",
+      "You don't say"
+    ]
+  },
+  {
+    "id": "d242",
+    "en": "That figures",
+    "alt": [
+      "figures"
+    ],
+    "ko": "역시 그렇지, 그럴 줄 알았다",
+    "ex": "The cheapest one broke first. — [That figures].",
+    "exKo": "제일 싼 게 제일 먼저 고장 났어. — 역시 그렇지.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "figure",
+    "nuance": "예상대로라 \"역시나\" (Figures. 로도)",
+    "trap": [
+      "Go figure",
+      "I take it",
+      "I wouldn't be surprised"
+    ]
+  },
+  {
+    "id": "d243",
+    "en": "That tracks",
+    "alt": [],
+    "ko": "앞뒤가 맞네, 그럴 만하네",
+    "ex": "He's always tired because he has a newborn. — Oh, [that tracks].",
+    "exKo": "갓난아기가 있어서 늘 피곤한 거래. — 아, 그럼 말 되네.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "figure",
+    "nuance": "설명을 듣고 \"앞뒤가 맞네\" (요즘 구어)",
+    "trap": [
+      "Go figure",
+      "I take it",
+      "Beats me"
+    ]
+  },
+  {
+    "id": "d244",
+    "en": "No wonder",
+    "alt": [],
+    "ko": "어쩐지",
+    "ex": "She used to be a pro player. — [No wonder] she's so good!",
+    "exKo": "걔 예전에 프로 선수였대. — 어쩐지 잘하더라!",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "figure",
+    "nuance": "이유를 듣고 \"어쩐지!\"",
+    "trap": [
+      "Go figure",
+      "I figured",
+      "That tracks"
+    ]
+  },
+  {
+    "id": "d245",
+    "en": "I take it",
+    "alt": [],
+    "ko": "~인가 보구나 (짐작)",
+    "ex": "[I take it] you didn't like the movie.",
+    "exKo": "영화 별로였나 보구나.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "figure",
+    "nuance": "표정·상황 보고 \"~인가 보네\"",
+    "trap": [
+      "Go figure",
+      "That tracks",
+      "Beats me"
+    ]
+  },
+  {
+    "id": "d246",
+    "en": "I wouldn't be surprised",
+    "alt": [],
+    "ko": "그래도 별로 안 놀랄 듯",
+    "ex": "I think he's going to quit. — [I wouldn't be surprised].",
+    "exKo": "걔 곧 퇴사할 것 같아. — 그래도 별로 안 놀랄 듯.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "figure",
+    "nuance": "\"그럴 수도 있겠다\" 앞일 예상",
+    "trap": [
+      "Go figure",
+      "I take it",
+      "That tracks"
+    ]
+  },
+  {
+    "id": "d247",
+    "en": "Go figure",
+    "alt": [],
+    "ko": "참 알다가도 모르겠다",
+    "ex": "He failed the easy test but passed the hard one. [Go figure].",
+    "exKo": "쉬운 시험은 떨어지고 어려운 건 붙었대. 참 알다가도 모르겠어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "figure",
+    "nuance": "반대: 예상과 달라 \"이해가 안 되네\"",
+    "opp": true,
+    "trap": [
+      "That figures",
+      "No wonder",
+      "That tracks"
+    ]
+  },
+  {
+    "id": "d248",
+    "en": "Be my guest",
+    "alt": [],
+    "ko": "얼마든지 해, 그러세요",
+    "ex": "Can I use your charger? — [Be my guest].",
+    "exKo": "충전기 좀 써도 돼? — 얼마든지.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "permit",
+    "nuance": "흔쾌히 \"얼마든지\"",
+    "trap": [
+      "Suit yourself",
+      "Have it your way",
+      "Don't mind me"
+    ]
+  },
+  {
+    "id": "d249",
+    "en": "By all means",
+    "alt": [],
+    "ko": "물론이지, 얼마든지",
+    "ex": "May I join you? — [By all means].",
+    "exKo": "같이 앉아도 될까요? — 물론이죠.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "permit",
+    "nuance": "정중하게 \"물론이죠\"",
+    "trap": [
+      "Suit yourself",
+      "Have it your way",
+      "Help yourself"
+    ]
+  },
+  {
+    "id": "d250",
+    "en": "Go ahead",
+    "alt": [],
+    "ko": "그렇게 해, 먼저 해",
+    "ex": "Can I ask you something? — Sure, [go ahead].",
+    "exKo": "뭐 하나 물어봐도 돼? — 그럼, 물어봐.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "permit",
+    "nuance": "\"그래, 해\" 가장 기본",
+    "trap": [
+      "Help yourself",
+      "Suit yourself",
+      "Have it your way"
+    ]
+  },
+  {
+    "id": "d251",
+    "en": "Suit yourself",
+    "alt": [],
+    "ko": "좋을 대로 해 (약간 서운하게)",
+    "ex": "I don't want to come with you guys. — [Suit yourself].",
+    "exKo": "너희랑 같이 안 갈래. — 좋을 대로 해.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "permit",
+    "nuance": "무심하게 \"알아서 해\"",
+    "opp": true,
+    "trap": [
+      "Help yourself",
+      "By all means",
+      "Be my guest"
+    ]
+  },
+  {
+    "id": "d252",
+    "en": "Have it your way",
+    "alt": [],
+    "ko": "네 마음대로 해 (포기)",
+    "ex": "I'm not changing my mind. — Fine, [have it your way].",
+    "exKo": "나 마음 안 바꿔. — 그래, 네 맘대로 해.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "permit",
+    "nuance": "설득 포기하고 \"맘대로 해\"",
+    "opp": true,
+    "trap": [
+      "Help yourself",
+      "By all means",
+      "Be my guest"
+    ]
+  },
+  {
+    "id": "d253",
+    "en": "Knock yourself out",
+    "alt": [],
+    "ko": "마음껏 해 (난 빠질게)",
+    "ex": "I'm going to clean the whole garage today. — [Knock yourself out].",
+    "exKo": "오늘 차고 전부 청소할 거야. — 마음껏 해 봐.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "permit",
+    "nuance": "\"마음껏 해, 난 안 끼지만\"",
+    "opp": true,
+    "trap": [
+      "Help yourself",
+      "By all means",
+      "Have it your way"
+    ]
+  },
+  {
+    "id": "d254",
+    "en": "You do you",
+    "alt": [],
+    "ko": "넌 네 방식대로 해",
+    "ex": "I'm wearing shorts in winter. — Hey, [you do you].",
+    "exKo": "나 겨울에 반바지 입을 거야. — 뭐, 너 하고 싶은 대로 해.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "permit",
+    "nuance": "취향 존중 \"너답게 해\"",
+    "opp": true,
+    "trap": [
+      "Help yourself",
+      "By all means",
+      "Be my guest"
+    ]
+  },
+  {
+    "id": "d255",
+    "en": "You don't say",
+    "alt": [],
+    "ko": "오~ 그래? (그걸 누가 몰라, 비꼼)",
+    "ex": "Summer is hot. — [You don't say].",
+    "exKo": "여름은 덥대. — 오~ 그래? 몰랐네.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "sarcasm",
+    "nuance": "뻔한 말에 \"그걸 누가 몰라\" (비꼼)",
+    "trap": [
+      "Says who",
+      "Fat chance",
+      "As if"
+    ]
+  },
+  {
+    "id": "d256",
+    "en": "Big deal",
+    "alt": [],
+    "ko": "뭐 대수라고",
+    "ex": "He has a new car. — So? [Big deal].",
+    "exKo": "걔 새 차 샀대. — 그래서? 뭐 대수라고.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "sarcasm",
+    "nuance": "\"그게 뭐 어때서\"",
+    "trap": [
+      "You wish",
+      "As if",
+      "Says who"
+    ]
+  },
+  {
+    "id": "d257",
+    "en": "Fat chance",
+    "alt": [],
+    "ko": "그럴 리가, 퍽이나",
+    "ex": "Maybe he'll pay you back. — [Fat chance].",
+    "exKo": "걔가 돈 갚을 수도 있잖아. — 그럴 리가.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "sarcasm",
+    "nuance": "가능성 \"제로\"",
+    "trap": [
+      "Big deal",
+      "You don't say",
+      "Says who"
+    ]
+  },
+  {
+    "id": "d258",
+    "en": "You wish",
+    "alt": [],
+    "ko": "꿈 깨셔",
+    "ex": "I'll beat you this time. — [You wish]!",
+    "exKo": "이번엔 내가 이긴다. — 꿈 깨셔!",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "sarcasm",
+    "nuance": "\"꿈 깨\" 장난스럽게",
+    "trap": [
+      "Big deal",
+      "You don't say",
+      "So be it"
+    ]
+  },
+  {
+    "id": "d259",
+    "en": "As if",
+    "alt": [],
+    "ko": "퍽이나, 말도 안 돼",
+    "ex": "He said he'd clean the kitchen. — Ha, [as if]!",
+    "exKo": "걔가 부엌 청소하겠대. — 하, 퍽이나!",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "sarcasm",
+    "nuance": "\"퍽이나 그러겠다\"",
+    "trap": [
+      "Big deal",
+      "Says who",
+      "So be it"
+    ]
+  },
+  {
+    "id": "d260",
+    "en": "Says who?",
+    "alt": [
+      "says who"
+    ],
+    "ko": "누가 그래?",
+    "ex": "You can't wear that to work. — [Says who]?",
+    "exKo": "그거 입고 출근하면 안 돼. — 누가 그래?",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "sarcasm",
+    "nuance": "\"누가 그래?\" 반박",
+    "trap": [
+      "As if",
+      "Fat chance",
+      "Big deal"
+    ]
+  },
+  {
+    "id": "d261",
+    "en": "Give me a break",
+    "alt": [],
+    "ko": "아 좀 그만해, 말도 안 돼",
+    "ex": "You want me to work this weekend too? [Give me a break].",
+    "exKo": "이번 주말에도 일하라고? 아 좀 봐줘.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "sarcasm",
+    "nuance": "\"아 좀 봐줘 / 말이 돼?\"",
+    "trap": [
+      "You wish",
+      "You don't say",
+      "So be it"
+    ]
+  },
+  {
+    "id": "d262",
+    "en": "Fill me in",
+    "alt": [],
+    "ko": "무슨 일 있었는지 알려줘",
+    "ex": "I missed the meeting. Can you [fill me in]?",
+    "exKo": "회의 못 갔어. 무슨 얘기 나왔는지 알려줄래?",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "update",
+    "nuance": "놓친 \"일·내용\"을 알려줘",
+    "trap": [
+      "walk me through",
+      "keep me posted",
+      "hear me out"
+    ]
+  },
+  {
+    "id": "d263",
+    "en": "Catch me up",
+    "alt": [
+      "catch me up on"
+    ],
+    "ko": "그동안 있었던 일 알려줘",
+    "ex": "I've been away for a week. [Catch me up]!",
+    "exKo": "일주일 자리 비웠어. 그동안 있었던 일 알려줘!",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "update",
+    "nuance": "밀린 \"근황\"을 알려줘",
+    "trap": [
+      "keep me posted",
+      "hear me out",
+      "bear with me"
+    ]
+  },
+  {
+    "id": "d264",
+    "en": "Walk me through it",
+    "alt": [
+      "walk me through"
+    ],
+    "ko": "차근차근 설명해 줘",
+    "ex": "I don't get how this works. Can you [walk me through it]?",
+    "exKo": "이거 어떻게 되는 건지 모르겠어. 차근차근 설명해 줄래?",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "update",
+    "nuance": "\"한 단계씩\" 설명해 줘",
+    "trap": [
+      "keep me posted",
+      "hear me out",
+      "bear with me"
+    ]
+  },
+  {
+    "id": "d265",
+    "en": "Hear me out",
+    "alt": [],
+    "ko": "일단 내 말 끝까지 들어봐",
+    "ex": "I know it sounds crazy, but [hear me out].",
+    "exKo": "말도 안 되게 들리는 거 아는데, 일단 끝까지 들어봐.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "update",
+    "nuance": "반대 방향: 내 말을 \"들어줘\"",
+    "opp": true,
+    "trap": [
+      "fill me in",
+      "catch me up",
+      "keep me posted"
+    ]
+  },
+  {
+    "id": "d266",
+    "en": "Bear with me",
+    "alt": [],
+    "ko": "조금만 기다려 줘, 양해해 줘",
+    "ex": "[Bear with me] for a second. I'm looking for the file.",
+    "exKo": "잠깐만 기다려 줘. 파일 찾는 중이야.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "update",
+    "nuance": "반대 방향: 조금만 \"기다려줘\"",
+    "opp": true,
+    "trap": [
+      "fill me in",
+      "catch me up",
+      "walk me through"
+    ]
+  },
+  {
+    "id": "d267",
+    "en": "Come to think of it",
+    "alt": [],
+    "ko": "그러고 보니",
+    "ex": "[Come to think of it], I haven't seen her in weeks.",
+    "exKo": "그러고 보니 몇 주째 그녀를 못 봤네.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "segue",
+    "nuance": "문득 떠올라 \"그러고 보니\"",
+    "trap": [
+      "For what it's worth",
+      "Don't get me wrong",
+      "If anything"
+    ]
+  },
+  {
+    "id": "d268",
+    "en": "Now that you mention it",
+    "alt": [],
+    "ko": "네가 말하니까 생각났는데",
+    "ex": "Was he upset? — [Now that you mention it], he did look upset.",
+    "exKo": "걔 기분 안 좋았어? — 네가 말하니까 생각나는데, 그래 보이긴 했어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "segue",
+    "nuance": "상대 말을 듣고 \"듣고 보니\"",
+    "trap": [
+      "For what it's worth",
+      "Don't get me wrong",
+      "Let me get this straight"
+    ]
+  },
+  {
+    "id": "d269",
+    "en": "Speaking of which",
+    "alt": [
+      "speaking of"
+    ],
+    "ko": "말이 나온 김에",
+    "ex": "We're out of coffee. [Speaking of which], did you buy milk?",
+    "exKo": "커피 다 떨어졌어. 말 나온 김에, 우유 샀어?",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "segue",
+    "nuance": "방금 나온 화제에 \"말 나온 김에\"",
+    "trap": [
+      "Don't get me wrong",
+      "If anything",
+      "For what it's worth"
+    ]
+  },
+  {
+    "id": "d270",
+    "en": "If anything",
+    "alt": [],
+    "ko": "오히려, 굳이 따지자면",
+    "ex": "The medicine didn't help. [If anything], I feel worse.",
+    "exKo": "약이 효과가 없었어. 오히려 더 안 좋아.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "segue",
+    "nuance": "\"오히려 반대로\"",
+    "trap": [
+      "Speaking of which",
+      "For what it's worth",
+      "Now that you mention it"
+    ]
+  },
+  {
+    "id": "d271",
+    "en": "Let me get this straight",
+    "alt": [],
+    "ko": "내가 제대로 이해한 건지 확인해 볼게",
+    "ex": "[Let me get this straight]. You quit your job yesterday?",
+    "exKo": "잠깐 정리해 보자. 너 어제 회사 그만뒀다고?",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "segue",
+    "nuance": "놀라서 \"정리해 보자, 그러니까…\"",
+    "trap": [
+      "Speaking of which",
+      "Don't get me wrong",
+      "If anything"
+    ]
+  },
+  {
+    "id": "d272",
+    "en": "I'm good",
+    "alt": [],
+    "ko": "괜찮아요, 사양할게요",
+    "ex": "Do you want some more? — No thanks, [I'm good].",
+    "exKo": "좀 더 줄까? — 아니, 괜찮아.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "im",
+    "nuance": "⚠️ \"좋아\"가 아니라 \"괜찮아(사양)\"",
+    "trap": [
+      "I'm in",
+      "I'm sold",
+      "I'm down"
+    ]
+  },
+  {
+    "id": "d273",
+    "en": "I'm in",
+    "alt": [],
+    "ko": "나도 낄게",
+    "ex": "We're going bowling tonight. Want to come? — [I'm in]!",
+    "exKo": "오늘 밤 볼링 가는데 갈래? — 나도 낄래!",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "im",
+    "nuance": "\"나도 낄게\"",
+    "trap": [
+      "I'm good",
+      "I'm beat",
+      "I'm all set"
+    ]
+  },
+  {
+    "id": "d274",
+    "en": "I'm sold",
+    "alt": [],
+    "ko": "설득됐어, 넘어갔어",
+    "ex": "It also comes with free shipping. — Okay, [I'm sold].",
+    "exKo": "무료 배송도 돼. — 오케이, 넘어갔다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "im",
+    "nuance": "\"설득됐어, 살게\"",
+    "trap": [
+      "I'm good",
+      "I'm beat",
+      "I'm screwed"
+    ]
+  },
+  {
+    "id": "d275",
+    "en": "I'm all set",
+    "alt": [],
+    "ko": "다 됐어, 더 필요한 거 없어",
+    "ex": "Do you need anything else? — No, [I'm all set], thanks.",
+    "exKo": "더 필요한 거 있으세요? — 아뇨, 다 됐어요. 감사해요.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "im",
+    "nuance": "\"준비 끝, 필요한 거 없어\"",
+    "trap": [
+      "I'm in",
+      "I'm sold",
+      "I'm down"
+    ]
+  },
+  {
+    "id": "d276",
+    "en": "I'm beat",
+    "alt": [],
+    "ko": "완전 녹초야",
+    "ex": "Want to go out tonight? — Sorry, [I'm beat].",
+    "exKo": "오늘 밤 놀러 갈래? — 미안, 완전 녹초야.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "im",
+    "nuance": "\"완전 지쳤어\"",
+    "trap": [
+      "I'm in",
+      "I'm sold",
+      "I'm all set"
+    ]
+  },
+  {
+    "id": "d277",
+    "en": "I'm screwed",
+    "alt": [],
+    "ko": "나 망했어",
+    "ex": "I forgot my passport at home. [I'm screwed].",
+    "exKo": "여권을 집에 두고 왔어. 나 망했다.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "im",
+    "nuance": "\"망했다\"",
+    "trap": [
+      "I'm sold",
+      "I'm all set",
+      "I'm in"
+    ]
+  },
+  {
+    "id": "d278",
+    "en": "Beats me",
+    "alt": [],
+    "ko": "나도 모르겠는데",
+    "ex": "Why is the printer broken again? — [Beats me].",
+    "exKo": "프린터 왜 또 고장 났어? — 나도 모르겠는데.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "dunno",
+    "nuance": "\"전혀 모르겠어\"",
+    "trap": [
+      "I figured",
+      "Says who",
+      "I'm sold"
+    ]
+  },
+  {
+    "id": "d279",
+    "en": "Search me",
+    "alt": [],
+    "ko": "나한테 물어봐도 몰라",
+    "ex": "Where did Tom go? — [Search me].",
+    "exKo": "톰 어디 갔어? — 나한테 물어도 몰라.",
+    "tag": "conversation",
+    "lv": 3,
+    "group": "dunno",
+    "nuance": "\"(뒤져 봐도) 몰라\"",
+    "trap": [
+      "I figured",
+      "Big deal",
+      "I'm in"
+    ]
+  },
+  {
+    "id": "d280",
+    "en": "For all I know",
+    "alt": [],
+    "ko": "(잘은 모르지만) 어쩌면 ~일지도",
+    "ex": "Where's Tom? — No idea. [For all I know], he's still in bed.",
+    "exKo": "톰 어디 있어? — 몰라. 어쩌면 아직 자고 있을지도.",
+    "tag": "conversation",
+    "lv": 3,
+    "group": "dunno",
+    "nuance": "\"내가 아는 게 없어서 ~일 수도\"",
+    "trap": [
+      "Speaking of which",
+      "If anything",
+      "Beats me"
+    ]
+  },
+  {
+    "id": "d281",
+    "en": "I bet",
+    "alt": [
+      "i'll bet"
+    ],
+    "ko": "그랬겠네, 그러고도 남겠다",
+    "ex": "I worked twelve hours today. — [I bet] you're exhausted.",
+    "exKo": "오늘 12시간 일했어. — 진짜 피곤하겠다.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d282",
+    "en": "Don't mind me",
+    "alt": [],
+    "ko": "나 신경 쓰지 마",
+    "ex": "[Don't mind me]. I'm just grabbing my keys.",
+    "exKo": "나 신경 쓰지 마. 열쇠만 챙겨 갈게.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d283",
+    "en": "I can't help it",
+    "alt": [],
+    "ko": "나도 어쩔 수 없어",
+    "ex": "Stop laughing! — [I can't help it]!",
+    "exKo": "그만 웃어! — 나도 어쩔 수 없어!",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d284",
+    "en": "I can't be bothered",
+    "alt": [],
+    "ko": "귀찮아서 못 하겠어",
+    "ex": "Are you cooking tonight? — Nah, [I can't be bothered].",
+    "exKo": "오늘 밤 요리해? — 아니, 귀찮아.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d285",
+    "en": "I couldn't care less",
+    "alt": [
+      "i could care less"
+    ],
+    "ko": "진짜 알 바 아니야",
+    "ex": "Did you hear who won the award? — [I couldn't care less].",
+    "exKo": "누가 상 받았는지 들었어? — 진짜 관심 없어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d286",
+    "en": "I wouldn't put it past him",
+    "alt": [
+      "i wouldn't put it past her"
+    ],
+    "ko": "걔라면 그러고도 남지",
+    "ex": "Do you think he lied to us? — [I wouldn't put it past him].",
+    "exKo": "걔가 우리한테 거짓말한 것 같아? — 걔라면 그러고도 남지.",
+    "tag": "conversation",
+    "lv": 3
+  },
+  {
+    "id": "d287",
+    "en": "I stand corrected",
+    "alt": [],
+    "ko": "내가 틀렸네, 인정할게",
+    "ex": "Actually, the meeting is on Tuesday. — Oh, [I stand corrected].",
+    "exKo": "사실 회의는 화요일이야. — 아, 내가 틀렸네.",
+    "tag": "conversation",
+    "lv": 3
+  },
+  {
+    "id": "d288",
+    "en": "It's growing on me",
+    "alt": [
+      "growing on me"
+    ],
+    "ko": "점점 마음에 들어",
+    "ex": "I didn't like this song at first, but [it's growing on me].",
+    "exKo": "처음엔 이 노래 별로였는데 점점 좋아져.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d289",
+    "en": "rub me the wrong way",
+    "alt": [
+      "rubs me the wrong way",
+      "it rubs me the wrong way"
+    ],
+    "ko": "왠지 모르게 거슬리다",
+    "ex": "The way he talks [rubs me the wrong way].",
+    "exKo": "걔 말투가 왠지 모르게 거슬려.",
+    "tag": "conversation",
+    "lv": 3
+  },
+  {
+    "id": "d290",
+    "en": "not my thing",
+    "alt": [
+      "it's not my thing",
+      "isn't my thing"
+    ],
+    "ko": "내 취향은 아니야",
+    "ex": "Thanks, but camping [isn't my thing].",
+    "exKo": "고맙지만 캠핑은 내 취향이 아니야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d291",
+    "en": "so much for",
+    "alt": [
+      "so much for that"
+    ],
+    "ko": "~는 물 건너갔네",
+    "ex": "It started raining. [So much for] our picnic.",
+    "exKo": "비가 오기 시작했어. 소풍은 물 건너갔네.",
+    "tag": "conversation",
+    "lv": 3
+  },
+  {
+    "id": "d292",
+    "en": "play it by ear",
+    "alt": [
+      "let's play it by ear"
+    ],
+    "ko": "상황 봐서 결정하다",
+    "ex": "We don't have plans yet. Let's [play it by ear].",
+    "exKo": "아직 계획은 없어. 상황 봐서 정하자.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d293",
+    "en": "let's see how it goes",
+    "alt": [
+      "see how it goes"
+    ],
+    "ko": "일단 어떻게 되는지 보자",
+    "ex": "I'm not sure it'll work, but [let's see how it goes].",
+    "exKo": "잘될지 모르겠지만 일단 어떻게 되나 보자.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d294",
+    "en": "About time",
+    "alt": [
+      "it's about time"
+    ],
+    "ko": "드디어 하네, 진작 했어야지",
+    "ex": "I finally cleaned my room. — [About time]!",
+    "exKo": "드디어 방 청소했어. — 진작 했어야지!",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d295",
+    "en": "Not quite",
+    "alt": [],
+    "ko": "정확히 그런 건 아니야",
+    "ex": "So you're moving to Seoul? — [Not quite]. I'm moving near Seoul.",
+    "exKo": "서울로 이사 가? — 정확히는 아니고, 서울 근처로 가.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d296",
+    "en": "So be it",
+    "alt": [],
+    "ko": "그렇다면 어쩔 수 없지",
+    "ex": "If they don't like it, [so be it].",
+    "exKo": "그 사람들이 싫다면 어쩔 수 없지.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d297",
+    "en": "Get over it",
+    "alt": [],
+    "ko": "이제 그만 신경 써, 잊어",
+    "ex": "It happened two years ago. [Get over it].",
+    "exKo": "2년 전 일이잖아. 이제 그만 잊어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d298",
+    "en": "What gives?",
+    "alt": [
+      "what gives"
+    ],
+    "ko": "대체 왜 그래?, 무슨 일이야?",
+    "ex": "You've been ignoring my texts. [What gives]?",
+    "exKo": "너 내 문자 계속 씹더라. 대체 왜 그래?",
+    "tag": "conversation",
+    "lv": 3
+  },
+  {
+    "id": "d299",
+    "en": "What's the catch?",
+    "alt": [
+      "whats the catch"
+    ],
+    "ko": "무슨 꿍꿍이야?, 숨은 조건이 뭐야?",
+    "ex": "A free phone? [What's the catch]?",
+    "exKo": "공짜 폰이라고? 숨은 조건이 뭔데?",
+    "tag": "conversation",
+    "lv": 2
   }
 ]

@@ -41,7 +41,14 @@
     "ex": "Can you [bring me up to speed] on the project?",
     "exKo": "그 프로젝트 현재 상황 좀 알려줄래요?",
     "tag": "business",
-    "lv": 3
+    "lv": 3,
+    "group": "update",
+    "nuance": "업무 \"현황\"을 따라잡게 해 줘",
+    "trap": [
+      "hear me out",
+      "bear with me",
+      "play it by ear"
+    ]
   },
   {
     "id": "b005",

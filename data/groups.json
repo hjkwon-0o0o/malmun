@@ -64,5 +64,48 @@
     "title": "come의 여러 얼굴",
     "kind": "faces",
     "tip": "up 일이 생기다 · up with 생각해 내다 · across 우연히 발견하다 · down with (병에) 걸리다 · through 해내다 · around 마음을 바꾸다. ⚠️ come up(생기다) ≠ come up with(생각해 내다)."
+  },
+  "tell": {
+    "title": "tell의 여러 얼굴",
+    "kind": "faces",
+    "tip": "I can tell 딱 봐도 알겠어(지금) · I could tell 그때 알아챘어 · I can't tell 모르겠어·구분 안 돼 · I told you so 내가 뭐랬어 · You never can tell 모르는 일이야 · You're telling me = Tell me about it 내 말이!"
+  },
+  "agree": {
+    "title": "맞장구 ↔ 부드러운 반박",
+    "tip": "이해: I see where you're coming from(동의까지는 아님) · I feel you(감정 공감) / 동의: You can say that again(완전 동감) · Fair enough(이유 인정) · You have a point(일리 있네). 반박: I wouldn't go that far(그 정도는 아냐) · I'm not buying it(안 믿어)."
+  },
+  "figure": {
+    "title": "예상 · 납득 리액션",
+    "tip": "I figured 그럴 줄 알았어 · That figures 역시나 · That tracks 앞뒤가 맞네 · No wonder 어쩐지 · I take it ~인가 보구나 · I wouldn't be surprised 그래도 안 놀랄 듯 ↔ Go figure 알다가도 모르겠다."
+  },
+  "permit": {
+    "title": "얼마든지 해 ↔ 네 맘대로 해",
+    "tip": "흔쾌히: Be my guest · By all means(정중) · Go ahead · Help yourself(음식·물건). 무심·체념: Suit yourself(알아서 해) · Have it your way(포기) · Knock yourself out(난 빠질게) · You do you(취향 존중)."
+  },
+  "sarcasm": {
+    "title": "비꼬기 · 딴지 리액션",
+    "tip": "You don't say(그걸 누가 몰라) · Big deal(뭐 대수라고) · Fat chance / As if(퍽이나) · You wish(꿈 깨) · Says who?(누가 그래?) · Give me a break(아 좀 봐줘). ⚠️ 친한 사이에서만, 말투 조심."
+  },
+  "update": {
+    "title": "알려줘 · 들어줘",
+    "tip": "알려줘: Fill me in(놓친 일) · Catch me up(밀린 근황) · Walk me through it(차근차근) · Bring me up to speed(업무 현황) · Keep me posted(앞으로 계속). 들어줘·기다려줘: Hear me out · Bear with me."
+  },
+  "segue": {
+    "title": "말 꺼내기 · 잇기",
+    "tip": "Come to think of it 그러고 보니 · Now that you mention it 듣고 보니 · Speaking of which 말 나온 김에 · For what it's worth 도움이 될진 모르지만 · Don't get me wrong 오해는 마 · If anything 오히려 · Let me get this straight 정리해 보자."
+  },
+  "im": {
+    "title": "I'm ___ 한마디",
+    "kind": "faces",
+    "tip": "I'm good 사양할게 · I'm down / I'm in 나도 할래 · I'm sold 넘어갔어 · I'm all set 다 됐어 · I'm beat 녹초 · I'm screwed 망했어. ⚠️ I'm good은 '좋아'가 아니라 '괜찮아요(사양)'."
+  },
+  "onme": {
+    "title": "on me의 두 얼굴",
+    "kind": "faces",
+    "tip": "It's on me = 내가 낼게 · That's on me = 내 탓이야."
+  },
+  "dunno": {
+    "title": "몰라 리액션",
+    "tip": "Beats me(전혀 모르겠어) · Search me(나한테 물어도 몰라) · For all I know(잘은 모르지만 어쩌면 ~)."
   }
 }
