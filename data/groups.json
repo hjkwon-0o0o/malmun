@@ -22,5 +22,9 @@
   "prone": {
     "title": "‘~하기 쉽다’ 경향 표현",
     "tip": "뒤에 오는 말: tend·likely·liable·bound·inclined to + 동사 / susceptible·vulnerable·subject·immune to + 명사 / prone to + 명사(동사도 가능). 뉘앙스: prone·liable·susceptible = 나쁜 일, tend = 중립적 습관, likely = 가능성, bound = 틀림없이."
+  },
+  "hoksi": {
+    "title": "‘혹시’ 표현",
+    "tip": "묻는 ‘혹시’: by any chance(질문 끝) · do you happen to · is there any chance + 주어 동사 · would it be possible to + 동사 · I was wondering if + 주어 동사(가장 공손) / 대비하는 ‘혹시’: just in case · in case + 주어 동사 · to be on the safe side · in the event that(격식). ⚠️ by chance = 우연히."
   }
 }

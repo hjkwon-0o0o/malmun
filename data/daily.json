@@ -1302,7 +1302,15 @@
     "ex": "We met [by chance].",
     "exKo": "우연히 만났어.",
     "tag": "conversation",
-    "lv": 1
+    "lv": 1,
+    "group": "hoksi",
+    "nuance": "⚠️ \"우연히\" — by any chance(혹시)와 다름!",
+    "confuse": true,
+    "trap": [
+      "by any chance",
+      "just in case",
+      "on the off chance"
+    ]
   },
   {
     "id": "d121",
@@ -2123,6 +2131,119 @@
       "prone to",
       "bound to",
       "subject to"
+    ]
+  },
+  {
+    "id": "d182",
+    "en": "by any chance",
+    "alt": [],
+    "ko": "혹시 (질문 끝에 붙여서)",
+    "ex": "Are you Korean, [by any chance]?",
+    "exKo": "혹시 한국분이세요?",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "hoksi",
+    "nuance": "질문 끝에 붙이는 가장 흔한 \"혹시\"",
+    "trap": [
+      "just in case",
+      "in case",
+      "to be on the safe side"
+    ]
+  },
+  {
+    "id": "d183",
+    "en": "do you happen to",
+    "alt": [
+      "happen to",
+      "did you happen to"
+    ],
+    "ko": "혹시 ~하세요? (아는지·가졌는지 물을 때)",
+    "ex": "[Do you happen to] know where the station is?",
+    "exKo": "혹시 역이 어디 있는지 아세요?",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "hoksi",
+    "nuance": "혹시 \"알고/갖고 있는지\" 물을 때 + 동사",
+    "trap": [
+      "just in case",
+      "in the event that",
+      "to be on the safe side"
+    ]
+  },
+  {
+    "id": "d184",
+    "en": "on the off chance",
+    "alt": [],
+    "ko": "혹시나 해서 (가능성은 낮지만)",
+    "ex": "I called [on the off chance] that she was still in the office.",
+    "exKo": "혹시나 아직 사무실에 있을까 해서 전화해 봤어.",
+    "tag": "conversation",
+    "lv": 3,
+    "group": "hoksi",
+    "nuance": "\"가능성은 낮지만 혹시나\" 해 보는 행동",
+    "trap": [
+      "to be on the safe side",
+      "do you happen to",
+      "in the event that"
+    ]
+  },
+  {
+    "id": "d185",
+    "en": "just in case",
+    "alt": [
+      "in case"
+    ],
+    "ko": "혹시 모르니까, 만일을 대비해",
+    "ex": "Take an umbrella [just in case].",
+    "exKo": "혹시 모르니까 우산 챙겨.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "hoksi",
+    "nuance": "\"혹시 모르니까\" 대비. 문장 끝에 단독으로",
+    "opp": true,
+    "trap": [
+      "by any chance",
+      "is there any chance",
+      "do you happen to"
+    ]
+  },
+  {
+    "id": "d186",
+    "en": "in case",
+    "alt": [],
+    "ko": "~할 경우에 대비해 (+ 주어 동사)",
+    "ex": "Save your work often [in case] the computer crashes.",
+    "exKo": "컴퓨터가 멈출 경우에 대비해 자주 저장해.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "hoksi",
+    "nuance": "\"~할 경우에 대비해\" + 주어 + 동사 (if와 다름!)",
+    "opp": true,
+    "trap": [
+      "by any chance",
+      "do you happen to",
+      "is there any chance"
+    ]
+  },
+  {
+    "id": "d187",
+    "en": "to be on the safe side",
+    "alt": [
+      "just to be safe",
+      "to be safe"
+    ],
+    "ko": "만약을 위해, 안전하게 하려고",
+    "ex": "[To be on the safe side], let's leave an hour early.",
+    "exKo": "만약을 위해 한 시간 일찍 출발하자.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "hoksi",
+    "nuance": "\"만약을 위해\" 조심하는 행동 앞에",
+    "opp": true,
+    "trap": [
+      "by any chance",
+      "in the event that",
+      "do you happen to"
     ]
   }
 ]

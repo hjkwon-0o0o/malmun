@@ -183,6 +183,7 @@ GitHub에서 `data/daily.json` 같은 파일을 열고 ✏️로 수정한 뒤 C
 | `group` | 묶음 이름 (영어, 예: `almost`). 같은 이름끼리 한 묶음 |
 | `nuance` | 이 표현만의 뉘앙스 한 줄. 예: `"practically의 격식체. 뉴스·업무"` |
 | `opp` | 묶음 안에서 **반대 방향**이면 `true`. 예: 'almost' 묶음의 hardly |
+| `confuse` | 뜻은 다른데 **생김새만 비슷한** 말이면 `true`. 예: '혹시' 묶음의 by chance(우연히) |
 | `trap` | '골라 쓰기'에서 보여 줄 **오답 보기** 2~3개. 그 예문에 넣으면 **틀리는** 표현만 넣어요 |
 
 묶음의 제목과 요약 팁은 `data/groups.json`에 적어요.

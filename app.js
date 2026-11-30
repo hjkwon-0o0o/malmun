@@ -254,7 +254,7 @@ function check(card, raw) {
     for (const a of [w.en, ...(w.alt || [])]) { const n = norm(a); if (n === inp || lev(n, inp) <= tolerance(n.length)) return 'form'; }
   }
   // 같은 묶음의 비슷한 말로 답했을 때 (반대말은 오답)
-  if (w.group) for (const sib of siblings(w).filter(x => !!x.opp === !!w.opp)) {
+  if (w.group && !w.confuse) for (const sib of siblings(w).filter(x => !x.confuse && !!x.opp === !!w.opp)) {
     for (const a of [sib.en, ...(sib.alt || [])]) if (norm(a) === inp) return 'sib';
   }
   return 'bad';
@@ -268,14 +268,18 @@ function relHtml(w) {
   if (!w.group) return '';
   const g = GROUPS[w.group] || {};
   const sibs = siblings(w);
-  const same = sibs.filter(x => !!x.opp === !!w.opp), other = sibs.filter(x => !!x.opp !== !!w.opp);
+  // confuse: 생김새만 비슷하고 뜻이 다른 말 (예: by chance ↔ by any chance)
+  const same = w.confuse ? [] : sibs.filter(x => !x.confuse && !!x.opp === !!w.opp);
+  const other = w.confuse ? sibs : sibs.filter(x => !x.confuse && !!x.opp !== !!w.opp);
+  const look = w.confuse ? [] : sibs.filter(x => x.confuse);
   const row = x => `<li><button class="say" data-act="say" data-t="${esc(sayText(x))}" aria-label="${esc(x.en)} 듣기">${ICON_SPK}</button><b>${esc(x.en)}</b><span>${esc(x.nuance || x.ko)}</span></li>`;
   return `<div class="rel">
     <p class="rel-h">${esc(g.title || '비슷한 말')}</p>
     ${w.nuance ? `<p class="rel-me"><b>${esc(w.en)}</b> ${esc(w.nuance)}</p>` : ''}
     ${(() => {
-      const lists = `${same.length ? `<p class="rel-sub">비슷한 말</p><ul>${same.map(row).join('')}</ul>` : ''}${other.length ? `<p class="rel-sub opp">반대 · 헷갈리는 말</p><ul>${other.map(row).join('')}</ul>` : ''}`;
-      return sibs.length > 6 ? `<details class="rel-more"><summary>비슷한 말 ${same.length}개${other.length ? ` · 반대 ${other.length}개` : ''} 보기</summary>${lists}</details>` : lists;
+      const lists = `${same.length ? `<p class="rel-sub">비슷한 말</p><ul>${same.map(row).join('')}</ul>` : ''}${other.length ? `<p class="rel-sub opp">반대 · 헷갈리는 말</p><ul>${other.map(row).join('')}</ul>` : ''}${look.length ? `<p class="rel-sub opp">⚠️ 생김새만 비슷한 말</p><ul>${look.map(row).join('')}</ul>` : ''}`;
+      const sum = [same.length && `비슷한 말 ${same.length}개`, (other.length + look.length) && `${same.length ? '반대·' : ''}헷갈리는 말 ${other.length + look.length}개`].filter(Boolean).join(' · ');
+      return sibs.length > 6 ? `<details class="rel-more"><summary>${sum} 보기</summary>${lists}</details>` : lists;
     })()}
     ${g.tip ? `<p class="rel-tip">${esc(g.tip)}</p>` : ''}
   </div>`;

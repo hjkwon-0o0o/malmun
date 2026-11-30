@@ -1651,5 +1651,83 @@
       "inclined to",
       "immune to"
     ]
+  },
+  {
+    "id": "b139",
+    "en": "is there any chance",
+    "alt": [
+      "any chance"
+    ],
+    "ko": "혹시 ~할 수 있을까요? (가능성을 물으며 부탁)",
+    "ex": "[Is there any chance] you could send it by Friday?",
+    "exKo": "혹시 금요일까지 보내 주실 수 있을까요?",
+    "tag": "business",
+    "lv": 2,
+    "group": "hoksi",
+    "nuance": "부담 없이 부탁. + 주어 + 동사 (you could ~)",
+    "trap": [
+      "just in case",
+      "in case",
+      "do you happen to"
+    ]
+  },
+  {
+    "id": "b140",
+    "en": "would it be possible to",
+    "alt": [
+      "is it possible to"
+    ],
+    "ko": "혹시 ~하는 게 가능할까요?",
+    "ex": "[Would it be possible to] move the meeting to 3?",
+    "exKo": "혹시 회의를 3시로 옮길 수 있을까요?",
+    "tag": "business",
+    "lv": 2,
+    "group": "hoksi",
+    "nuance": "정중한 부탁. 바로 + 동사",
+    "trap": [
+      "is there any chance",
+      "just in case",
+      "in the event that"
+    ]
+  },
+  {
+    "id": "b141",
+    "en": "I was wondering if",
+    "alt": [
+      "i was wondering whether",
+      "i wonder if"
+    ],
+    "ko": "혹시 ~해 주실 수 있을까 해서요 (아주 공손)",
+    "ex": "[I was wondering if] you could help me with this.",
+    "exKo": "혹시 이것 좀 도와주실 수 있을까 해서요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "hoksi",
+    "nuance": "가장 공손한 부탁. + 주어 + 동사",
+    "trap": [
+      "would it be possible to",
+      "just in case",
+      "by any chance"
+    ]
+  },
+  {
+    "id": "b142",
+    "en": "in the event that",
+    "alt": [
+      "in the event of"
+    ],
+    "ko": "(만일) ~할 경우 (격식)",
+    "ex": "[In the event that] the flight is canceled, you will receive a full refund.",
+    "exKo": "항공편이 취소될 경우 전액 환불받으실 수 있습니다.",
+    "tag": "business",
+    "lv": 3,
+    "group": "hoksi",
+    "nuance": "공지·계약서 말투의 \"~할 경우\"",
+    "opp": true,
+    "trap": [
+      "to be on the safe side",
+      "by any chance",
+      "do you happen to"
+    ]
   }
 ]
