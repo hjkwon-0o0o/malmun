@@ -320,7 +320,7 @@ function renderStudy() {
       </div>`;
   } else {
     const r = session.result;
-    const V = { good: ['good', '정답!'], typo: ['typo', '거의 맞았어요 — 철자를 확인하세요'], form: ['form', '뜻은 맞아요 — 문장에선 형태가 달라요'], hint: ['hint', card.second ? '맞았어요 (힌트 보고 정답)' : '정답 (힌트 사용)'], bad: ['bad', session.gaveUp ? '이렇게 말해요' : '아쉬워요'] }[r];
+    const V = { good: ['good', '정답'], typo: ['typo', '거의 맞았어요 — 철자를 확인하세요'], form: ['form', '뜻은 맞아요 — 문장에선 형태가 달라요'], hint: ['hint', card.second ? '맞았어요 (힌트 보고 정답)' : '정답 (힌트 사용)'], bad: ['bad', session.gaveUp ? '이렇게 말해요' : '오답'] }[r];
     const next = S.items[w.id];
     const nextTxt = next ? (diffDays(ymd(), next.due) <= 1 ? '내일' : `${diffDays(ymd(), next.due)}일 뒤`) : '';
     body = `<div class="pop">
@@ -334,7 +334,7 @@ function renderStudy() {
         <p class="ko">${esc(w.exKo)}</p>` : ''}
         <div class="row" style="margin-top:10px"><button class="say" data-act="say" data-t="${esc(plainEx(w.ex))}">${ICON_SPK} 문장 듣기</button></div>
       </div>` : ''}
-      <p class="tip">🗣 문장을 소리 내어 두 번 따라 말해 보세요. 입으로 말해 본 표현이 회화에서 먼저 튀어나와요.${card.first && nextTxt ? `<br>다음 복습: <b>${nextTxt}</b>` : ''}</p>
+      <p class="tip">문장을 소리 내어 두 번 따라 말해 보세요. 입으로 말해 본 표현이 회화에서 먼저 튀어나와요.${card.first && nextTxt ? `<br>다음 복습: <b>${nextTxt}</b>` : ''}</p>
       <button class="btn primary wide next" data-act="next" id="nextBtn">다음 →</button>
       <button class="btn ghost wide" style="margin-top:8px" data-act="exclude">이미 아는 표현 · 다시 안 보기</button></div>`;
   }

@@ -1,10 +1,12 @@
 /*
 VOICE: 책상 위 단어 카드 묶음. 조용하고 손에 익은 문구류.
-IDEA: 3×5 인덱스 카드 — 빨간 머리줄, 하늘색 괘선, 타자기로 친 영어, 빨간 펜 채점(○ △ /).
+IDEA: 3×5 인덱스 카드 — 빨간 머리줄, 하늘색 괘선, 타자기로 친 영어, 손으로 적은 채점 메모.
 PICTURE: 학습 화면의 카드 한 장(뒤에 한 장이 비스듬히 깔림)이 곧 그림.
-COLOUR & TYPE: 종이 흰색 · 잉크 검정 · 괘선 하늘색 · 빨간 펜 · 형광 노랑 / IBM Plex Sans KR + Courier Prime(영어) + Nanum Pen Script(채점).
+COLOUR & TYPE: 종이 흰색 · 잉크 검정 · 괘선 하늘색 · 빨간 머리줄 · 형광 노랑 / IBM Plex Sans KR + Courier Prime(영어) + 어비 류가(손글씨 메모).
 LAYOUT: 한 열, 최대 660px, 각진 모서리, 그림자 대신 종이 겹침.
 */
+@font-face{font-family:"UhBee Ryuga";src:url(fonts/UhBeeRyuga.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"UhBee Ryuga";src:url(fonts/UhBeeRyugaBold.ttf) format("truetype");font-weight:700;font-display:swap}
 :root{
   color-scheme:light dark;
   --bg:light-dark(#eeede8,#121316);
@@ -24,8 +26,8 @@ LAYOUT: 한 열, 최대 660px, 각진 모서리, 그림자 대신 종이 겹침.
   --warn:light-dark(#a15c00,#e9b15f);
   --bad:var(--red);
   --ko:"IBM Plex Sans KR",-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+  --hand:"UhBee Ryuga",var(--ko);
   --en:"Courier Prime","Courier New",ui-monospace,monospace;
-  --pen:"Nanum Pen Script","Nanum Pen",cursive;
   --r:3px;
 }
 :root[data-theme=light]{color-scheme:light}
@@ -124,12 +126,9 @@ h2{font-size:15px;font-weight:700;margin:30px 0 10px;padding-bottom:6px;border-b
 .tools .btn{flex:1 1 auto}
 .mic.live{background:var(--red);border-color:var(--red);color:#fff}
 
-/* 빨간 펜 채점: ○ 정답 · △ 부분 정답 · / 오답 */
-.verdict{display:flex;align-items:center;gap:12px;font-weight:700;font-size:17px;margin:0 0 14px;color:var(--ink)}
-.verdict::before{font-family:var(--pen);color:var(--red);font-weight:400;line-height:1;flex:none;display:inline-grid;place-items:center;width:44px;height:44px;font-size:56px}
-.verdict.good::before{content:"";width:40px;height:40px;border:3px solid var(--red);border-radius:50% 46% 52% 48%;transform:rotate(-12deg);font-size:0}
-.verdict.typo::before,.verdict.form::before,.verdict.hint::before{content:"△";font-family:var(--ko);font-size:38px}
-.verdict.bad::before{content:"/";font-size:64px;transform:translateY(4px)}
+/* 채점: 카드 여백에 손으로 적은 메모 */
+.verdict{display:block;font-family:var(--hand);font-weight:700;font-size:32px;line-height:1.2;margin:2px 0 12px;color:var(--good)}
+.verdict.typo,.verdict.form,.verdict.hint{color:var(--warn)}
 .verdict.bad{color:var(--red)}
 .mine{font-size:14px;color:var(--muted);margin:-6px 0 14px}
 .mine s{font-family:var(--en);text-decoration-color:var(--red);text-decoration-thickness:2px}
@@ -143,8 +142,8 @@ mark{background:linear-gradient(transparent 50%,var(--hl) 50%,var(--hl) 92%,tran
 .say{border:1px solid var(--line);background:var(--paper);border-radius:var(--r);min-width:44px;min-height:44px;padding:0 12px;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:6px}
 .say:hover{border-color:var(--ink)}
 .say svg{width:18px;height:18px}
-.tip{margin:18px 0 0;padding:0 0 0 12px;border-left:3px solid var(--hl);font-size:14px;color:var(--muted)}
-.tip b{font-family:var(--pen);font-size:22px;color:var(--red);font-weight:400}
+.tip{margin:18px 0 0;padding:0 0 0 12px;border-left:3px solid var(--hl);font-family:var(--hand);font-size:22px;line-height:1.55;color:color-mix(in srgb,var(--ink) 72%,var(--paper))}
+.tip b{font-weight:700;color:var(--ink)}
 .next{margin-top:18px}
 
 /* 결과 */
