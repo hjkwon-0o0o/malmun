@@ -26,6 +26,7 @@ const $file = document.getElementById('importFile');
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 
 let WORDS = {};
+let GROUPS = {};   // data/groups.json: 비슷한 말 묶음 설명
 let S = load();
 let session = null;
 let view = 'home';
@@ -169,6 +170,13 @@ function speak(text) {
 if ('speechSynthesis' in window) { try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; } catch (e) {} }
 
 const ICON_SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+// 채점 픽토그램: ○ 정답 · △ 부분 정답 · ✕ 오답
+const MARK = {
+  o: '<svg class="mk" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="3.5"/></svg>',
+  tri: '<svg class="mk" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4.5 29 27.5H3z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/></svg>',
+  x: '<svg class="mk" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 6l20 20M26 6 6 26" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>',
+};
+const markOf = k => k === 'good' ? MARK.o : k === 'bad' ? MARK.x : MARK.tri;
 const ICON_MIC = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg>';
 
 /* ---------- 간격 반복 ---------- */
@@ -186,12 +194,26 @@ function grade(w, outcome) { // 'good' | 'hard' | 'again'
   save();
 }
 const hasEx = w => /\[.+?\]/.test(w.ex || '');
-function pickMode(w) { if (!hasEx(w)) return 'word'; const m = S.settings.mode; return m === 'mix' ? (Math.random() < .5 ? 'word' : 'sentence') : m; }
+const canChoose = w => hasEx(w) && Array.isArray(w.trap) && w.trap.length > 0;
+function pickMode(w) {
+  if (!hasEx(w)) return 'word';
+  const m = S.settings.mode;
+  // 비슷한 말 묶음 단어는 '골라 쓰기'도 섞어서 출제
+  if (canChoose(w) && m !== 'word' && Math.random() < .4) return 'choice';
+  return m === 'mix' ? (Math.random() < .5 ? 'word' : 'sentence') : m;
+}
+const groupWords = () => pool().filter(w => w.group);
 function buildSession(opt = {}) {
   const t = ymd(), size = S.settings.size, all = pool();
   let list;
   if (opt.wrongOnly) {
     list = all.filter(isWrongNote).sort((a, b) => S.items[a.id].box - S.items[b.id].box).slice(0, size);
+  } else if (opt.groups) {
+    // 묶음 연습: 복습할 것 → 새 표현 → 오래전에 본 것 순서
+    const gw = all.filter(w => w.group);
+    const rank = w => { const st = S.items[w.id]; return !st ? 1 : st.due <= t ? 0 : 2; };
+    list = shuffle(gw).sort((a, b) => rank(a) - rank(b) || ((S.items[a.id] || {}).due || '').localeCompare((S.items[b.id] || {}).due || '')).slice(0, size);
+    return shuffle(list).map(w => ({ w, mode: canChoose(w) ? 'choice' : pickMode(w), first: true, hints: 0, tries: 0, second: false, firstLetters: false }));
   } else {
     const due = all.filter(w => S.items[w.id] && S.items[w.id].due <= t).sort((a, b) => {
       const A = S.items[a.id], B = S.items[b.id];
@@ -218,7 +240,7 @@ function streak() {
 }
 
 /* ---------- 정답 체크 ---------- */
-function targetOf(card) { return card.mode === 'word' ? card.w.en : parseEx(card.w.ex).ans; }
+function targetOf(card) { return card.mode === 'sentence' ? parseEx(card.w.ex).ans : card.w.en; }
 function check(card, raw) {
   const inp = norm(raw);
   if (!inp) return 'bad';
@@ -229,7 +251,32 @@ function check(card, raw) {
   if (card.mode === 'sentence') { // 뜻은 맞는데 문장 속 형태가 다를 때
     for (const a of [w.en, ...(w.alt || [])]) { const n = norm(a); if (n === inp || lev(n, inp) <= tolerance(n.length)) return 'form'; }
   }
+  // 같은 묶음의 비슷한 말로 답했을 때 (반대말은 오답)
+  if (w.group) for (const sib of siblings(w).filter(x => !!x.opp === !!w.opp)) {
+    for (const a of [sib.en, ...(sib.alt || [])]) if (norm(a) === inp) return 'sib';
+  }
   return 'bad';
+}
+function siblings(w) {
+  const seen = new Set([norm(w.en) + '|' + w.ko]);
+  return Object.values(WORDS).flat().filter(x => x.group === w.group && x.id !== w.id && !seen.has(norm(x.en) + '|' + x.ko) && seen.add(norm(x.en) + '|' + x.ko));
+}
+// 정답 화면: 비슷한 말 · 반대말
+function relHtml(w) {
+  if (!w.group) return '';
+  const g = GROUPS[w.group] || {};
+  const sibs = siblings(w);
+  const same = sibs.filter(x => !!x.opp === !!w.opp), other = sibs.filter(x => !!x.opp !== !!w.opp);
+  const row = x => `<li><button class="say" data-act="say" data-t="${esc(sayText(x))}" aria-label="${esc(x.en)} 듣기">${ICON_SPK}</button><b>${esc(x.en)}</b><span>${esc(x.nuance || x.ko)}</span></li>`;
+  return `<div class="rel">
+    <p class="rel-h">${esc(g.title || '비슷한 말')}</p>
+    ${w.nuance ? `<p class="rel-me"><b>${esc(w.en)}</b> ${esc(w.nuance)}</p>` : ''}
+    ${(() => {
+      const lists = `${same.length ? `<p class="rel-sub">비슷한 말</p><ul>${same.map(row).join('')}</ul>` : ''}${other.length ? `<p class="rel-sub opp">반대 · 헷갈리는 말</p><ul>${other.map(row).join('')}</ul>` : ''}`;
+      return sibs.length > 6 ? `<details class="rel-more"><summary>비슷한 말 ${same.length}개${other.length ? ` · 반대 ${other.length}개` : ''} 보기</summary>${lists}</details>` : lists;
+    })()}
+    ${g.tip ? `<p class="rel-tip">${esc(g.tip)}</p>` : ''}
+  </div>`;
 }
 function skeleton(ans, reveal, firstLetters) {
   let k = 0;
@@ -284,6 +331,7 @@ function renderHome() {
       ${count ? `<button class="btn ${resume ? '' : 'primary'} wide" data-act="start">학습 시작</button>`
               : (sel.length && p.fresh ? `<button class="btn primary wide" data-act="more">새 표현 더 학습하기</button>` : '')}
       ${p.wrong ? `<button class="btn wide" data-act="wrong">오답만 다시 풀기 (${p.wrong})</button>` : ''}
+      ${(() => { const gw = groupWords(); const n = new Set(gw.map(w => w.group)).size; return gw.length ? `<button class="btn wide" data-act="groups">비슷한 말 골라 쓰기 (${n}묶음 · ${gw.length}개)</button>` : ''; })()}
     </div>`;
 }
 
@@ -296,19 +344,26 @@ function renderStudy() {
   const pct = Math.round(done / total * 100);
   const st = S.items[w.id];
   const meta = `<div class="meta"><span class="pill">${esc(CATS[w.cat].name)}</span>${w.tag && TAGS[w.tag] && TAGS[w.tag] !== CATS[w.cat].name ? `<span class="pill">${esc(TAGS[w.tag])}</span>` : ''}
-    <span class="pill">${card.mode === 'word' ? '한 → 영' : '문장 속 빈칸'}</span>${!card.first ? '<span class="pill retry">다시 도전</span>' : (!st ? '<span class="pill">새 표현</span>' : '')}</div>`;
+    <span class="pill">${{ word: '한 → 영', sentence: '문장 속 빈칸', choice: '골라 쓰기' }[card.mode]}</span>${!card.first ? '<span class="pill retry">다시 도전</span>' : (!st ? '<span class="pill">새 표현</span>' : '')}</div>`;
   const ex = parseEx(w.ex);
   let prompt;
   if (card.mode === 'word') {
     prompt = `<p class="ko-big">${esc(w.ko)}</p>${session.phase === 'ask' ? `<div class="sk-wrap">${skeleton(target, card.hints, card.firstLetters)}</div>` : ''}`;
+  } else if (card.mode === 'choice') {
+    const blank = session.phase === 'ask' ? '<span class="blank">　　　　</span>' : `<mark>${esc(ex.ans)}</mark>`;
+    prompt = `<p class="ko-sent">${esc(w.exKo)}</p><p class="en-sent">${esc(ex.pre)}${blank}${esc(ex.post)}</p>${session.phase === 'ask' ? '<p class="cue">빈칸에 가장 알맞은 표현을 고르세요</p>' : ''}`;
   } else {
     const blank = session.phase === 'ask' ? skeleton(target, card.hints, card.firstLetters) : `<mark>${esc(ex.ans)}</mark>`;
     prompt = `<p class="ko-sent">${esc(w.exKo)}</p><p class="en-sent">${esc(ex.pre)}${blank}${esc(ex.post)}</p><p class="cue">빈칸 뜻: ${esc(w.ko)}</p>`;
   }
   let body;
-  if (session.phase === 'ask') {
+  if (session.phase === 'ask' && card.mode === 'choice') {
+    if (!card.opts) card.opts = shuffle([w.en, ...shuffle(w.trap.filter(t => norm(t) !== norm(w.en))).slice(0, 3)]);
+    body = `<div class="choices">${card.opts.map((o, i) => `<button class="choice" data-act="pick" data-v="${esc(o)}"><i>${i + 1}</i>${esc(o)}</button>`).join('')}</div>
+      <div class="tools"><button class="btn small ghost" data-act="giveup">모르겠어요</button></div>`;
+  } else if (session.phase === 'ask') {
     const maxH = letters(target);
-    const again = card.second ? `<p class="verdict typo" style="margin:16px 0 4px">첫 글자 힌트! 한 번 더 해 보세요</p>
+    const again = card.second ? `<p class="verdict typo" style="margin:16px 0 4px">${MARK.tri}첫 글자 힌트! 한 번 더 해 보세요</p>
       <p class="mine" style="margin:0">${session.lastWrong ? `내 답: <s>${esc(session.lastWrong)}</s>` : '다시 나온 표현이에요'}${card.mode === 'word' && w.exKo ? ` · 예문: ${esc(w.exKo)}` : ''}</p>` : '';
     body = `${again}<form class="ans" data-form="ans" autocomplete="off">
         <input id="ansInput" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="영어로 입력 (Enter)" value="${esc(session.draft || '')}" aria-label="영어 답">
@@ -320,15 +375,16 @@ function renderStudy() {
       </div>`;
   } else {
     const r = session.result;
-    const V = { good: ['good', '정답'], typo: ['typo', '거의 맞았어요 — 철자를 확인하세요'], form: ['form', '뜻은 맞아요 — 문장에선 형태가 달라요'], hint: ['hint', card.second ? '맞았어요 (힌트 보고 정답)' : '정답 (힌트 사용)'], bad: ['bad', session.gaveUp ? '이렇게 말해요' : '오답'] }[r];
+    const V = { good: ['good', '정답'], typo: ['typo', '거의 맞았어요 — 철자를 확인하세요'], form: ['form', '뜻은 맞아요 — 문장에선 형태가 달라요'], hint: ['hint', card.second ? '맞았어요 (힌트 보고 정답)' : '정답 (힌트 사용)'], bad: ['bad', session.gaveUp ? '이렇게 말해요' : '오답'], sib: ['typo', '비슷한 말이에요 — 여기선 이 표현을 연습해요'] }[r];
     const next = S.items[w.id];
     const nextTxt = next ? (diffDays(ymd(), next.due) <= 1 ? '내일' : `${diffDays(ymd(), next.due)}일 뒤`) : '';
     body = `<div class="pop">
-      <p class="verdict ${V[0]}">${V[1]}</p>
-      ${session.draft && r !== 'good' && r !== 'hint' ? `<p class="mine">내 답: <s>${esc(session.draft)}</s></p>` : ''}
+      <p class="verdict ${V[0]}">${markOf(V[0])}${V[1]}</p>
+      ${session.draft && r !== 'good' && r !== 'hint' ? `<p class="mine">${card.mode === 'choice' ? '내 선택' : '내 답'}: <s>${esc(session.draft)}</s></p>` : ''}
       <div class="answer"><span class="en">${esc(card.mode === 'word' ? w.en : ex.ans)}</span>
         <button class="say" data-act="say" data-t="${esc(card.mode === 'word' ? w.en : ex.ans)}" aria-label="발음 듣기">${ICON_SPK}</button></div>
       <p class="answer-ko">${esc(w.ko)}${w.alt && w.alt.length && card.mode === 'word' ? ` · 이것도 정답: ${w.alt.map(esc).join(', ')}` : ''}</p>
+      ${relHtml(w)}
       ${hasEx(w) ? `<div class="full">
         ${card.mode === 'word' ? `<p class="en-sent">${esc(ex.pre)}<mark>${esc(ex.ans)}</mark>${esc(ex.post)}</p>
         <p class="ko">${esc(w.exKo)}</p>` : ''}
@@ -345,8 +401,8 @@ function renderStudy() {
 }
 function submit(raw, gaveUp) {
   const card = session.queue[0];
-  let r = gaveUp ? 'bad' : check(card, raw);
-  if (r === 'bad' && !gaveUp && !card.second) { // 한 번 틀리면 첫 글자 힌트 + 재도전
+  let r = gaveUp ? 'bad' : card.mode === 'choice' ? (norm(raw) === norm(card.w.en) ? 'good' : 'bad') : check(card, raw);
+  if (r === 'bad' && !gaveUp && !card.second && card.mode !== 'choice') { // 한 번 틀리면 첫 글자 힌트 + 재도전
     card.second = true; card.firstLetters = true; session.lastWrong = raw; session.draft = '';
     renderStudy(); return;
   }
@@ -737,8 +793,10 @@ document.addEventListener('click', e => {
   else if (act === 'resume') go('study');
   else if (act === 'again') { const p = plan(); startSession(p.review + p.nNew ? {} : { more: true }); }
   else if (act === 'hint') { session.draft = document.getElementById('ansInput').value; session.queue[0].hints++; renderStudy(); }
-  else if (act === 'giveup') submit(document.getElementById('ansInput').value, true);
+  else if (act === 'giveup') { const el = document.getElementById('ansInput'); submit(el ? el.value : '', true); }
   else if (act === 'next') next();
+  else if (act === 'pick') submit(b.dataset.v, false);
+  else if (act === 'groups') startSession({ groups: true });
   else if (act === 'exclude') {
     const id = session.queue[0].w.id;
     const st = S.items[id] || { box: 0, due: ymd(), wrong: 0, right: 0 };
@@ -828,6 +886,7 @@ document.addEventListener('change', e => {
 });
 document.addEventListener('keydown', e => {
   if (view !== 'study' || !session || session.finished) return;
+  if (session.phase === 'ask' && session.queue[0].mode === 'choice' && /^[1-4]$/.test(e.key)) { const btns = document.querySelectorAll('.choice'); if (btns[+e.key - 1]) btns[+e.key - 1].click(); return; }
   if (e.key === 'Enter' && session.phase === 'reveal' && e.target === document.body) { e.preventDefault(); next(); }
 });
 
@@ -842,6 +901,7 @@ async function init() {
       return [k, list];
     }));
     WORDS = Object.fromEntries(res);
+    try { const g = await fetch('data/groups.json', { cache: 'no-cache' }); if (g.ok) GROUPS = await g.json(); } catch (e) {}
     refreshMine();
     if (CLOUD && !sb) toast('로그인 모듈을 불러오지 못해 이 기기에만 저장해요');
     if (sb) {

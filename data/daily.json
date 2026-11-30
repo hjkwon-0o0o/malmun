@@ -1687,5 +1687,185 @@
     "exKo": "그건 민감한 주제야.",
     "tag": "conversation",
     "lv": 2
+  },
+  {
+    "id": "d159",
+    "en": "almost",
+    "alt": [],
+    "ko": "거의 (가장 기본)",
+    "ex": "I [almost] missed the bus.",
+    "exKo": "하마터면 버스를 놓칠 뻔했어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "almost",
+    "nuance": "가장 기본. 어디에나 씀",
+    "trap": [
+      "hardly",
+      "close to",
+      "next to"
+    ]
+  },
+  {
+    "id": "d160",
+    "en": "nearly",
+    "alt": [],
+    "ko": "거의 (숫자·시간 앞에 잘 씀)",
+    "ex": "It took [nearly] three hours.",
+    "exKo": "거의 세 시간 걸렸어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "almost",
+    "nuance": "almost와 거의 같음. 숫자·시간에 자주",
+    "trap": [
+      "hardly",
+      "all but",
+      "bordering on"
+    ]
+  },
+  {
+    "id": "d161",
+    "en": "just about",
+    "alt": [],
+    "ko": "거의, 막 (구어)",
+    "ex": "I'm [just about] ready to leave.",
+    "exKo": "나 이제 거의 나갈 준비 됐어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "almost",
+    "nuance": "부드러운 구어체. ready·done과 잘 어울림",
+    "trap": [
+      "hardly",
+      "close to",
+      "next to"
+    ]
+  },
+  {
+    "id": "d162",
+    "en": "pretty much",
+    "alt": [],
+    "ko": "거의, 대충 다 (아주 구어)",
+    "ex": "That's [pretty much] it for today.",
+    "exKo": "오늘은 대충 이 정도야.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "almost",
+    "nuance": "친구끼리 쓰는 말. \"사실상 거의\"",
+    "trap": [
+      "hardly",
+      "close to",
+      "on the verge of"
+    ]
+  },
+  {
+    "id": "d163",
+    "en": "more or less",
+    "alt": [],
+    "ko": "얼추, 대충",
+    "ex": "The report is [more or less] finished.",
+    "exKo": "보고서는 얼추 끝났어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "almost",
+    "nuance": "정확하진 않다는 걸 인정하는 \"얼추\"",
+    "trap": [
+      "hardly",
+      "next to",
+      "on the verge of"
+    ]
+  },
+  {
+    "id": "d164",
+    "en": "practically",
+    "alt": [],
+    "ko": "사실상, ~나 마찬가지 (구어)",
+    "ex": "He [practically] lives at the gym.",
+    "exKo": "걔는 거의 헬스장에서 살다시피 해.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "almost",
+    "nuance": "구어체 \"사실상\". 과장할 때 많이 씀",
+    "trap": [
+      "hardly",
+      "close to",
+      "next to"
+    ]
+  },
+  {
+    "id": "d165",
+    "en": "as good as",
+    "alt": [],
+    "ko": "~나 다름없는",
+    "ex": "The deal is [as good as] done.",
+    "exKo": "그 거래는 끝난 거나 다름없어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "almost",
+    "nuance": "\"사실상 이미 ~인\" 거의 100%",
+    "trap": [
+      "hardly",
+      "close to",
+      "barely"
+    ]
+  },
+  {
+    "id": "d166",
+    "en": "hardly",
+    "alt": [
+      "scarcely"
+    ],
+    "ko": "거의 ~않다",
+    "ex": "I [hardly] slept last night.",
+    "exKo": "어젯밤에 거의 못 잤어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "almost",
+    "nuance": "⚠️ 부정! \"거의 안/못 ~하다\"",
+    "opp": true,
+    "trap": [
+      "almost",
+      "nearly",
+      "practically"
+    ]
+  },
+  {
+    "id": "d167",
+    "en": "barely",
+    "alt": [
+      "just barely"
+    ],
+    "ko": "간신히, 겨우",
+    "ex": "I [barely] made it to the meeting on time.",
+    "exKo": "회의에 간신히 제시간에 도착했어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "almost",
+    "nuance": "⚠️ \"간신히 ~했다\" (하긴 했음)",
+    "opp": true,
+    "trap": [
+      "almost",
+      "practically",
+      "next to"
+    ]
+  },
+  {
+    "id": "d168",
+    "en": "almost never",
+    "alt": [
+      "hardly ever",
+      "rarely"
+    ],
+    "ko": "거의 ~하지 않는 (빈도)",
+    "ex": "I [almost never] drink coffee.",
+    "exKo": "나는 커피를 거의 안 마셔.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "almost",
+    "nuance": "⚠️ 빈도가 \"거의 없음\" = hardly ever",
+    "opp": true,
+    "trap": [
+      "almost",
+      "nearly",
+      "practically"
+    ]
   }
 ]

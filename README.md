@@ -175,6 +175,22 @@ GitHub에서 `data/daily.json` 같은 파일을 열고 ✏️로 수정한 뒤 C
 | `tag` | `genz` · `conversation` · `news` · `business` · `toeic` |
 | `lv` | 난이도 1(쉬움) · 2(보통) · 3(어려움, 토익 900+). 홈 화면의 난이도 선택에 쓰여요. 새 표현은 쉬운 것부터 나와요 |
 
+### 비슷한 말 · 반대말 묶음 (선택 항목)
+같은 묶음으로 묶고 싶은 단어에 아래 칸을 추가하면 '골라 쓰기' 문제와 정답 화면의 '비슷한 말 · 반대말' 목록에 나와요.
+
+| 필드 | 설명 |
+|---|---|
+| `group` | 묶음 이름 (영어, 예: `almost`). 같은 이름끼리 한 묶음 |
+| `nuance` | 이 표현만의 뉘앙스 한 줄. 예: `"practically의 격식체. 뉴스·업무"` |
+| `opp` | 묶음 안에서 **반대 방향**이면 `true`. 예: 'almost' 묶음의 hardly |
+| `trap` | '골라 쓰기'에서 보여 줄 **오답 보기** 2~3개. 그 예문에 넣으면 **틀리는** 표현만 넣어요 |
+
+묶음의 제목과 요약 팁은 `data/groups.json`에 적어요.
+```json
+"almost": { "title": "‘거의’ 표현", "tip": "정도: more or less < nearly < practically < as good as" }
+```
+⚠️ `trap`에 그 문장에서도 맞는 표현(예: almost 자리에 nearly)을 넣으면 정답이 둘이 돼요. 직접 만들기 어려우면 Claude에게 "○○ 묶음 만들어 줘"라고 요청하세요.
+
 ⚠️ JSON은 쉼표 하나만 빠져도 그 카테고리 전체를 못 읽어요. 줄과 줄 사이에 쉼표, 마지막 줄 뒤에는 쉼표 없이 쓰세요.
 
 **Claude로 표현 대량 생성하기**
@@ -200,6 +216,7 @@ index.html / style.css / app.js   사이트 본체
 config.js                         Supabase 연결 정보 (비우면 로그인 없는 로컬 모드)
 supabase.sql                      DB 테이블 + 보안 규칙
 data/*.json                       기본 단어 데이터 (카테고리별)
+data/groups.json                  비슷한 말 묶음 제목·팁
                                   내가 추가한 표현은 학습 기록과 함께 저장 (계정 / 브라우저)
 vendor/supabase.js                Supabase 라이브러리 (v2.119.0, MIT)
 manifest.webmanifest, sw.js, icon.svg   홈 화면 설치 / 오프라인

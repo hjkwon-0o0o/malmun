@@ -9,7 +9,14 @@
     "ex": "Tensions [escalated] after the border incident.",
     "exKo": "국경 사건 이후 긴장이 고조됐다.",
     "tag": "news",
-    "lv": 3
+    "lv": 3,
+    "group": "escalate",
+    "nuance": "뉴스: 갈등·긴장이 \"고조되다\"",
+    "trap": [
+      "de-escalate",
+      "scale back",
+      "wind down"
+    ]
   },
   {
     "id": "n002",
@@ -363,7 +370,14 @@
     "ex": "The two countries are [on the brink of] war.",
     "exKo": "두 나라는 전쟁 직전이다.",
     "tag": "news",
-    "lv": 3
+    "lv": 3,
+    "group": "almost",
+    "nuance": "위기·전쟁 같은 큰 사건 \"직전\"",
+    "trap": [
+      "almost",
+      "nearly",
+      "hardly"
+    ]
   },
   {
     "id": "n032",
@@ -1160,7 +1174,15 @@
     "ex": "Diplomats sought to [de-escalate] tensions.",
     "exKo": "외교관들은 긴장 완화를 모색했다.",
     "tag": "news",
-    "lv": 3
+    "lv": 3,
+    "group": "escalate",
+    "nuance": "escalate의 반대. 긴장을 \"완화하다\"",
+    "opp": true,
+    "trap": [
+      "escalate",
+      "ramp up",
+      "scale up"
+    ]
   },
   {
     "id": "n109",
@@ -1501,5 +1523,126 @@
     "exKo": "수출은 증가한 반면 수입은 감소했다.",
     "tag": "news",
     "lv": 3
+  },
+  {
+    "id": "n142",
+    "en": "virtually",
+    "alt": [],
+    "ko": "사실상 (격식체)",
+    "ex": "The two versions are [virtually] identical.",
+    "exKo": "두 버전은 사실상 똑같다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "almost",
+    "nuance": "practically의 격식체. 뉴스·업무",
+    "trap": [
+      "hardly",
+      "close to",
+      "barely"
+    ]
+  },
+  {
+    "id": "n143",
+    "en": "all but",
+    "alt": [],
+    "ko": "거의 ~한 (all but + 형용사·동사)",
+    "ex": "The project is [all but] finished.",
+    "exKo": "프로젝트는 거의 끝났다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "almost",
+    "nuance": "격식. 뒤에 형용사·동사면 \"거의\"",
+    "trap": [
+      "hardly",
+      "close to",
+      "next to"
+    ]
+  },
+  {
+    "id": "n144",
+    "en": "all but",
+    "alt": [],
+    "ko": "~만 빼고 전부 (all but + 명사)",
+    "ex": "[All but] one of the guests left early.",
+    "exKo": "손님 한 명만 빼고 모두 일찍 떠났다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "almost",
+    "nuance": "⚠️ 뒤에 명사면 \"~만 빼고 전부\"",
+    "trap": [
+      "almost",
+      "nearly",
+      "hardly"
+    ]
+  },
+  {
+    "id": "n145",
+    "en": "next to",
+    "alt": [],
+    "ko": "거의 (nothing·impossible 앞)",
+    "ex": "I know [next to] nothing about cars.",
+    "exKo": "나는 차에 대해 거의 아무것도 몰라.",
+    "tag": "news",
+    "lv": 3,
+    "group": "almost",
+    "nuance": "nothing·impossible·no 같은 말 앞",
+    "trap": [
+      "hardly",
+      "barely",
+      "on the verge of"
+    ]
+  },
+  {
+    "id": "n146",
+    "en": "close to",
+    "alt": [],
+    "ko": "~ 가까이 (숫자 앞)",
+    "ex": "[Close to] 500 people attended the rally.",
+    "exKo": "500명 가까이 집회에 참석했다.",
+    "tag": "news",
+    "lv": 2,
+    "group": "almost",
+    "nuance": "숫자·양 앞에서 \"~ 가까이\"",
+    "trap": [
+      "hardly",
+      "all but",
+      "next to"
+    ]
+  },
+  {
+    "id": "n147",
+    "en": "bordering on",
+    "alt": [
+      "verging on"
+    ],
+    "ko": "~에 가까운 (주로 부정적 상태)",
+    "ex": "His confidence is [bordering on] arrogance.",
+    "exKo": "그의 자신감은 오만에 가깝다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "almost",
+    "nuance": "\"선을 넘기 직전\" 부정적 상태에 자주",
+    "trap": [
+      "almost",
+      "practically",
+      "hardly"
+    ]
+  },
+  {
+    "id": "n148",
+    "en": "on the verge of",
+    "alt": [],
+    "ko": "막 ~하기 직전의",
+    "ex": "She was [on the verge of] tears.",
+    "exKo": "그녀는 막 울음을 터뜨리기 직전이었다.",
+    "tag": "news",
+    "lv": 3,
+    "group": "almost",
+    "nuance": "감정·사건이 \"막 터지기 직전\"",
+    "trap": [
+      "almost",
+      "nearly",
+      "practically"
+    ]
   }
 ]

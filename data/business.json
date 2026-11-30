@@ -61,7 +61,14 @@
     "ex": "Could you [expedite] the shipping process?",
     "exKo": "배송 처리를 좀 서둘러 주실 수 있나요?",
     "tag": "toeic",
-    "lv": 3
+    "lv": 3,
+    "group": "boost",
+    "nuance": "절차·배송을 \"신속히 처리\"",
+    "trap": [
+      "scale up",
+      "ramp up",
+      "wind down"
+    ]
   },
   {
     "id": "b007",
@@ -1286,5 +1293,144 @@
     "exKo": "한 가지 문제를 짚고 싶습니다.",
     "tag": "business",
     "lv": 2
+  },
+  {
+    "id": "b121",
+    "en": "ramp up",
+    "alt": [
+      "ramping up",
+      "ramp-up"
+    ],
+    "ko": "(생산·활동을) 점점 늘려 본격화하다",
+    "ex": "We're [ramping up] production for the holiday season.",
+    "exKo": "연말 시즌에 대비해 생산량을 점점 늘리고 있어요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "boost",
+    "nuance": "양을 \"점점\" 늘려 본격화",
+    "trap": [
+      "scale back",
+      "slow down",
+      "wind down"
+    ]
+  },
+  {
+    "id": "b122",
+    "en": "accelerate",
+    "alt": [
+      "speed up"
+    ],
+    "ko": "(진행 속도를) 높이다, 앞당기다",
+    "ex": "We need to [accelerate] the hiring process.",
+    "exKo": "채용 절차를 더 빨리 진행해야 해요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "boost",
+    "nuance": "\"속도\"를 높이다",
+    "trap": [
+      "scale back",
+      "wind down",
+      "slow down"
+    ]
+  },
+  {
+    "id": "b123",
+    "en": "scale up",
+    "alt": [
+      "scale-up",
+      "expand"
+    ],
+    "ko": "(규모를) 확대하다, 키우다",
+    "ex": "If the pilot works, we'll [scale up] to all stores.",
+    "exKo": "시범 운영이 잘되면 전 매장으로 확대할 거예요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "boost",
+    "nuance": "\"규모\"를 키우다",
+    "trap": [
+      "accelerate",
+      "slow down",
+      "scale back"
+    ]
+  },
+  {
+    "id": "b124",
+    "en": "escalate",
+    "alt": [
+      "escalate to"
+    ],
+    "ko": "(문제를) 윗선에 올리다, 상부에 보고하다",
+    "ex": "If it's not fixed by Friday, I'll [escalate] it to my manager.",
+    "exKo": "금요일까지 해결이 안 되면 팀장님께 올릴게요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "escalate",
+    "nuance": "회사: 문제를 \"윗선에 올리다\"",
+    "trap": [
+      "de-escalate",
+      "accelerate",
+      "scale up"
+    ]
+  },
+  {
+    "id": "b125",
+    "en": "scale back",
+    "alt": [
+      "scale down",
+      "cut back"
+    ],
+    "ko": "(규모를) 줄이다, 축소하다",
+    "ex": "Due to budget cuts, we had to [scale back] the project.",
+    "exKo": "예산 삭감 때문에 프로젝트 규모를 줄여야 했어요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "boost",
+    "nuance": "scale up의 반대. 규모를 줄이다",
+    "opp": true,
+    "trap": [
+      "scale up",
+      "ramp up",
+      "accelerate"
+    ]
+  },
+  {
+    "id": "b126",
+    "en": "slow down",
+    "alt": [
+      "slowed down"
+    ],
+    "ko": "(속도가) 둔화되다, 늦추다",
+    "ex": "Sales have [slowed down] this quarter.",
+    "exKo": "이번 분기에 매출 증가세가 둔화됐어요.",
+    "tag": "business",
+    "lv": 1,
+    "group": "boost",
+    "nuance": "accelerate의 반대. 속도를 늦추다",
+    "opp": true,
+    "trap": [
+      "ramp up",
+      "scale up",
+      "escalate"
+    ]
+  },
+  {
+    "id": "b127",
+    "en": "wind down",
+    "alt": [
+      "winding down"
+    ],
+    "ko": "(사업·활동을) 점차 줄여 정리하다",
+    "ex": "The company is [winding down] its operations in China.",
+    "exKo": "그 회사는 중국 사업을 점차 정리하고 있어요.",
+    "tag": "business",
+    "lv": 3,
+    "group": "boost",
+    "nuance": "ramp up의 반대. 서서히 마무리",
+    "opp": true,
+    "trap": [
+      "ramp up",
+      "scale up",
+      "accelerate"
+    ]
   }
 ]
