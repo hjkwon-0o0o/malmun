@@ -1,49 +1,1505 @@
 [
-{"id": "n001", "en": "escalate", "alt": ["escalated"], "ko": "(갈등이) 고조되다, 확대되다", "ex": "Tensions [escalated] after the border incident.", "exKo": "국경 사건 이후 긴장이 고조됐다.", "tag": "news", "lv": 3},
-{"id": "n002", "en": "sanction", "alt": ["sanctions"], "ko": "(경제) 제재", "ex": "The EU imposed new [sanctions] on the regime.", "exKo": "EU는 그 정권에 새로운 제재를 가했다.", "tag": "news", "lv": 3},
-{"id": "n003", "en": "curb inflation", "alt": ["rein in inflation"], "ko": "물가 상승을 억제하다", "ex": "The central bank raised rates to [curb inflation].", "exKo": "중앙은행은 물가를 잡기 위해 금리를 올렸다.", "tag": "news", "lv": 3},
-{"id": "n004", "en": "rate hike", "alt": ["interest rate hike"], "ko": "금리 인상", "ex": "Markets fell sharply after the surprise [rate hike].", "exKo": "예상치 못한 금리 인상 후 시장이 급락했다.", "tag": "news", "lv": 3},
-{"id": "n005", "en": "recession", "alt": [], "ko": "경기 침체", "ex": "Economists warn the country could slip into a [recession].", "exKo": "경제학자들은 그 나라가 경기 침체에 빠질 수 있다고 경고한다.", "tag": "news", "lv": 2},
-{"id": "n006", "en": "bipartisan", "alt": [], "ko": "초당적인 (여야 합의의)", "ex": "The bill passed with [bipartisan] support.", "exKo": "그 법안은 여야의 초당적 지지로 통과됐다.", "tag": "news", "lv": 3},
-{"id": "n007", "en": "landslide", "alt": ["landslide victory"], "ko": "압도적 승리", "ex": "She won the election by a [landslide].", "exKo": "그녀는 선거에서 압승했다.", "tag": "news", "lv": 3},
-{"id": "n008", "en": "turnout", "alt": ["voter turnout"], "ko": "투표율, 참가자 수", "ex": "Voter [turnout] hit a record high this year.", "exKo": "올해 투표율이 사상 최고를 기록했다.", "tag": "news", "lv": 2},
-{"id": "n009", "en": "ceasefire", "alt": ["cease-fire", "truce"], "ko": "휴전", "ex": "Both sides agreed to a temporary [ceasefire].", "exKo": "양측은 일시적 휴전에 합의했다.", "tag": "news", "lv": 3},
-{"id": "n010", "en": "humanitarian aid", "alt": [], "ko": "인도적 지원", "ex": "The UN is sending [humanitarian aid] to the region.", "exKo": "유엔이 그 지역에 인도적 지원을 보내고 있다.", "tag": "news", "lv": 3},
-{"id": "n011", "en": "allegation", "alt": ["allegations"], "ko": "(입증되지 않은) 의혹, 혐의", "ex": "The minister denied the [allegations] of bribery.", "exKo": "장관은 뇌물 수수 의혹을 부인했다.", "tag": "news", "lv": 3},
-{"id": "n012", "en": "step down", "alt": ["resign", "stepped down"], "ko": "(자리에서) 물러나다, 사임하다", "ex": "The CEO [stepped down] amid the scandal.", "exKo": "그 CEO는 스캔들 속에 사임했다.", "tag": "news", "lv": 2},
-{"id": "n013", "en": "crack down on", "alt": ["crack down", "cracking down on"], "ko": "~을 강력히 단속하다", "ex": "Police are [cracking down on] drunk driving.", "exKo": "경찰이 음주 운전을 집중 단속하고 있다.", "tag": "news", "lv": 3},
-{"id": "n014", "en": "backlash", "alt": [], "ko": "(대중의) 거센 반발", "ex": "The new policy sparked a public [backlash].", "exKo": "새 정책은 대중의 거센 반발을 불렀다.", "tag": "news", "lv": 3},
-{"id": "n015", "en": "controversial", "alt": [], "ko": "논란이 많은", "ex": "The court issued a [controversial] ruling.", "exKo": "법원은 논란이 될 판결을 내렸다.", "tag": "news", "lv": 2},
-{"id": "n016", "en": "unprecedented", "alt": [], "ko": "전례 없는", "ex": "The pandemic caused [unprecedented] disruption.", "exKo": "팬데믹은 전례 없는 혼란을 초래했다.", "tag": "news", "lv": 3},
-{"id": "n017", "en": "heatwave", "alt": ["heat wave"], "ko": "폭염", "ex": "A record-breaking [heatwave] swept across Europe.", "exKo": "기록적인 폭염이 유럽 전역을 휩쓸었다.", "tag": "news", "lv": 2},
-{"id": "n018", "en": "carbon neutrality", "alt": ["net zero"], "ko": "탄소 중립", "ex": "Korea aims to achieve [carbon neutrality] by 2050.", "exKo": "한국은 2050년까지 탄소 중립 달성을 목표로 한다.", "tag": "news", "lv": 3},
-{"id": "n019", "en": "low birth rate", "alt": ["low birthrate", "low fertility rate"], "ko": "저출산", "ex": "The [low birth rate] is a serious threat to Korea's economy.", "exKo": "저출산은 한국 경제에 심각한 위협이다.", "tag": "news", "lv": 3},
-{"id": "n020", "en": "aging population", "alt": ["ageing population"], "ko": "고령화 (인구)", "ex": "An [aging population] puts pressure on the pension system.", "exKo": "고령화는 연금 제도에 부담을 준다.", "tag": "news", "lv": 3},
-{"id": "n021", "en": "soar", "alt": ["soared", "skyrocket"], "ko": "(가격이) 치솟다, 급등하다", "ex": "Housing prices have [soared] in Seoul.", "exKo": "서울 집값이 치솟았다.", "tag": "news", "lv": 2},
-{"id": "n022", "en": "plummet", "alt": ["plummeted", "plunge"], "ko": "곤두박질치다, 폭락하다", "ex": "The company's shares [plummeted] 30% overnight.", "exKo": "그 회사 주가가 하룻밤 새 30% 폭락했다.", "tag": "news", "lv": 2},
-{"id": "n023", "en": "tariff", "alt": ["tariffs"], "ko": "관세", "ex": "The U.S. slapped new [tariffs] on imported steel.", "exKo": "미국은 수입 철강에 새 관세를 매겼다.", "tag": "news", "lv": 2},
-{"id": "n024", "en": "supply chain disruption", "alt": ["supply chain disruptions"], "ko": "공급망 차질", "ex": "[Supply chain disruptions] have delayed deliveries.", "exKo": "공급망 차질로 배송이 지연됐다.", "tag": "news", "lv": 3},
-{"id": "n025", "en": "deepfake", "alt": ["deepfakes"], "ko": "딥페이크 (AI 합성 영상)", "ex": "Lawmakers are pushing to regulate [deepfakes].", "exKo": "의원들은 딥페이크 규제를 추진하고 있다.", "tag": "news", "lv": 3},
-{"id": "n026", "en": "misinformation", "alt": ["disinformation"], "ko": "허위 정보, 가짜 뉴스", "ex": "Social media platforms struggle to curb [misinformation].", "exKo": "소셜미디어 플랫폼들은 허위 정보를 막느라 애를 먹고 있다.", "tag": "news", "lv": 2},
-{"id": "n027", "en": "in the wake of", "alt": [], "ko": "~의 여파로, ~ 직후에", "ex": "[In the wake of] the disaster, safety rules were tightened.", "exKo": "그 참사 이후 안전 규정이 강화됐다.", "tag": "news", "lv": 3},
-{"id": "n028", "en": "amid", "alt": ["amidst"], "ko": "~ 가운데, ~ 속에서", "ex": "Stocks rose [amid] hopes of a trade deal.", "exKo": "무역 협상 기대감 속에 주가가 올랐다.", "tag": "news", "lv": 2},
-{"id": "n029", "en": "pledge", "alt": ["pledged", "vow"], "ko": "공약하다, 굳게 약속하다", "ex": "The candidate [pledged] to cut taxes.", "exKo": "그 후보는 감세를 공약했다.", "tag": "news", "lv": 3},
-{"id": "n030", "en": "spark", "alt": ["sparked", "trigger"], "ko": "(논란·반응을) 촉발하다", "ex": "His comments [sparked] outrage online.", "exKo": "그의 발언은 온라인에서 공분을 샀다.", "tag": "news", "lv": 3},
-{"id": "n031", "en": "on the brink of", "alt": ["on the verge of"], "ko": "~ 직전에, ~하기 일보 직전", "ex": "The two countries are [on the brink of] war.", "exKo": "두 나라는 전쟁 직전이다.", "tag": "news", "lv": 3},
-{"id": "n032", "en": "grapple with", "alt": ["grappling with"], "ko": "(어려운 문제와) 씨름하다", "ex": "Many cities are [grappling with] a housing shortage.", "exKo": "많은 도시가 주택 부족 문제와 씨름하고 있다.", "tag": "news", "lv": 3},
-{"id": "n033", "en": "election", "alt": [], "ko": "선거", "ex": "The presidential [election] is next year.", "exKo": "대통령 선거는 내년이다.", "tag": "news", "lv": 1},
-{"id": "n034", "en": "government", "alt": [], "ko": "정부", "ex": "The [government] announced a new housing plan.", "exKo": "정부가 새 주택 계획을 발표했다.", "tag": "news", "lv": 1},
-{"id": "n035", "en": "protest", "alt": ["demonstration"], "ko": "시위", "ex": "Thousands joined the [protest] downtown.", "exKo": "수천 명이 시내 시위에 참여했다.", "tag": "news", "lv": 1},
-{"id": "n036", "en": "economy", "alt": [], "ko": "경제", "ex": "The [economy] is slowing down.", "exKo": "경제가 둔화되고 있다.", "tag": "news", "lv": 1},
-{"id": "n037", "en": "climate change", "alt": ["global warming"], "ko": "기후 변화", "ex": "[Climate change] is affecting farmers.", "exKo": "기후 변화가 농민들에게 영향을 주고 있다.", "tag": "news", "lv": 1},
-{"id": "n038", "en": "according to", "alt": [], "ko": "~에 따르면", "ex": "[According to] the report, sales fell.", "exKo": "보고서에 따르면 판매가 줄었다.", "tag": "news", "lv": 1},
-{"id": "n039", "en": "announce", "alt": ["announced"], "ko": "발표하다", "ex": "The company [announced] new layoffs.", "exKo": "그 회사는 새로운 감원을 발표했다.", "tag": "news", "lv": 1},
-{"id": "n040", "en": "policy", "alt": [], "ko": "정책", "ex": "The new [policy] starts in March.", "exKo": "새 정책은 3월부터 시행된다.", "tag": "news", "lv": 1},
-{"id": "n041", "en": "public transportation", "alt": ["public transport"], "ko": "대중교통", "ex": "Seoul has great [public transportation].", "exKo": "서울은 대중교통이 훌륭하다.", "tag": "news", "lv": 1},
-{"id": "n042", "en": "accident", "alt": [], "ko": "사고", "ex": "Two people were injured in the [accident].", "exKo": "그 사고로 두 명이 다쳤다.", "tag": "news", "lv": 1},
-{"id": "n043", "en": "minimum wage", "alt": [], "ko": "최저임금", "ex": "The [minimum wage] will go up next year.", "exKo": "최저임금이 내년에 오른다.", "tag": "news", "lv": 1},
-{"id": "n044", "en": "rent", "alt": [], "ko": "집세, 월세", "ex": "[Rent] in Seoul is getting more expensive.", "exKo": "서울 월세가 점점 비싸지고 있다.", "tag": "news", "lv": 1},
-{"id": "n045", "en": "increase", "alt": ["increased", "rise"], "ko": "증가하다, 늘다", "ex": "Tourism has [increased] by 20%.", "exKo": "관광객이 20% 늘었다.", "tag": "news", "lv": 1},
-{"id": "n046", "en": "unemployment", "alt": ["jobless rate"], "ko": "실업, 실업률", "ex": "Youth [unemployment] is rising.", "exKo": "청년 실업이 늘고 있다.", "tag": "news", "lv": 1},
-{"id": "n047", "en": "vote", "alt": ["voted"], "ko": "투표하다", "ex": "Did you [vote] in the last election?", "exKo": "지난 선거에서 투표했어요?", "tag": "news", "lv": 1}
+  {
+    "id": "n001",
+    "en": "escalate",
+    "alt": [
+      "escalated"
+    ],
+    "ko": "(갈등이) 고조되다, 확대되다",
+    "ex": "Tensions [escalated] after the border incident.",
+    "exKo": "국경 사건 이후 긴장이 고조됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n002",
+    "en": "sanction",
+    "alt": [
+      "sanctions"
+    ],
+    "ko": "(경제) 제재",
+    "ex": "The EU imposed new [sanctions] on the regime.",
+    "exKo": "EU는 그 정권에 새로운 제재를 가했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n003",
+    "en": "curb inflation",
+    "alt": [
+      "rein in inflation"
+    ],
+    "ko": "물가 상승을 억제하다",
+    "ex": "The central bank raised rates to [curb inflation].",
+    "exKo": "중앙은행은 물가를 잡기 위해 금리를 올렸다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n004",
+    "en": "rate hike",
+    "alt": [
+      "interest rate hike"
+    ],
+    "ko": "금리 인상",
+    "ex": "Markets fell sharply after the surprise [rate hike].",
+    "exKo": "예상치 못한 금리 인상 후 시장이 급락했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n005",
+    "en": "recession",
+    "alt": [],
+    "ko": "경기 침체",
+    "ex": "Economists warn the country could slip into a [recession].",
+    "exKo": "경제학자들은 그 나라가 경기 침체에 빠질 수 있다고 경고한다.",
+    "tag": "news",
+    "lv": 2
+  },
+  {
+    "id": "n006",
+    "en": "bipartisan",
+    "alt": [],
+    "ko": "초당적인 (여야 합의의)",
+    "ex": "The bill passed with [bipartisan] support.",
+    "exKo": "그 법안은 여야의 초당적 지지로 통과됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n007",
+    "en": "landslide",
+    "alt": [
+      "landslide victory"
+    ],
+    "ko": "압도적 승리",
+    "ex": "She won the election by a [landslide].",
+    "exKo": "그녀는 선거에서 압승했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n008",
+    "en": "turnout",
+    "alt": [
+      "voter turnout"
+    ],
+    "ko": "투표율, 참가자 수",
+    "ex": "Voter [turnout] hit a record high this year.",
+    "exKo": "올해 투표율이 사상 최고를 기록했다.",
+    "tag": "news",
+    "lv": 2
+  },
+  {
+    "id": "n009",
+    "en": "ceasefire",
+    "alt": [
+      "cease-fire",
+      "truce"
+    ],
+    "ko": "휴전",
+    "ex": "Both sides agreed to a temporary [ceasefire].",
+    "exKo": "양측은 일시적 휴전에 합의했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n010",
+    "en": "humanitarian aid",
+    "alt": [],
+    "ko": "인도적 지원",
+    "ex": "The UN is sending [humanitarian aid] to the region.",
+    "exKo": "유엔이 그 지역에 인도적 지원을 보내고 있다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n011",
+    "en": "allegation",
+    "alt": [
+      "allegations"
+    ],
+    "ko": "(입증되지 않은) 의혹, 혐의",
+    "ex": "The minister denied the [allegations] of bribery.",
+    "exKo": "장관은 뇌물 수수 의혹을 부인했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n012",
+    "en": "step down",
+    "alt": [
+      "resign",
+      "stepped down"
+    ],
+    "ko": "(자리에서) 물러나다, 사임하다",
+    "ex": "The CEO [stepped down] amid the scandal.",
+    "exKo": "그 CEO는 스캔들 속에 사임했다.",
+    "tag": "news",
+    "lv": 2
+  },
+  {
+    "id": "n013",
+    "en": "crack down on",
+    "alt": [
+      "crack down",
+      "cracking down on"
+    ],
+    "ko": "~을 강력히 단속하다",
+    "ex": "Police are [cracking down on] drunk driving.",
+    "exKo": "경찰이 음주 운전을 집중 단속하고 있다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n014",
+    "en": "backlash",
+    "alt": [],
+    "ko": "(대중의) 거센 반발",
+    "ex": "The new policy sparked a public [backlash].",
+    "exKo": "새 정책은 대중의 거센 반발을 불렀다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n015",
+    "en": "controversial",
+    "alt": [],
+    "ko": "논란이 많은",
+    "ex": "The court issued a [controversial] ruling.",
+    "exKo": "법원은 논란이 될 판결을 내렸다.",
+    "tag": "news",
+    "lv": 2
+  },
+  {
+    "id": "n016",
+    "en": "unprecedented",
+    "alt": [],
+    "ko": "전례 없는",
+    "ex": "The pandemic caused [unprecedented] disruption.",
+    "exKo": "팬데믹은 전례 없는 혼란을 초래했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n017",
+    "en": "heatwave",
+    "alt": [
+      "heat wave"
+    ],
+    "ko": "폭염",
+    "ex": "A record-breaking [heatwave] swept across Europe.",
+    "exKo": "기록적인 폭염이 유럽 전역을 휩쓸었다.",
+    "tag": "news",
+    "lv": 2
+  },
+  {
+    "id": "n018",
+    "en": "carbon neutrality",
+    "alt": [
+      "net zero"
+    ],
+    "ko": "탄소 중립",
+    "ex": "Korea aims to achieve [carbon neutrality] by 2050.",
+    "exKo": "한국은 2050년까지 탄소 중립 달성을 목표로 한다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n019",
+    "en": "low birth rate",
+    "alt": [
+      "low birthrate",
+      "low fertility rate"
+    ],
+    "ko": "저출산",
+    "ex": "The [low birth rate] is a serious threat to Korea's economy.",
+    "exKo": "저출산은 한국 경제에 심각한 위협이다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n020",
+    "en": "aging population",
+    "alt": [
+      "ageing population"
+    ],
+    "ko": "고령화 (인구)",
+    "ex": "An [aging population] puts pressure on the pension system.",
+    "exKo": "고령화는 연금 제도에 부담을 준다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n021",
+    "en": "soar",
+    "alt": [
+      "soared",
+      "skyrocket"
+    ],
+    "ko": "(가격이) 치솟다, 급등하다",
+    "ex": "Housing prices have [soared] in Seoul.",
+    "exKo": "서울 집값이 치솟았다.",
+    "tag": "news",
+    "lv": 2
+  },
+  {
+    "id": "n022",
+    "en": "plummet",
+    "alt": [
+      "plummeted",
+      "plunge"
+    ],
+    "ko": "곤두박질치다, 폭락하다",
+    "ex": "The company's shares [plummeted] 30% overnight.",
+    "exKo": "그 회사 주가가 하룻밤 새 30% 폭락했다.",
+    "tag": "news",
+    "lv": 2
+  },
+  {
+    "id": "n023",
+    "en": "tariff",
+    "alt": [
+      "tariffs"
+    ],
+    "ko": "관세",
+    "ex": "The U.S. slapped new [tariffs] on imported steel.",
+    "exKo": "미국은 수입 철강에 새 관세를 매겼다.",
+    "tag": "news",
+    "lv": 2
+  },
+  {
+    "id": "n024",
+    "en": "supply chain disruption",
+    "alt": [
+      "supply chain disruptions"
+    ],
+    "ko": "공급망 차질",
+    "ex": "[Supply chain disruptions] have delayed deliveries.",
+    "exKo": "공급망 차질로 배송이 지연됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n025",
+    "en": "deepfake",
+    "alt": [
+      "deepfakes"
+    ],
+    "ko": "딥페이크 (AI 합성 영상)",
+    "ex": "Lawmakers are pushing to regulate [deepfakes].",
+    "exKo": "의원들은 딥페이크 규제를 추진하고 있다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n026",
+    "en": "misinformation",
+    "alt": [
+      "disinformation"
+    ],
+    "ko": "허위 정보, 가짜 뉴스",
+    "ex": "Social media platforms struggle to curb [misinformation].",
+    "exKo": "소셜미디어 플랫폼들은 허위 정보를 막느라 애를 먹고 있다.",
+    "tag": "news",
+    "lv": 2
+  },
+  {
+    "id": "n027",
+    "en": "in the wake of",
+    "alt": [],
+    "ko": "~의 여파로, ~ 직후에",
+    "ex": "[In the wake of] the disaster, safety rules were tightened.",
+    "exKo": "그 참사 이후 안전 규정이 강화됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n028",
+    "en": "amid",
+    "alt": [
+      "amidst"
+    ],
+    "ko": "~ 가운데, ~ 속에서",
+    "ex": "Stocks rose [amid] hopes of a trade deal.",
+    "exKo": "무역 협상 기대감 속에 주가가 올랐다.",
+    "tag": "news",
+    "lv": 2
+  },
+  {
+    "id": "n029",
+    "en": "pledge",
+    "alt": [
+      "pledged",
+      "vow"
+    ],
+    "ko": "공약하다, 굳게 약속하다",
+    "ex": "The candidate [pledged] to cut taxes.",
+    "exKo": "그 후보는 감세를 공약했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n030",
+    "en": "spark",
+    "alt": [
+      "sparked",
+      "trigger"
+    ],
+    "ko": "(논란·반응을) 촉발하다",
+    "ex": "His comments [sparked] outrage online.",
+    "exKo": "그의 발언은 온라인에서 공분을 샀다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n031",
+    "en": "on the brink of",
+    "alt": [
+      "on the verge of"
+    ],
+    "ko": "~ 직전에, ~하기 일보 직전",
+    "ex": "The two countries are [on the brink of] war.",
+    "exKo": "두 나라는 전쟁 직전이다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n032",
+    "en": "grapple with",
+    "alt": [
+      "grappling with"
+    ],
+    "ko": "(어려운 문제와) 씨름하다",
+    "ex": "Many cities are [grappling with] a housing shortage.",
+    "exKo": "많은 도시가 주택 부족 문제와 씨름하고 있다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n033",
+    "en": "election",
+    "alt": [],
+    "ko": "선거",
+    "ex": "The presidential [election] is next year.",
+    "exKo": "대통령 선거는 내년이다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n034",
+    "en": "government",
+    "alt": [],
+    "ko": "정부",
+    "ex": "The [government] announced a new housing plan.",
+    "exKo": "정부가 새 주택 계획을 발표했다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n035",
+    "en": "protest",
+    "alt": [
+      "demonstration"
+    ],
+    "ko": "시위",
+    "ex": "Thousands joined the [protest] downtown.",
+    "exKo": "수천 명이 시내 시위에 참여했다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n036",
+    "en": "economy",
+    "alt": [],
+    "ko": "경제",
+    "ex": "The [economy] is slowing down.",
+    "exKo": "경제가 둔화되고 있다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n037",
+    "en": "climate change",
+    "alt": [
+      "global warming"
+    ],
+    "ko": "기후 변화",
+    "ex": "[Climate change] is affecting farmers.",
+    "exKo": "기후 변화가 농민들에게 영향을 주고 있다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n038",
+    "en": "according to",
+    "alt": [],
+    "ko": "~에 따르면",
+    "ex": "[According to] the report, sales fell.",
+    "exKo": "보고서에 따르면 판매가 줄었다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n039",
+    "en": "announce",
+    "alt": [
+      "announced"
+    ],
+    "ko": "발표하다",
+    "ex": "The company [announced] new layoffs.",
+    "exKo": "그 회사는 새로운 감원을 발표했다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n040",
+    "en": "policy",
+    "alt": [],
+    "ko": "정책",
+    "ex": "The new [policy] starts in March.",
+    "exKo": "새 정책은 3월부터 시행된다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n041",
+    "en": "public transportation",
+    "alt": [
+      "public transport"
+    ],
+    "ko": "대중교통",
+    "ex": "Seoul has great [public transportation].",
+    "exKo": "서울은 대중교통이 훌륭하다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n042",
+    "en": "accident",
+    "alt": [],
+    "ko": "사고",
+    "ex": "Two people were injured in the [accident].",
+    "exKo": "그 사고로 두 명이 다쳤다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n043",
+    "en": "minimum wage",
+    "alt": [],
+    "ko": "최저임금",
+    "ex": "The [minimum wage] will go up next year.",
+    "exKo": "최저임금이 내년에 오른다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n044",
+    "en": "rent",
+    "alt": [],
+    "ko": "집세, 월세",
+    "ex": "[Rent] in Seoul is getting more expensive.",
+    "exKo": "서울 월세가 점점 비싸지고 있다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n045",
+    "en": "increase",
+    "alt": [
+      "increased",
+      "rise"
+    ],
+    "ko": "증가하다, 늘다",
+    "ex": "Tourism has [increased] by 20%.",
+    "exKo": "관광객이 20% 늘었다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n046",
+    "en": "unemployment",
+    "alt": [
+      "jobless rate"
+    ],
+    "ko": "실업, 실업률",
+    "ex": "Youth [unemployment] is rising.",
+    "exKo": "청년 실업이 늘고 있다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n047",
+    "en": "vote",
+    "alt": [
+      "voted"
+    ],
+    "ko": "투표하다",
+    "ex": "Did you [vote] in the last election?",
+    "exKo": "지난 선거에서 투표했어요?",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n048",
+    "en": "disinformation",
+    "alt": [],
+    "ko": "의도적으로 유포하는 허위 정보",
+    "ex": "The campaign spread [disinformation].",
+    "exKo": "그 캠페인은 의도적인 허위 정보를 퍼뜨렸다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n049",
+    "en": "malinformation",
+    "alt": [],
+    "ko": "사실인 정보를 악의적으로 활용해 피해를 주는 정보",
+    "ex": "Private records were used as [malinformation].",
+    "exKo": "사적 기록이 악의적인 정보로 활용됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n050",
+    "en": "global warming",
+    "alt": [],
+    "ko": "지구 평균 기온의 장기적 상승",
+    "ex": "[Global warming] contributes to rising sea levels.",
+    "exKo": "지구 온난화는 해수면 상승의 원인 중 하나다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n051",
+    "en": "net-zero emissions",
+    "alt": [
+      "net zero emissions"
+    ],
+    "ko": "온실가스 순배출량 제로",
+    "ex": "The country aims for [net-zero emissions].",
+    "exKo": "그 국가는 온실가스 순배출량 제로를 목표로 한다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n052",
+    "en": "fertility rate",
+    "alt": [],
+    "ko": "여성 1인당 평균 출생아 수 등 출산 수준을 나타내는 지표",
+    "ex": "The total [fertility rate] has fallen.",
+    "exKo": "합계출산율이 하락했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n053",
+    "en": "birth rate",
+    "alt": [],
+    "ko": "인구 대비 출생률",
+    "ex": "The [birth rate] continues to decline.",
+    "exKo": "출생률이 계속 감소하고 있다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n054",
+    "en": "inflation",
+    "alt": [],
+    "ko": "물가 상승, 인플레이션",
+    "ex": "[Inflation] remains above the target.",
+    "exKo": "물가 상승률이 목표치를 웃돌고 있다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n055",
+    "en": "deflation",
+    "alt": [],
+    "ko": "전반적인 물가 하락",
+    "ex": "The economy faces a risk of [deflation].",
+    "exKo": "경제가 디플레이션 위험에 직면했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n056",
+    "en": "disinflation",
+    "alt": [],
+    "ko": "물가 상승률 둔화 (물가는 여전히 상승 가능)",
+    "ex": "[Disinflation] continued throughout the year.",
+    "exKo": "한 해 동안 물가 상승률 둔화가 이어졌다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n057",
+    "en": "stagflation",
+    "alt": [],
+    "ko": "경기 침체와 물가 상승의 동시 발생",
+    "ex": "Economists warned of [stagflation].",
+    "exKo": "경제학자들은 스태그플레이션을 경고했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n058",
+    "en": "rate cut",
+    "alt": [
+      "interest rate cut"
+    ],
+    "ko": "금리 인하",
+    "ex": "Investors expect a [rate cut].",
+    "exKo": "투자자들은 금리 인하를 예상한다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n059",
+    "en": "monetary policy",
+    "alt": [],
+    "ko": "통화 정책",
+    "ex": "The bank tightened [monetary policy].",
+    "exKo": "중앙은행이 통화 정책을 긴축했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n060",
+    "en": "fiscal policy",
+    "alt": [],
+    "ko": "재정 정책",
+    "ex": "The government revised its [fiscal policy].",
+    "exKo": "정부가 재정 정책을 수정했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n061",
+    "en": "stimulus package",
+    "alt": [],
+    "ko": "경기 부양책",
+    "ex": "Lawmakers approved a [stimulus package].",
+    "exKo": "의원들이 경기 부양책을 승인했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n062",
+    "en": "austerity",
+    "alt": [],
+    "ko": "재정 긴축",
+    "ex": "The government introduced [austerity] measures.",
+    "exKo": "정부가 재정 긴축 조치를 도입했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n063",
+    "en": "budget deficit",
+    "alt": [],
+    "ko": "재정 적자",
+    "ex": "The [budget deficit] widened.",
+    "exKo": "재정 적자 폭이 확대됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n064",
+    "en": "trade surplus",
+    "alt": [],
+    "ko": "무역 흑자",
+    "ex": "The country posted a [trade surplus].",
+    "exKo": "그 국가는 무역 흑자를 기록했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n065",
+    "en": "trade deficit",
+    "alt": [],
+    "ko": "무역 적자",
+    "ex": "The [trade deficit] narrowed.",
+    "exKo": "무역 적자 폭이 줄었다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n066",
+    "en": "GDP",
+    "alt": [
+      "gross domestic product"
+    ],
+    "ko": "국내총생산",
+    "ex": "[GDP] grew by two percent.",
+    "exKo": "국내총생산이 2% 증가했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n067",
+    "en": "purchasing power",
+    "alt": [],
+    "ko": "구매력",
+    "ex": "Rising prices erode [purchasing power].",
+    "exKo": "물가 상승은 구매력을 떨어뜨린다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n068",
+    "en": "cost of living",
+    "alt": [],
+    "ko": "생활비, 생계비",
+    "ex": "The [cost of living] has risen sharply.",
+    "exKo": "생활비가 급등했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n069",
+    "en": "widening inequality",
+    "alt": [],
+    "ko": "심화되는 불평등",
+    "ex": "The report highlights [widening inequality].",
+    "exKo": "보고서는 심화되는 불평등을 강조한다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n070",
+    "en": "affordable housing",
+    "alt": [],
+    "ko": "감당 가능한 가격의 주택",
+    "ex": "The city needs more [affordable housing].",
+    "exKo": "시는 부담 가능한 가격의 주택이 더 필요하다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n071",
+    "en": "layoff",
+    "alt": [
+      "layoffs"
+    ],
+    "ko": "경영 사유 등에 따른 감원·해고",
+    "ex": "Workers fear another wave of [layoffs].",
+    "exKo": "노동자들은 또 다른 대규모 감원을 우려한다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n072",
+    "en": "unemployment rate",
+    "alt": [],
+    "ko": "실업률",
+    "ex": "The [unemployment rate] edged up.",
+    "exKo": "실업률이 소폭 상승했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n073",
+    "en": "labor shortage",
+    "alt": [
+      "labour shortage"
+    ],
+    "ko": "인력 부족",
+    "ex": "Hospitals face a [labor shortage].",
+    "exKo": "병원들이 인력 부족에 직면했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n074",
+    "en": "strike",
+    "alt": [],
+    "ko": "파업",
+    "ex": "Workers voted to go on [strike].",
+    "exKo": "노동자들은 파업에 돌입하기로 투표했다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n075",
+    "en": "collective bargaining",
+    "alt": [],
+    "ko": "단체 교섭",
+    "ex": "The union called for [collective bargaining].",
+    "exKo": "노조는 단체 교섭을 요구했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n076",
+    "en": "bill",
+    "alt": [],
+    "ko": "법안 (아직 법률이 아닐 수 있음)",
+    "ex": "Parliament debated the [bill].",
+    "exKo": "의회가 법안을 논의했다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n077",
+    "en": "legislation",
+    "alt": [],
+    "ko": "법률, 입법",
+    "ex": "New [legislation] protects consumers.",
+    "exKo": "새 법률이 소비자를 보호한다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n078",
+    "en": "enact",
+    "alt": [],
+    "ko": "법률을 제정하다",
+    "ex": "Parliament voted to [enact] the law.",
+    "exKo": "의회는 법률 제정에 찬성표를 던졌다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n079",
+    "en": "amend",
+    "alt": [],
+    "ko": "법률 등을 개정하다",
+    "ex": "Lawmakers voted to [amend] the act.",
+    "exKo": "의원들은 해당 법률을 개정하기로 했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n080",
+    "en": "repeal",
+    "alt": [],
+    "ko": "법률을 폐지하다",
+    "ex": "The government plans to [repeal] the law.",
+    "exKo": "정부가 법률 폐지를 계획하고 있다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n081",
+    "en": "implement",
+    "alt": [],
+    "ko": "정책을 시행하다",
+    "ex": "Authorities will [implement] the policy next year.",
+    "exKo": "당국은 내년에 정책을 시행할 예정이다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n082",
+    "en": "enforce",
+    "alt": [],
+    "ko": "법이나 규정을 집행하다",
+    "ex": "Police will [enforce] the new rules.",
+    "exKo": "경찰은 새 규정을 집행할 예정이다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n083",
+    "en": "take effect",
+    "alt": [],
+    "ko": "법이나 규정이 효력을 발휘하기 시작하다",
+    "ex": "The law will [take effect] in July.",
+    "exKo": "법률은 7월에 시행된다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n084",
+    "en": "ruling",
+    "alt": [],
+    "ko": "법원 등의 판단, 판결",
+    "ex": "The court issued its [ruling].",
+    "exKo": "법원이 판결을 내렸다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n085",
+    "en": "verdict",
+    "alt": [],
+    "ko": "배심원 등의 유무죄 판단, 평결",
+    "ex": "The jury returned a guilty [verdict].",
+    "exKo": "배심원이 유죄 평결을 내렸다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n086",
+    "en": "sentence",
+    "alt": [],
+    "ko": "형벌, 선고된 형량",
+    "ex": "The judge imposed a five-year [sentence].",
+    "exKo": "판사가 징역 5년을 선고했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n087",
+    "en": "acquit",
+    "alt": [],
+    "ko": "무죄 판결을 내리다",
+    "ex": "The jury voted to [acquit] the defendant.",
+    "exKo": "배심원은 피고인에게 무죄 평결을 내렸다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n088",
+    "en": "convict",
+    "alt": [],
+    "ko": "유죄로 인정하다",
+    "ex": "The jury voted to [convict] the defendant.",
+    "exKo": "배심원은 피고인에게 유죄 평결을 내렸다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n089",
+    "en": "indict",
+    "alt": [],
+    "ko": "정식으로 기소하다 (특히 미국)",
+    "ex": "A grand jury voted to [indict] the official.",
+    "exKo": "대배심은 해당 공직자를 기소하기로 했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n090",
+    "en": "allegedly",
+    "alt": [],
+    "ko": "혐의에 따르면, 주장에 따르면 (미확정)",
+    "ex": "The documents were [allegedly] leaked.",
+    "exKo": "문서가 유출됐다는 의혹이 제기됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n091",
+    "en": "suspect",
+    "alt": [],
+    "ko": "용의자",
+    "ex": "Police questioned a [suspect].",
+    "exKo": "경찰이 용의자를 조사했다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n092",
+    "en": "defendant",
+    "alt": [],
+    "ko": "피고인, 피고",
+    "ex": "The [defendant] denied the charges.",
+    "exKo": "피고인은 혐의를 부인했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n093",
+    "en": "witness",
+    "alt": [],
+    "ko": "증인, 목격자",
+    "ex": "A [witness] testified in court.",
+    "exKo": "증인이 법정에서 증언했다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n094",
+    "en": "probe",
+    "alt": [],
+    "ko": "조사, 수사 (뉴스에서 자주 사용)",
+    "ex": "Authorities launched a [probe].",
+    "exKo": "당국이 조사에 착수했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n095",
+    "en": "whistleblower",
+    "alt": [],
+    "ko": "내부 고발자",
+    "ex": "A [whistleblower] exposed the misconduct.",
+    "exKo": "내부 고발자가 비위를 폭로했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n096",
+    "en": "accountability",
+    "alt": [],
+    "ko": "책임을 지고 설명할 의무",
+    "ex": "Protesters demanded greater [accountability].",
+    "exKo": "시위대는 더 강한 책임성을 요구했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n097",
+    "en": "transparency",
+    "alt": [],
+    "ko": "투명성",
+    "ex": "The report calls for greater [transparency].",
+    "exKo": "보고서는 더 높은 투명성을 요구한다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n098",
+    "en": "incumbent",
+    "alt": [],
+    "ko": "현직자, 현직의",
+    "ex": "The [incumbent] faces a tough election.",
+    "exKo": "현직자는 어려운 선거를 앞두고 있다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n099",
+    "en": "opposition party",
+    "alt": [],
+    "ko": "야당",
+    "ex": "The [opposition party] criticized the proposal.",
+    "exKo": "야당이 제안을 비판했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n100",
+    "en": "ruling party",
+    "alt": [],
+    "ko": "여당",
+    "ex": "The [ruling party] defended the policy.",
+    "exKo": "여당은 정책을 옹호했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n101",
+    "en": "coalition",
+    "alt": [],
+    "ko": "연합, 연립 정부",
+    "ex": "The parties formed a [coalition].",
+    "exKo": "정당들이 연합을 구성했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n102",
+    "en": "approval rating",
+    "alt": [],
+    "ko": "지지율, 직무 수행 긍정 평가율",
+    "ex": "The president's [approval rating] fell.",
+    "exKo": "대통령의 직무 지지율이 하락했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n103",
+    "en": "poll",
+    "alt": [],
+    "ko": "여론조사",
+    "ex": "A new [poll] shows a close race.",
+    "exKo": "새 여론조사는 접전을 보여 준다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n104",
+    "en": "referendum",
+    "alt": [],
+    "ko": "국민투표",
+    "ex": "The proposal was put to a [referendum].",
+    "exKo": "제안이 국민투표에 부쳐졌다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n105",
+    "en": "diplomatic ties",
+    "alt": [],
+    "ko": "외교 관계",
+    "ex": "The countries restored [diplomatic ties].",
+    "exKo": "양국은 외교 관계를 복원했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n106",
+    "en": "bilateral",
+    "alt": [],
+    "ko": "양자 간의",
+    "ex": "The leaders held [bilateral] talks.",
+    "exKo": "정상들이 양자 회담을 열었다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n107",
+    "en": "multilateral",
+    "alt": [],
+    "ko": "다자 간의",
+    "ex": "A [multilateral] agreement was signed.",
+    "exKo": "다자간 협정이 체결됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n108",
+    "en": "de-escalate",
+    "alt": [],
+    "ko": "긴장이나 갈등을 완화하다",
+    "ex": "Diplomats sought to [de-escalate] tensions.",
+    "exKo": "외교관들은 긴장 완화를 모색했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n109",
+    "en": "mediation",
+    "alt": [],
+    "ko": "중재",
+    "ex": "Both sides agreed to [mediation].",
+    "exKo": "양측은 중재에 동의했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n110",
+    "en": "peace talks",
+    "alt": [],
+    "ko": "평화 회담",
+    "ex": "[Peace talks] resumed on Monday.",
+    "exKo": "월요일에 평화 회담이 재개됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n111",
+    "en": "displaced people",
+    "alt": [],
+    "ko": "분쟁·재난 등으로 거처를 잃은 사람들",
+    "ex": "Aid reached thousands of [displaced people].",
+    "exKo": "수천 명의 실향민에게 지원이 전달됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n112",
+    "en": "refugee",
+    "alt": [
+      "refugees"
+    ],
+    "ko": "국경을 넘어 보호를 구하는 난민",
+    "ex": "The country welcomed [refugees].",
+    "exKo": "그 국가는 난민을 받아들였다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n113",
+    "en": "asylum seeker",
+    "alt": [
+      "asylum seekers"
+    ],
+    "ko": "난민 보호를 신청한 사람",
+    "ex": "The policy affects [asylum seekers].",
+    "exKo": "그 정책은 난민 보호 신청자에게 영향을 미친다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n114",
+    "en": "outbreak",
+    "alt": [],
+    "ko": "질병 등의 발생, 급속한 확산",
+    "ex": "Officials confirmed an [outbreak].",
+    "exKo": "당국은 집단 발병을 확인했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n115",
+    "en": "epidemic",
+    "alt": [],
+    "ko": "특정 지역·집단에서의 유행병",
+    "ex": "The region faced an [epidemic].",
+    "exKo": "그 지역은 유행병에 직면했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n116",
+    "en": "pandemic",
+    "alt": [],
+    "ko": "여러 국가에 걸친 대유행",
+    "ex": "The [pandemic] disrupted travel.",
+    "exKo": "대유행으로 여행에 차질이 생겼다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n117",
+    "en": "mortality rate",
+    "alt": [],
+    "ko": "사망률",
+    "ex": "The [mortality rate] declined.",
+    "exKo": "사망률이 감소했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n118",
+    "en": "prevalence",
+    "alt": [],
+    "ko": "특정 시점·기간의 질환 유병 수준",
+    "ex": "The study measured disease [prevalence].",
+    "exKo": "연구는 질병 유병률을 측정했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n119",
+    "en": "incidence",
+    "alt": [],
+    "ko": "일정 기간 새로 발생한 사례의 빈도",
+    "ex": "The [incidence] of the disease increased.",
+    "exKo": "질병의 신규 발생 빈도가 증가했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n120",
+    "en": "renewable energy",
+    "alt": [],
+    "ko": "재생에너지",
+    "ex": "Investment in [renewable energy] increased.",
+    "exKo": "재생에너지 투자가 증가했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n121",
+    "en": "fossil fuels",
+    "alt": [],
+    "ko": "화석연료",
+    "ex": "The country relies on [fossil fuels].",
+    "exKo": "그 국가는 화석연료에 의존한다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n122",
+    "en": "mitigation",
+    "alt": [],
+    "ko": "피해나 위험의 완화, 기후변화 원인 감축",
+    "ex": "Climate [mitigation] requires emissions cuts.",
+    "exKo": "기후변화 완화에는 배출 감축이 필요하다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n123",
+    "en": "adaptation",
+    "alt": [],
+    "ko": "변화한 환경에 대한 적응",
+    "ex": "Cities invested in climate [adaptation].",
+    "exKo": "도시들이 기후변화 적응에 투자했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n124",
+    "en": "data breach",
+    "alt": [],
+    "ko": "데이터 유출·침해 사고",
+    "ex": "The company disclosed a [data breach].",
+    "exKo": "회사가 데이터 침해 사고를 공개했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n125",
+    "en": "privacy concerns",
+    "alt": [],
+    "ko": "개인정보 보호에 대한 우려",
+    "ex": "The app raised [privacy concerns].",
+    "exKo": "그 앱은 개인정보 보호 우려를 불러일으켰다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n126",
+    "en": "regulatory oversight",
+    "alt": [],
+    "ko": "규제 당국의 감독",
+    "ex": "The industry faces greater [regulatory oversight].",
+    "exKo": "해당 산업은 더 강한 규제 감독을 받게 됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n127",
+    "en": "surge",
+    "alt": [],
+    "ko": "급격히 증가하다 또는 급증",
+    "ex": "Demand began to [surge].",
+    "exKo": "수요가 급증하기 시작했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n128",
+    "en": "edge up",
+    "alt": [
+      "edged up"
+    ],
+    "ko": "소폭 상승하다",
+    "ex": "Prices [edged up] last month.",
+    "exKo": "지난달 가격이 소폭 상승했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n129",
+    "en": "dip",
+    "alt": [
+      "dipped"
+    ],
+    "ko": "잠시 또는 소폭 하락하다",
+    "ex": "Sales [dipped] in April.",
+    "exKo": "4월에 매출이 소폭 하락했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n130",
+    "en": "rebound",
+    "alt": [],
+    "ko": "하락 후 반등하다",
+    "ex": "Markets began to [rebound].",
+    "exKo": "시장이 반등하기 시작했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n131",
+    "en": "stagnate",
+    "alt": [],
+    "ko": "성장 없이 정체되다",
+    "ex": "Wages continued to [stagnate].",
+    "exKo": "임금이 계속 정체됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n132",
+    "en": "fluctuate",
+    "alt": [],
+    "ko": "오르내리다, 변동하다",
+    "ex": "Oil prices continue to [fluctuate].",
+    "exKo": "유가가 계속 변동하고 있다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n133",
+    "en": "underscore",
+    "alt": [],
+    "ko": "중요성을 강조하다",
+    "ex": "The findings [underscore] the need for reform.",
+    "exKo": "연구 결과는 개혁의 필요성을 강조한다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n134",
+    "en": "attribute to",
+    "alt": [
+      "attribute the decline to"
+    ],
+    "ko": "~에 원인을 돌리다",
+    "ex": "Experts [attribute the decline to] weak demand.",
+    "exKo": "전문가들은 감소 원인을 수요 부진으로 본다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n135",
+    "en": "raise concerns",
+    "alt": [],
+    "ko": "우려를 제기하다",
+    "ex": "The findings [raise concerns] about safety.",
+    "exKo": "연구 결과는 안전성에 대한 우려를 제기한다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n136",
+    "en": "fuel",
+    "alt": [],
+    "ko": "갈등이나 현상을 부추기다",
+    "ex": "The decision could [fuel] further unrest.",
+    "exKo": "그 결정은 추가 소요를 부추길 수 있다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n137",
+    "en": "mounting",
+    "alt": [],
+    "ko": "점점 커지는, 누적되는",
+    "ex": "Officials face [mounting] pressure.",
+    "exKo": "당국은 점점 커지는 압박에 직면했다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n138",
+    "en": "amid growing concerns",
+    "alt": [],
+    "ko": "커지는 우려 속에서",
+    "ex": "The project was delayed [amid growing concerns].",
+    "exKo": "커지는 우려 속에서 프로젝트가 지연됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n139",
+    "en": "in light of",
+    "alt": [],
+    "ko": "~을 고려하여",
+    "ex": "The rules were revised [in light of] new evidence.",
+    "exKo": "새 증거를 고려해 규정이 수정됐다.",
+    "tag": "news",
+    "lv": 3
+  },
+  {
+    "id": "n140",
+    "en": "despite",
+    "alt": [],
+    "ko": "~에도 불구하고",
+    "ex": "Sales rose [despite] higher prices.",
+    "exKo": "가격 상승에도 매출이 증가했다.",
+    "tag": "news",
+    "lv": 1
+  },
+  {
+    "id": "n141",
+    "en": "whereas",
+    "alt": [],
+    "ko": "반면에",
+    "ex": "Exports rose, [whereas] imports fell.",
+    "exKo": "수출은 증가한 반면 수입은 감소했다.",
+    "tag": "news",
+    "lv": 3
+  }
 ]

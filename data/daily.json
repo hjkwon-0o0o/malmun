@@ -1,49 +1,1691 @@
 [
-{"id": "d001", "en": "low-key", "alt": ["lowkey", "low key"], "ko": "은근히, 살짝 (티 안 내고)", "ex": "I'm [low-key] obsessed with this song.", "exKo": "나 이 노래에 은근 빠졌어.", "tag": "genz", "lv": 2},
-{"id": "d002", "en": "no cap", "alt": [], "ko": "진짜로, 거짓말 안 하고", "ex": "This is the best ramen I've ever had, [no cap].", "exKo": "이거 내가 먹어본 라면 중에 최고야, 진짜로.", "tag": "genz", "lv": 2},
-{"id": "d003", "en": "hit different", "alt": ["hits different"], "ko": "(평소와) 느낌이 남다르다, 유독 좋다", "ex": "Coffee just [hits different] on a rainy morning.", "exKo": "비 오는 아침엔 커피가 유독 맛있어.", "tag": "genz", "lv": 2},
-{"id": "d004", "en": "it's giving", "alt": ["its giving"], "ko": "~ 느낌 난다, ~ 분위기야", "ex": "That outfit? [It's giving] main character.", "exKo": "그 옷? 완전 주인공 느낌이야.", "tag": "genz", "lv": 2},
-{"id": "d005", "en": "touch grass", "alt": ["go touch grass"], "ko": "밖에 좀 나가 (온라인 그만하고 현실로)", "ex": "You've been gaming for ten hours. Go [touch grass].", "exKo": "너 10시간째 게임 중이야. 밖에 좀 나가.", "tag": "genz", "lv": 2},
-{"id": "d006", "en": "rent-free", "alt": ["rent free", "living rent free"], "ko": "(생각이) 머릿속을 떠나지 않는", "ex": "That song has been living in my head [rent-free] all week.", "exKo": "그 노래가 일주일 내내 머릿속에서 안 떠나.", "tag": "genz", "lv": 2},
-{"id": "d007", "en": "slay", "alt": ["slayed", "ate"], "ko": "끝내주게 해내다, 찢었다", "ex": "You totally [slayed] that presentation.", "exKo": "너 그 발표 완전 찢었어.", "tag": "genz", "lv": 2},
-{"id": "d008", "en": "the ick", "alt": ["ick", "get the ick"], "ko": "(갑자기) 정떨어지는 느낌", "ex": "He chewed with his mouth open and I instantly got [the ick].", "exKo": "걔가 입 벌리고 씹는 거 보고 바로 정떨어졌어.", "tag": "genz", "lv": 2},
-{"id": "d009", "en": "I'm down", "alt": ["im down"], "ko": "나 콜, 좋아 (할래)", "ex": "Pizza tonight? — Yeah, [I'm down].", "exKo": "오늘 밤 피자 어때? — 응, 콜.", "tag": "conversation", "lv": 2},
-{"id": "d010", "en": "take a rain check", "alt": ["rain check"], "ko": "(제안을) 다음으로 미루다", "ex": "Can I [take a rain check] on dinner tonight?", "exKo": "오늘 저녁은 다음으로 미뤄도 될까?", "tag": "conversation", "lv": 2},
-{"id": "d011", "en": "swamped", "alt": ["be swamped", "i'm swamped"], "ko": "(일이 많아) 정신없이 바쁜", "ex": "Sorry, I'm [swamped] with work this week.", "exKo": "미안, 이번 주에 일이 너무 많아서 정신없어.", "tag": "conversation", "lv": 1},
-{"id": "d012", "en": "hang in there", "alt": [], "ko": "조금만 버텨, 힘내", "ex": "Finals are almost over. [Hang in there]!", "exKo": "기말고사 거의 끝났어. 조금만 버텨!", "tag": "conversation", "lv": 1},
-{"id": "d013", "en": "that's on me", "alt": ["thats on me"], "ko": "그건 내 탓이야", "ex": "I forgot to book the table. [That's on me].", "exKo": "내가 예약하는 걸 깜빡했어. 그건 내 탓이야.", "tag": "conversation", "lv": 2},
-{"id": "d014", "en": "on the fence", "alt": ["be on the fence"], "ko": "(결정을 못 하고) 고민 중인", "ex": "I'm still [on the fence] about moving to Busan.", "exKo": "부산으로 이사 갈지 아직 고민 중이야.", "tag": "conversation", "lv": 2},
-{"id": "d015", "en": "call it a day", "alt": [], "ko": "오늘은 여기까지 하다", "ex": "It's almost nine. Let's [call it a day].", "exKo": "벌써 9시 다 됐네. 오늘은 여기까지 하자.", "tag": "conversation", "lv": 1},
-{"id": "d016", "en": "sleep on it", "alt": [], "ko": "하룻밤 자면서 생각해 보다", "ex": "You don't have to decide now. [Sleep on it].", "exKo": "지금 결정 안 해도 돼. 하룻밤 생각해 봐.", "tag": "conversation", "lv": 2},
-{"id": "d017", "en": "slip my mind", "alt": ["slip one's mind", "slipped my mind"], "ko": "깜빡 잊다", "ex": "Sorry, it totally [slipped my mind].", "exKo": "미안, 완전히 깜빡했어.", "tag": "conversation", "lv": 2},
-{"id": "d018", "en": "I'm all ears", "alt": ["im all ears", "all ears"], "ko": "잘 듣고 있어, 말해 봐", "ex": "Got any ideas? [I'm all ears].", "exKo": "좋은 생각 있어? 얘기해 봐, 듣고 있어.", "tag": "conversation", "lv": 2},
-{"id": "d019", "en": "ghost", "alt": ["ghosted"], "ko": "(갑자기) 연락을 끊고 잠수 타다", "ex": "We went on three dates and then he [ghosted] me.", "exKo": "세 번 만났는데 그 다음에 잠수 탔어.", "tag": "genz", "lv": 2},
-{"id": "d020", "en": "spill the tea", "alt": [], "ko": "썰 풀다, (가십을) 털어놓다", "ex": "Okay, [spill the tea]. What happened at the party?", "exKo": "자, 썰 풀어봐. 파티에서 무슨 일 있었어?", "tag": "genz", "lv": 2},
-{"id": "d021", "en": "mid", "alt": [], "ko": "그저 그런, 별로인", "ex": "Everyone hyped the movie, but honestly it was [mid].", "exKo": "다들 띄웠는데 솔직히 그 영화 그저 그랬어.", "tag": "genz", "lv": 2},
-{"id": "d022", "en": "bet", "alt": [], "ko": "오케이, 콜 (짧은 동의)", "ex": "See you at seven? — [Bet].", "exKo": "7시에 봐? — 오케이.", "tag": "genz", "lv": 2},
-{"id": "d023", "en": "get the hang of", "alt": ["get the hang of it"], "ko": "요령을 터득하다, 감을 잡다", "ex": "It's tricky at first, but you'll [get the hang of it].", "exKo": "처음엔 까다로운데 금방 감 잡을 거야.", "tag": "conversation", "lv": 2},
-{"id": "d024", "en": "can't make it", "alt": ["cant make it", "cannot make it"], "ko": "(약속에) 못 가다", "ex": "Sorry, I [can't make it] tonight.", "exKo": "미안, 오늘 밤엔 못 갈 것 같아.", "tag": "conversation", "lv": 1},
-{"id": "d025", "en": "keep me posted", "alt": [], "ko": "계속 소식 알려줘", "ex": "[Keep me posted] on how the interview goes.", "exKo": "면접 어떻게 되는지 계속 알려줘.", "tag": "conversation", "lv": 1},
-{"id": "d026", "en": "bummed", "alt": ["bummed out"], "ko": "실망한, 아쉬운", "ex": "I'm so [bummed] the concert got canceled.", "exKo": "콘서트 취소돼서 너무 아쉬워.", "tag": "conversation", "lv": 1},
-{"id": "d027", "en": "down to earth", "alt": ["down-to-earth"], "ko": "소탈한, 현실적인", "ex": "She's famous, but she's super [down to earth].", "exKo": "그녀는 유명한데도 정말 소탈해.", "tag": "conversation", "lv": 2},
-{"id": "d028", "en": "pull an all-nighter", "alt": ["pull an all nighter"], "ko": "밤을 새다 (공부·일로)", "ex": "I had to [pull an all-nighter] to finish the report.", "exKo": "보고서 끝내려고 밤새야 했어.", "tag": "conversation", "lv": 2},
-{"id": "d029", "en": "my bad", "alt": [], "ko": "내 실수, 미안 (가볍게)", "ex": "Oh, [my bad]. I didn't see you there.", "exKo": "아, 미안. 거기 있는 줄 몰랐어.", "tag": "conversation", "lv": 1},
-{"id": "d030", "en": "no worries", "alt": ["no problem"], "ko": "괜찮아, 신경 쓰지 마", "ex": "[No worries], it happens to everyone.", "exKo": "괜찮아, 누구나 그럴 수 있어.", "tag": "conversation", "lv": 1},
-{"id": "d031", "en": "vibe", "alt": ["vibes"], "ko": "분위기, 느낌", "ex": "This café has such a cozy [vibe].", "exKo": "이 카페 분위기 정말 아늑하다.", "tag": "genz", "lv": 1},
-{"id": "d032", "en": "FOMO", "alt": ["fear of missing out"], "ko": "나만 뒤처질까 봐 불안한 마음", "ex": "I only went to the party because of [FOMO].", "exKo": "나만 빠질까 봐 그 파티에 간 거야.", "tag": "genz", "lv": 2},
-{"id": "d033", "en": "I'm on my way", "alt": ["im on my way", "on my way"], "ko": "가는 중이야", "ex": "Sorry, I'm late. [I'm on my way]!", "exKo": "미안, 늦었어. 지금 가는 중이야!", "tag": "conversation", "lv": 1},
-{"id": "d034", "en": "take your time", "alt": [], "ko": "천천히 해, 서두르지 마", "ex": "No rush. [Take your time].", "exKo": "급할 거 없어. 천천히 해.", "tag": "conversation", "lv": 1},
-{"id": "d035", "en": "make sense", "alt": ["makes sense"], "ko": "이해가 되다, 말이 되다", "ex": "Oh, that [makes sense] now.", "exKo": "아, 이제야 이해가 되네.", "tag": "conversation", "lv": 1},
-{"id": "d036", "en": "sounds good", "alt": ["sounds great"], "ko": "좋아, 그렇게 하자", "ex": "Let's meet at six. — [Sounds good].", "exKo": "6시에 만나자. — 좋아.", "tag": "conversation", "lv": 1},
-{"id": "d037", "en": "let me know", "alt": [], "ko": "알려줘", "ex": "[Let me know] if you need anything.", "exKo": "필요한 거 있으면 알려줘.", "tag": "conversation", "lv": 1},
-{"id": "d038", "en": "grab a coffee", "alt": ["get a coffee", "grab coffee"], "ko": "커피 한잔하다", "ex": "Do you want to [grab a coffee] after class?", "exKo": "수업 끝나고 커피 한잔할래?", "tag": "conversation", "lv": 1},
-{"id": "d039", "en": "running late", "alt": ["run late"], "ko": "(약속에) 늦어지는 중인", "ex": "I'm [running late]. Start without me.", "exKo": "나 좀 늦어. 먼저 시작해.", "tag": "conversation", "lv": 1},
-{"id": "d040", "en": "I mean it", "alt": ["im serious"], "ko": "진심이야", "ex": "Thank you so much. [I mean it].", "exKo": "정말 고마워. 진심이야.", "tag": "conversation", "lv": 1},
-{"id": "d041", "en": "same here", "alt": ["me too"], "ko": "나도 그래", "ex": "I'm so tired today. — [Same here].", "exKo": "오늘 너무 피곤해. — 나도.", "tag": "conversation", "lv": 1},
-{"id": "d042", "en": "good for you", "alt": [], "ko": "잘됐다! (축하)", "ex": "You got the job? [Good for you]!", "exKo": "합격했어? 잘됐다!", "tag": "conversation", "lv": 1},
-{"id": "d043", "en": "hang out", "alt": [], "ko": "(친구와) 놀다, 어울리다", "ex": "Do you want to [hang out] this weekend?", "exKo": "이번 주말에 같이 놀래?", "tag": "conversation", "lv": 1},
-{"id": "d044", "en": "it's up to you", "alt": ["its up to you", "up to you"], "ko": "네가 정해, 너한테 달렸어", "ex": "Chicken or pizza? [It's up to you].", "exKo": "치킨 아니면 피자? 네가 정해.", "tag": "conversation", "lv": 1},
-{"id": "d045", "en": "I'm kidding", "alt": ["im kidding", "just kidding", "i'm joking"], "ko": "농담이야", "ex": "Relax, [I'm kidding]!", "exKo": "진정해, 농담이야!", "tag": "conversation", "lv": 1},
-{"id": "d046", "en": "I'm full", "alt": ["im full", "i'm stuffed"], "ko": "배불러", "ex": "No more pizza for me. [I'm full].", "exKo": "난 피자 그만. 배불러.", "tag": "conversation", "lv": 1},
-{"id": "d047", "en": "What's up?", "alt": ["whats up", "what's up"], "ko": "무슨 일이야? / 잘 지내?", "ex": "Hey, [what's up]? You look tired.", "exKo": "야, 무슨 일 있어? 피곤해 보여.", "tag": "conversation", "lv": 1}
+  {
+    "id": "d001",
+    "en": "low-key",
+    "alt": [
+      "lowkey",
+      "low key"
+    ],
+    "ko": "은근히, 살짝 (티 안 내고)",
+    "ex": "I'm [low-key] obsessed with this song.",
+    "exKo": "나 이 노래에 은근 빠졌어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d002",
+    "en": "no cap",
+    "alt": [],
+    "ko": "진짜로, 거짓말 안 하고",
+    "ex": "This is the best ramen I've ever had, [no cap].",
+    "exKo": "이거 내가 먹어본 라면 중에 최고야, 진짜로.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d003",
+    "en": "hit different",
+    "alt": [
+      "hits different"
+    ],
+    "ko": "(평소와) 느낌이 남다르다, 유독 좋다",
+    "ex": "Coffee just [hits different] on a rainy morning.",
+    "exKo": "비 오는 아침엔 커피가 유독 맛있어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d004",
+    "en": "it's giving",
+    "alt": [
+      "its giving"
+    ],
+    "ko": "~ 느낌 난다, ~ 분위기야",
+    "ex": "That outfit? [It's giving] main character.",
+    "exKo": "그 옷? 완전 주인공 느낌이야.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d005",
+    "en": "touch grass",
+    "alt": [
+      "go touch grass"
+    ],
+    "ko": "밖에 좀 나가 (온라인 그만하고 현실로)",
+    "ex": "You've been gaming for ten hours. Go [touch grass].",
+    "exKo": "너 10시간째 게임 중이야. 밖에 좀 나가.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d006",
+    "en": "rent-free",
+    "alt": [
+      "rent free",
+      "living rent free"
+    ],
+    "ko": "(생각이) 머릿속을 떠나지 않는",
+    "ex": "That song has been living in my head [rent-free] all week.",
+    "exKo": "그 노래가 일주일 내내 머릿속에서 안 떠나.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d007",
+    "en": "slay",
+    "alt": [
+      "slayed",
+      "ate"
+    ],
+    "ko": "끝내주게 해내다, 찢었다",
+    "ex": "You totally [slayed] that presentation.",
+    "exKo": "너 그 발표 완전 찢었어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d008",
+    "en": "the ick",
+    "alt": [
+      "ick",
+      "get the ick"
+    ],
+    "ko": "(갑자기) 정떨어지는 느낌",
+    "ex": "He chewed with his mouth open and I instantly got [the ick].",
+    "exKo": "걔가 입 벌리고 씹는 거 보고 바로 정떨어졌어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d009",
+    "en": "I'm down",
+    "alt": [
+      "im down"
+    ],
+    "ko": "나 콜, 좋아 (할래)",
+    "ex": "Pizza tonight? — Yeah, [I'm down].",
+    "exKo": "오늘 밤 피자 어때? — 응, 콜.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d010",
+    "en": "take a rain check",
+    "alt": [
+      "rain check"
+    ],
+    "ko": "(제안을) 다음으로 미루다",
+    "ex": "Can I [take a rain check] on dinner tonight?",
+    "exKo": "오늘 저녁은 다음으로 미뤄도 될까?",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d011",
+    "en": "swamped",
+    "alt": [
+      "be swamped",
+      "i'm swamped"
+    ],
+    "ko": "(일이 많아) 정신없이 바쁜",
+    "ex": "Sorry, I'm [swamped] with work this week.",
+    "exKo": "미안, 이번 주에 일이 너무 많아서 정신없어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d012",
+    "en": "hang in there",
+    "alt": [],
+    "ko": "조금만 버텨, 힘내",
+    "ex": "Finals are almost over. [Hang in there]!",
+    "exKo": "기말고사 거의 끝났어. 조금만 버텨!",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d013",
+    "en": "that's on me",
+    "alt": [
+      "thats on me"
+    ],
+    "ko": "그건 내 탓이야",
+    "ex": "I forgot to book the table. [That's on me].",
+    "exKo": "내가 예약하는 걸 깜빡했어. 그건 내 탓이야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d014",
+    "en": "on the fence",
+    "alt": [
+      "be on the fence"
+    ],
+    "ko": "(결정을 못 하고) 고민 중인",
+    "ex": "I'm still [on the fence] about moving to Busan.",
+    "exKo": "부산으로 이사 갈지 아직 고민 중이야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d015",
+    "en": "call it a day",
+    "alt": [],
+    "ko": "오늘은 여기까지 하다",
+    "ex": "It's almost nine. Let's [call it a day].",
+    "exKo": "벌써 9시 다 됐네. 오늘은 여기까지 하자.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d016",
+    "en": "sleep on it",
+    "alt": [],
+    "ko": "하룻밤 자면서 생각해 보다",
+    "ex": "You don't have to decide now. [Sleep on it].",
+    "exKo": "지금 결정 안 해도 돼. 하룻밤 생각해 봐.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d017",
+    "en": "slip my mind",
+    "alt": [
+      "slip one's mind",
+      "slipped my mind"
+    ],
+    "ko": "깜빡 잊다",
+    "ex": "Sorry, it totally [slipped my mind].",
+    "exKo": "미안, 완전히 깜빡했어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d018",
+    "en": "I'm all ears",
+    "alt": [
+      "im all ears",
+      "all ears"
+    ],
+    "ko": "잘 듣고 있어, 말해 봐",
+    "ex": "Got any ideas? [I'm all ears].",
+    "exKo": "좋은 생각 있어? 얘기해 봐, 듣고 있어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d019",
+    "en": "ghost",
+    "alt": [
+      "ghosted"
+    ],
+    "ko": "(갑자기) 연락을 끊고 잠수 타다",
+    "ex": "We went on three dates and then he [ghosted] me.",
+    "exKo": "세 번 만났는데 그 다음에 잠수 탔어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d020",
+    "en": "spill the tea",
+    "alt": [],
+    "ko": "썰 풀다, (가십을) 털어놓다",
+    "ex": "Okay, [spill the tea]. What happened at the party?",
+    "exKo": "자, 썰 풀어봐. 파티에서 무슨 일 있었어?",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d021",
+    "en": "mid",
+    "alt": [],
+    "ko": "그저 그런, 별로인",
+    "ex": "Everyone hyped the movie, but honestly it was [mid].",
+    "exKo": "다들 띄웠는데 솔직히 그 영화 그저 그랬어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d022",
+    "en": "bet",
+    "alt": [],
+    "ko": "오케이, 콜 (짧은 동의)",
+    "ex": "See you at seven? — [Bet].",
+    "exKo": "7시에 봐? — 오케이.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d023",
+    "en": "get the hang of",
+    "alt": [
+      "get the hang of it"
+    ],
+    "ko": "요령을 터득하다, 감을 잡다",
+    "ex": "It's tricky at first, but you'll [get the hang of it].",
+    "exKo": "처음엔 까다로운데 금방 감 잡을 거야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d024",
+    "en": "can't make it",
+    "alt": [
+      "cant make it",
+      "cannot make it"
+    ],
+    "ko": "(약속에) 못 가다",
+    "ex": "Sorry, I [can't make it] tonight.",
+    "exKo": "미안, 오늘 밤엔 못 갈 것 같아.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d025",
+    "en": "keep me posted",
+    "alt": [],
+    "ko": "계속 소식 알려줘",
+    "ex": "[Keep me posted] on how the interview goes.",
+    "exKo": "면접 어떻게 되는지 계속 알려줘.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d026",
+    "en": "bummed",
+    "alt": [
+      "bummed out"
+    ],
+    "ko": "실망한, 아쉬운",
+    "ex": "I'm so [bummed] the concert got canceled.",
+    "exKo": "콘서트 취소돼서 너무 아쉬워.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d027",
+    "en": "down to earth",
+    "alt": [
+      "down-to-earth"
+    ],
+    "ko": "소탈한, 현실적인",
+    "ex": "She's famous, but she's super [down to earth].",
+    "exKo": "그녀는 유명한데도 정말 소탈해.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d028",
+    "en": "pull an all-nighter",
+    "alt": [
+      "pull an all nighter"
+    ],
+    "ko": "밤을 새다 (공부·일로)",
+    "ex": "I had to [pull an all-nighter] to finish the report.",
+    "exKo": "보고서 끝내려고 밤새야 했어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d029",
+    "en": "my bad",
+    "alt": [],
+    "ko": "내 실수, 미안 (가볍게)",
+    "ex": "Oh, [my bad]. I didn't see you there.",
+    "exKo": "아, 미안. 거기 있는 줄 몰랐어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d030",
+    "en": "no worries",
+    "alt": [
+      "no problem"
+    ],
+    "ko": "괜찮아, 신경 쓰지 마",
+    "ex": "[No worries], it happens to everyone.",
+    "exKo": "괜찮아, 누구나 그럴 수 있어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d031",
+    "en": "vibe",
+    "alt": [
+      "vibes"
+    ],
+    "ko": "분위기, 느낌",
+    "ex": "This café has such a cozy [vibe].",
+    "exKo": "이 카페 분위기 정말 아늑하다.",
+    "tag": "genz",
+    "lv": 1
+  },
+  {
+    "id": "d032",
+    "en": "FOMO",
+    "alt": [
+      "fear of missing out"
+    ],
+    "ko": "나만 뒤처질까 봐 불안한 마음",
+    "ex": "I only went to the party because of [FOMO].",
+    "exKo": "나만 빠질까 봐 그 파티에 간 거야.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d033",
+    "en": "I'm on my way",
+    "alt": [
+      "im on my way",
+      "on my way"
+    ],
+    "ko": "가는 중이야",
+    "ex": "Sorry, I'm late. [I'm on my way]!",
+    "exKo": "미안, 늦었어. 지금 가는 중이야!",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d034",
+    "en": "take your time",
+    "alt": [],
+    "ko": "천천히 해, 서두르지 마",
+    "ex": "No rush. [Take your time].",
+    "exKo": "급할 거 없어. 천천히 해.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d035",
+    "en": "make sense",
+    "alt": [
+      "makes sense"
+    ],
+    "ko": "이해가 되다, 말이 되다",
+    "ex": "Oh, that [makes sense] now.",
+    "exKo": "아, 이제야 이해가 되네.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d036",
+    "en": "sounds good",
+    "alt": [
+      "sounds great"
+    ],
+    "ko": "좋아, 그렇게 하자",
+    "ex": "Let's meet at six. — [Sounds good].",
+    "exKo": "6시에 만나자. — 좋아.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d037",
+    "en": "let me know",
+    "alt": [],
+    "ko": "알려줘",
+    "ex": "[Let me know] if you need anything.",
+    "exKo": "필요한 거 있으면 알려줘.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d038",
+    "en": "grab a coffee",
+    "alt": [
+      "get a coffee",
+      "grab coffee"
+    ],
+    "ko": "커피 한잔하다",
+    "ex": "Do you want to [grab a coffee] after class?",
+    "exKo": "수업 끝나고 커피 한잔할래?",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d039",
+    "en": "running late",
+    "alt": [
+      "run late"
+    ],
+    "ko": "(약속에) 늦어지는 중인",
+    "ex": "I'm [running late]. Start without me.",
+    "exKo": "나 좀 늦어. 먼저 시작해.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d040",
+    "en": "I mean it",
+    "alt": [
+      "im serious"
+    ],
+    "ko": "진심이야",
+    "ex": "Thank you so much. [I mean it].",
+    "exKo": "정말 고마워. 진심이야.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d041",
+    "en": "same here",
+    "alt": [
+      "me too"
+    ],
+    "ko": "나도 그래",
+    "ex": "I'm so tired today. — [Same here].",
+    "exKo": "오늘 너무 피곤해. — 나도.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d042",
+    "en": "good for you",
+    "alt": [],
+    "ko": "잘됐다! (축하)",
+    "ex": "You got the job? [Good for you]!",
+    "exKo": "합격했어? 잘됐다!",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d043",
+    "en": "hang out",
+    "alt": [],
+    "ko": "(친구와) 놀다, 어울리다",
+    "ex": "Do you want to [hang out] this weekend?",
+    "exKo": "이번 주말에 같이 놀래?",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d044",
+    "en": "it's up to you",
+    "alt": [
+      "its up to you",
+      "up to you"
+    ],
+    "ko": "네가 정해, 너한테 달렸어",
+    "ex": "Chicken or pizza? [It's up to you].",
+    "exKo": "치킨 아니면 피자? 네가 정해.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d045",
+    "en": "I'm kidding",
+    "alt": [
+      "im kidding",
+      "just kidding",
+      "i'm joking"
+    ],
+    "ko": "농담이야",
+    "ex": "Relax, [I'm kidding]!",
+    "exKo": "진정해, 농담이야!",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d046",
+    "en": "I'm full",
+    "alt": [
+      "im full",
+      "i'm stuffed"
+    ],
+    "ko": "배불러",
+    "ex": "No more pizza for me. [I'm full].",
+    "exKo": "난 피자 그만. 배불러.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d047",
+    "en": "What's up?",
+    "alt": [
+      "whats up",
+      "what's up"
+    ],
+    "ko": "무슨 일이야? / 잘 지내?",
+    "ex": "Hey, [what's up]? You look tired.",
+    "exKo": "야, 무슨 일 있어? 피곤해 보여.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d048",
+    "en": "in time",
+    "alt": [],
+    "ko": "늦기 전에, 필요한 시간 내에",
+    "ex": "We got there [in time] for the show.",
+    "exKo": "공연에 늦지 않게 도착했어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d049",
+    "en": "just in time",
+    "alt": [],
+    "ko": "간발의 차로 제때",
+    "ex": "You got here [just in time]!",
+    "exKo": "너 진짜 아슬아슬하게 왔네!",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d050",
+    "en": "on time",
+    "alt": [],
+    "ko": "정해진 시간에, 늦지 않게",
+    "ex": "He's always [on time].",
+    "exKo": "걔는 항상 제시간에 와.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d051",
+    "en": "at times",
+    "alt": [],
+    "ko": "때때로",
+    "ex": "I feel lonely [at times].",
+    "exKo": "가끔 외로워.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d052",
+    "en": "from time to time",
+    "alt": [],
+    "ko": "이따금, 가끔씩",
+    "ex": "We still talk [from time to time].",
+    "exKo": "우린 아직 가끔 연락해.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d053",
+    "en": "for the time being",
+    "alt": [],
+    "ko": "당분간",
+    "ex": "I'll stay here [for the time being].",
+    "exKo": "당분간 여기 있을게.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d054",
+    "en": "in no time",
+    "alt": [],
+    "ko": "금방, 순식간에",
+    "ex": "You'll feel better [in no time].",
+    "exKo": "금방 괜찮아질 거야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d055",
+    "en": "take turns",
+    "alt": [],
+    "ko": "번갈아 하다",
+    "ex": "Let's [take turns] driving.",
+    "exKo": "번갈아 운전하자.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d056",
+    "en": "figure out",
+    "alt": [],
+    "ko": "생각해서 이해하거나 해결하다",
+    "ex": "I'll [figure out] how it works.",
+    "exKo": "어떻게 작동하는지 알아낼게.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d057",
+    "en": "find out",
+    "alt": [
+      "found out"
+    ],
+    "ko": "새로운 사실을 알아내다",
+    "ex": "I just [found out] the truth.",
+    "exKo": "방금 진실을 알게 됐어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d058",
+    "en": "work out",
+    "alt": [],
+    "ko": "잘 해결되다, 일이 잘 풀리다",
+    "ex": "I hope things [work out].",
+    "exKo": "일이 잘 풀리면 좋겠다.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d059",
+    "en": "turn out",
+    "alt": [
+      "turned out"
+    ],
+    "ko": "결과적으로 ~로 드러나다",
+    "ex": "It [turned out] to be a mistake.",
+    "exKo": "알고 보니 실수였어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d060",
+    "en": "end up",
+    "alt": [
+      "ended up"
+    ],
+    "ko": "결국 ~하게 되다",
+    "ex": "We [ended up] staying home.",
+    "exKo": "결국 집에 있었어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d061",
+    "en": "come up with",
+    "alt": [],
+    "ko": "아이디어나 해결책을 생각해 내다",
+    "ex": "Can you [come up with] a better idea?",
+    "exKo": "더 좋은 아이디어 생각해 낼 수 있어?",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d062",
+    "en": "make up for",
+    "alt": [],
+    "ko": "부족함이나 잘못을 만회하다",
+    "ex": "I'll [make up for] it tomorrow.",
+    "exKo": "내일 만회할게.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d063",
+    "en": "get over",
+    "alt": [],
+    "ko": "감정이나 어려움을 극복하다",
+    "ex": "I can't [get over] the breakup.",
+    "exKo": "이별을 극복하기 힘들어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d064",
+    "en": "get through",
+    "alt": [],
+    "ko": "힘든 일을 견뎌 내다",
+    "ex": "We'll [get through] this together.",
+    "exKo": "같이 이겨 내자.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d065",
+    "en": "put up with",
+    "alt": [],
+    "ko": "불쾌한 것을 참고 견디다",
+    "ex": "I can't [put up with] that noise.",
+    "exKo": "저 소음 못 참겠어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d066",
+    "en": "deal with",
+    "alt": [],
+    "ko": "문제나 상황을 처리하다",
+    "ex": "I'll [deal with] it later.",
+    "exKo": "나중에 처리할게.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d067",
+    "en": "cope with",
+    "alt": [],
+    "ko": "스트레스나 어려움에 대처하다",
+    "ex": "How do you [cope with] stress?",
+    "exKo": "스트레스에 어떻게 대처해?",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d068",
+    "en": "look forward to",
+    "alt": [],
+    "ko": "~을 기대하다",
+    "ex": "I [look forward to] seeing you.",
+    "exKo": "너 만나는 게 기대돼.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d069",
+    "en": "feel like",
+    "alt": [],
+    "ko": "~하고 싶은 기분이다",
+    "ex": "I [feel like] staying in tonight.",
+    "exKo": "오늘은 집에 있고 싶어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d070",
+    "en": "be in the mood for",
+    "alt": [
+      "in the mood for"
+    ],
+    "ko": "~이 당기다",
+    "ex": "I'm [in the mood for] pizza.",
+    "exKo": "피자가 당겨.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d071",
+    "en": "I'd rather",
+    "alt": [],
+    "ko": "차라리 ~하고 싶다",
+    "ex": "[I'd rather] stay home.",
+    "exKo": "차라리 집에 있을래.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d072",
+    "en": "might as well",
+    "alt": [],
+    "ko": "기왕이면 ~하는 게 낫겠다",
+    "ex": "We [might as well] walk.",
+    "exKo": "기왕이면 걸어가자.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d073",
+    "en": "be supposed to",
+    "alt": [
+      "supposed to"
+    ],
+    "ko": "~하기로 되어 있다, ~해야 한다",
+    "ex": "We're [supposed to] meet at six.",
+    "exKo": "우리 6시에 만나기로 했잖아.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d074",
+    "en": "be about to",
+    "alt": [
+      "about to"
+    ],
+    "ko": "막 ~하려던 참이다",
+    "ex": "I was [about to] call you.",
+    "exKo": "막 너한테 전화하려던 참이었어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d075",
+    "en": "used to",
+    "alt": [],
+    "ko": "예전에는 ~하곤 했다",
+    "ex": "I [used to] live here.",
+    "exKo": "예전에 여기 살았어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d076",
+    "en": "be used to",
+    "alt": [
+      "used to"
+    ],
+    "ko": "~에 익숙하다",
+    "ex": "I'm [used to] waking up early.",
+    "exKo": "일찍 일어나는 데 익숙해.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d077",
+    "en": "get used to",
+    "alt": [],
+    "ko": "~에 점차 익숙해지다",
+    "ex": "You'll [get used to] it.",
+    "exKo": "점차 익숙해질 거야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d078",
+    "en": "not necessarily",
+    "alt": [],
+    "ko": "꼭 그런 것은 아닌",
+    "ex": "That's [not necessarily] true.",
+    "exKo": "꼭 사실인 건 아니야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d079",
+    "en": "it depends",
+    "alt": [],
+    "ko": "상황에 따라 달라",
+    "ex": "[It depends] on the weather.",
+    "exKo": "날씨에 따라 달라.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d080",
+    "en": "fair enough",
+    "alt": [],
+    "ko": "일리 있네, 그럴 만하네",
+    "ex": "[Fair enough], I get your point.",
+    "exKo": "일리 있네, 무슨 말인지 알겠어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d081",
+    "en": "I get where you're coming from",
+    "alt": [],
+    "ko": "네 입장이 이해돼",
+    "ex": "[I get where you're coming from], but I disagree.",
+    "exKo": "네 입장은 이해하지만 동의하진 않아.",
+    "tag": "conversation",
+    "lv": 3
+  },
+  {
+    "id": "d082",
+    "en": "don't get me wrong",
+    "alt": [],
+    "ko": "오해하지는 마",
+    "ex": "[Don't get me wrong], I like him.",
+    "exKo": "오해하지 마, 나 걔 좋아해.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d083",
+    "en": "for what it's worth",
+    "alt": [],
+    "ko": "도움이 될지는 모르겠지만",
+    "ex": "[For what it's worth], I think you did well.",
+    "exKo": "도움이 될지 모르겠지만 난 네가 잘했다고 생각해.",
+    "tag": "conversation",
+    "lv": 3
+  },
+  {
+    "id": "d084",
+    "en": "that being said",
+    "alt": [],
+    "ko": "그렇기는 하지만",
+    "ex": "[That being said], I'd still go.",
+    "exKo": "그렇기는 해도 난 갈 거야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d085",
+    "en": "so far so good",
+    "alt": [],
+    "ko": "지금까지는 순조로워",
+    "ex": "[So far so good]. Nothing has gone wrong.",
+    "exKo": "아직까진 괜찮아. 문제 없어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d086",
+    "en": "no big deal",
+    "alt": [],
+    "ko": "별일 아니야",
+    "ex": "It's [no big deal].",
+    "exKo": "별일 아니야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d087",
+    "en": "never mind",
+    "alt": [],
+    "ko": "됐어, 신경 쓰지 마",
+    "ex": "[Never mind], I found it.",
+    "exKo": "됐어, 찾았어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d088",
+    "en": "it's no wonder",
+    "alt": [],
+    "ko": "~한 것도 당연하다",
+    "ex": "[It's no wonder] you're tired.",
+    "exKo": "네가 피곤한 것도 당연해.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d089",
+    "en": "I can relate",
+    "alt": [],
+    "ko": "나도 공감해",
+    "ex": "[I can relate] to that feeling.",
+    "exKo": "그 기분 나도 공감해.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d090",
+    "en": "tell me about it",
+    "alt": [],
+    "ko": "그러니까 말이야 (강한 공감)",
+    "ex": "Work is exhausting. — [Tell me about it].",
+    "exKo": "일 너무 힘들어. — 그러니까 말이야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d091",
+    "en": "you got this",
+    "alt": [],
+    "ko": "넌 해낼 수 있어",
+    "ex": "Don't worry. [You got this].",
+    "exKo": "걱정 마. 넌 할 수 있어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d092",
+    "en": "give it a shot",
+    "alt": [],
+    "ko": "한번 시도해 보다",
+    "ex": "Why not [give it a shot]?",
+    "exKo": "한번 해보는 게 어때?",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d093",
+    "en": "sit this one out",
+    "alt": [],
+    "ko": "이번에는 참여하지 않다",
+    "ex": "I'll [sit this one out].",
+    "exKo": "이번엔 빠질게.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d094",
+    "en": "count me in",
+    "alt": [],
+    "ko": "나도 끼워 줘",
+    "ex": "Going hiking? [Count me in].",
+    "exKo": "등산 간다고? 나도 끼워 줘.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d095",
+    "en": "count me out",
+    "alt": [],
+    "ko": "나는 빼 줘",
+    "ex": "If it's that early, [count me out].",
+    "exKo": "그렇게 일찍이면 난 빼 줘.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d096",
+    "en": "take it easy",
+    "alt": [],
+    "ko": "무리하지 마, 편하게 해",
+    "ex": "You've been working hard. [Take it easy].",
+    "exKo": "열심히 일했잖아. 무리하지 마.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d097",
+    "en": "cut me some slack",
+    "alt": [],
+    "ko": "좀 봐줘, 너무 몰아붙이지 마",
+    "ex": "It's my first day. [Cut me some slack].",
+    "exKo": "첫날이잖아. 좀 봐줘.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d098",
+    "en": "caught off guard",
+    "alt": [],
+    "ko": "예상치 못해 당황한",
+    "ex": "I was [caught off guard] by the question.",
+    "exKo": "그 질문에 허를 찔렸어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d099",
+    "en": "flustered",
+    "alt": [],
+    "ko": "당황해서 허둥대는",
+    "ex": "I got [flustered] during the interview.",
+    "exKo": "면접 중 당황해서 허둥댔어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d100",
+    "en": "overwhelmed",
+    "alt": [],
+    "ko": "감정이나 일이 감당하기 벅찬",
+    "ex": "I'm feeling [overwhelmed].",
+    "exKo": "감당하기 너무 벅차.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d101",
+    "en": "awkward",
+    "alt": [],
+    "ko": "어색한, 난처한",
+    "ex": "There was an [awkward] silence.",
+    "exKo": "어색한 침묵이 흘렀어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d102",
+    "en": "embarrassed",
+    "alt": [],
+    "ko": "창피한, 민망한",
+    "ex": "I was so [embarrassed].",
+    "exKo": "너무 창피했어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d103",
+    "en": "self-conscious",
+    "alt": [],
+    "ko": "남의 시선을 의식하는",
+    "ex": "I feel [self-conscious] about my accent.",
+    "exKo": "내 억양이 신경 쓰여.",
+    "tag": "conversation",
+    "lv": 3
+  },
+  {
+    "id": "d104",
+    "en": "on edge",
+    "alt": [],
+    "ko": "신경이 곤두선",
+    "ex": "I've been [on edge] all day.",
+    "exKo": "하루 종일 신경이 곤두서 있었어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d105",
+    "en": "fed up with",
+    "alt": [],
+    "ko": "~에 질리고 진절머리 난",
+    "ex": "I'm [fed up with] the noise.",
+    "exKo": "소음에 진절머리 나.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d106",
+    "en": "can't stand",
+    "alt": [],
+    "ko": "도저히 참을 수 없다",
+    "ex": "I [can't stand] waiting in line.",
+    "exKo": "줄 서서 기다리는 거 못 참겠어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d107",
+    "en": "get on my nerves",
+    "alt": [
+      "gets on my nerves"
+    ],
+    "ko": "내 신경을 거슬리게 하다",
+    "ex": "That sound [gets on my nerves].",
+    "exKo": "저 소리 진짜 거슬려.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d108",
+    "en": "bother",
+    "alt": [],
+    "ko": "귀찮게 하다, 신경 쓰이게 하다",
+    "ex": "Does that noise [bother] you?",
+    "exKo": "저 소리 신경 쓰여?",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d109",
+    "en": "be bothered",
+    "alt": [
+      "bothered"
+    ],
+    "ko": "신경 쓰이다, 불편하다",
+    "ex": "I'm not [bothered] by it.",
+    "exKo": "난 그거 신경 안 쓰여.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d110",
+    "en": "I'm not buying it",
+    "alt": [],
+    "ko": "그 말 못 믿겠어",
+    "ex": "He says he forgot, but [I'm not buying it].",
+    "exKo": "깜빡했다는데 난 못 믿겠어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d111",
+    "en": "that's a stretch",
+    "alt": [],
+    "ko": "그건 너무 비약이야",
+    "ex": "Calling it a masterpiece? [That's a stretch].",
+    "exKo": "걸작이라고? 너무 비약이야.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d112",
+    "en": "give someone the benefit of the doubt",
+    "alt": [
+      "give him the benefit of the doubt"
+    ],
+    "ko": "확실하지 않을 때 일단 좋게 믿어 주다",
+    "ex": "I'll [give him the benefit of the doubt].",
+    "exKo": "일단 걔 말을 믿어 줄게.",
+    "tag": "conversation",
+    "lv": 3
+  },
+  {
+    "id": "d113",
+    "en": "hold a grudge",
+    "alt": [],
+    "ko": "뒤끝을 품다",
+    "ex": "I don't [hold a grudge].",
+    "exKo": "난 뒤끝 없어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d114",
+    "en": "take it personally",
+    "alt": [],
+    "ko": "개인적인 공격으로 받아들이다",
+    "ex": "Don't [take it personally].",
+    "exKo": "너 개인에 대한 공격으로 받아들이지 마.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d115",
+    "en": "get carried away",
+    "alt": [
+      "carried away"
+    ],
+    "ko": "너무 신나거나 몰입해서 과해지다",
+    "ex": "I got [carried away] shopping.",
+    "exKo": "쇼핑하다 너무 신나서 과소비했어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d116",
+    "en": "go with the flow",
+    "alt": [],
+    "ko": "흐름에 맡기다",
+    "ex": "Let's just [go with the flow].",
+    "exKo": "그냥 흐름에 맡기자.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d117",
+    "en": "out of nowhere",
+    "alt": [],
+    "ko": "뜬금없이, 갑자기",
+    "ex": "He called me [out of nowhere].",
+    "exKo": "걔가 뜬금없이 전화했어.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d118",
+    "en": "on purpose",
+    "alt": [],
+    "ko": "일부러",
+    "ex": "Did you do that [on purpose]?",
+    "exKo": "일부러 그랬어?",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d119",
+    "en": "by accident",
+    "alt": [],
+    "ko": "실수로, 우연히",
+    "ex": "I deleted it [by accident].",
+    "exKo": "실수로 삭제했어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d120",
+    "en": "by chance",
+    "alt": [],
+    "ko": "우연히",
+    "ex": "We met [by chance].",
+    "exKo": "우연히 만났어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d121",
+    "en": "split the bill",
+    "alt": [],
+    "ko": "계산서를 나누어 내다",
+    "ex": "Should we [split the bill]?",
+    "exKo": "나눠서 계산할까?",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d122",
+    "en": "it's on me",
+    "alt": [],
+    "ko": "내가 쏠게",
+    "ex": "Don't worry, [it's on me].",
+    "exKo": "걱정 마, 내가 쏠게.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d123",
+    "en": "help yourself",
+    "alt": [],
+    "ko": "마음껏 드세요, 자유롭게 이용하세요",
+    "ex": "[Help yourself] to some snacks.",
+    "exKo": "간식 마음껏 먹어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d124",
+    "en": "for here or to go",
+    "alt": [],
+    "ko": "매장에서 먹을지 포장할지",
+    "ex": "Is that [for here or to go]?",
+    "exKo": "드시고 가세요, 포장이세요?",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d125",
+    "en": "top up",
+    "alt": [],
+    "ko": "조금 더 채우다",
+    "ex": "Can you [top up] my glass?",
+    "exKo": "잔에 조금 더 따라 주실래요?",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d126",
+    "en": "that's enough",
+    "alt": [],
+    "ko": "그 정도면 충분해요",
+    "ex": "[That's enough], thanks.",
+    "exKo": "그 정도면 됐어요, 감사합니다.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d127",
+    "en": "one of each",
+    "alt": [],
+    "ko": "각각 하나씩",
+    "ex": "I'll have [one of each], please.",
+    "exKo": "각각 하나씩 주세요.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d128",
+    "en": "sold out",
+    "alt": [],
+    "ko": "매진된",
+    "ex": "The tickets are [sold out].",
+    "exKo": "표가 매진됐어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d129",
+    "en": "out of stock",
+    "alt": [],
+    "ko": "재고가 없는",
+    "ex": "This size is [out of stock].",
+    "exKo": "이 사이즈는 재고가 없어.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d130",
+    "en": "try on",
+    "alt": [],
+    "ko": "옷 등을 입어 보다",
+    "ex": "Can I [try on] this jacket?",
+    "exKo": "이 재킷 입어 봐도 될까요?",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d131",
+    "en": "fit",
+    "alt": [],
+    "ko": "크기나 치수가 맞다",
+    "ex": "These shoes don't [fit].",
+    "exKo": "이 신발 사이즈가 안 맞아.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d132",
+    "en": "suit",
+    "alt": [
+      "suits"
+    ],
+    "ko": "스타일이나 색이 잘 어울리다",
+    "ex": "That color really [suits] you.",
+    "exKo": "그 색 너한테 정말 잘 어울려.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d133",
+    "en": "match",
+    "alt": [],
+    "ko": "색이나 물건끼리 조화를 이루다",
+    "ex": "These shoes [match] your bag.",
+    "exKo": "신발이 가방이랑 잘 어울려.",
+    "tag": "conversation",
+    "lv": 1
+  },
+  {
+    "id": "d134",
+    "en": "cringe",
+    "alt": [],
+    "ko": "오글거리는, 민망한 (속어)",
+    "ex": "That video was so [cringe].",
+    "exKo": "그 영상 너무 오글거렸어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d135",
+    "en": "delulu",
+    "alt": [],
+    "ko": "현실과 동떨어진 망상에 빠진 (장난스러운 속어)",
+    "ex": "I'm being [delulu] about my crush.",
+    "exKo": "짝사랑 때문에 나 혼자 망상 중이야.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d136",
+    "en": "rizz",
+    "alt": [],
+    "ko": "플러팅 능력, 매력 (속어)",
+    "ex": "He's got serious [rizz].",
+    "exKo": "걔 플러팅 능력 장난 아니야.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d137",
+    "en": "cooked",
+    "alt": [],
+    "ko": "망했다, 가망이 없다 (속어)",
+    "ex": "I forgot to study. I'm [cooked].",
+    "exKo": "공부 안 했어. 나 망했다.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d138",
+    "en": "let him cook",
+    "alt": [],
+    "ko": "일단 저 사람이 하는 걸 지켜봐 (밈)",
+    "ex": "Wait, [let him cook].",
+    "exKo": "잠깐, 일단 쟤 하는 거 봐.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d139",
+    "en": "ate",
+    "alt": [],
+    "ko": "완벽하게 해냈다, 찢었다 (속어)",
+    "ex": "She [ate] that performance.",
+    "exKo": "걔 그 공연 완전 찢었어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d140",
+    "en": "based",
+    "alt": [],
+    "ko": "자기 소신이 있거나 동의할 만한 (인터넷 속어)",
+    "ex": "That's a [based] take.",
+    "exKo": "그 의견 인정이야.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d141",
+    "en": "valid",
+    "alt": [],
+    "ko": "이해할 만한, 타당한",
+    "ex": "Your feelings are [valid].",
+    "exKo": "그렇게 느끼는 건 충분히 이해돼.",
+    "tag": "conversation",
+    "lv": 2
+  },
+  {
+    "id": "d142",
+    "en": "sus",
+    "alt": [],
+    "ko": "수상한 (suspicious의 속어)",
+    "ex": "That sounds [sus].",
+    "exKo": "그거 좀 수상한데.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d143",
+    "en": "caught in 4K",
+    "alt": [],
+    "ko": "빼박 증거로 딱 걸린 (밈)",
+    "ex": "You were [caught in 4K].",
+    "exKo": "너 빼박으로 걸렸어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d144",
+    "en": "main character energy",
+    "alt": [],
+    "ko": "주인공 같은 존재감 (속어)",
+    "ex": "She's giving [main character energy].",
+    "exKo": "걔 완전 주인공 같아.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d145",
+    "en": "canon event",
+    "alt": [],
+    "ko": "성장 과정에서 피할 수 없는 사건 (밈)",
+    "ex": "That breakup was a [canon event].",
+    "exKo": "그 이별은 성장 과정에서 피할 수 없는 일이었어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d146",
+    "en": "brain rot",
+    "alt": [
+      "brainrot"
+    ],
+    "ko": "과도한 저질 콘텐츠 소비로 머리가 썩는 느낌 (인터넷 속어)",
+    "ex": "My feed is full of [brain rot].",
+    "exKo": "내 피드에 뇌 썩는 콘텐츠만 가득해.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d147",
+    "en": "doomscrolling",
+    "alt": [],
+    "ko": "부정적인 소식을 계속 스크롤하는 행동",
+    "ex": "I spent an hour [doomscrolling].",
+    "exKo": "한 시간 동안 안 좋은 뉴스만 계속 봤어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d148",
+    "en": "rage bait",
+    "alt": [],
+    "ko": "분노를 유도하는 낚시 콘텐츠",
+    "ex": "That post is obvious [rage bait].",
+    "exKo": "그 게시물은 누가 봐도 분노 유도 낚시야.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d149",
+    "en": "situationship",
+    "alt": [],
+    "ko": "관계가 명확하지 않은 썸·연애 관계",
+    "ex": "We're stuck in a [situationship].",
+    "exKo": "우리 애매한 관계에 갇혀 있어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d150",
+    "en": "red flag",
+    "alt": [],
+    "ko": "위험 신호, 경고 신호",
+    "ex": "That's a major [red flag].",
+    "exKo": "그건 엄청난 위험 신호야.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d151",
+    "en": "green flag",
+    "alt": [],
+    "ko": "긍정적인 신호",
+    "ex": "Being respectful is a [green flag].",
+    "exKo": "존중해 주는 건 좋은 신호야.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d152",
+    "en": "soft launch",
+    "alt": [],
+    "ko": "연애 사실 등을 직접 공개하지 않고 은근히 알리기",
+    "ex": "She did a [soft launch] of her relationship.",
+    "exKo": "걔 연애하는 거 은근히 공개했어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d153",
+    "en": "living my best life",
+    "alt": [],
+    "ko": "내 인생을 제대로 즐기는 중",
+    "ex": "I'm [living my best life] on vacation.",
+    "exKo": "휴가 제대로 즐기는 중이야.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d154",
+    "en": "say less",
+    "alt": [],
+    "ko": "더 말할 필요 없어, 바로 콜 (속어)",
+    "ex": "Free pizza? [Say less].",
+    "exKo": "공짜 피자? 바로 콜.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d155",
+    "en": "be so for real",
+    "alt": [],
+    "ko": "진짜 좀 진지하게 말해 봐, 말도 안 돼 (속어)",
+    "ex": "You paid that much? [Be so for real].",
+    "exKo": "그렇게 많이 냈다고? 진심이야?",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d156",
+    "en": "I fear",
+    "alt": [],
+    "ko": "유감이지만, 아무래도 (인터넷에서 과장·농담조)",
+    "ex": "That's the best option, [I fear].",
+    "exKo": "아무래도 그게 최선인 듯.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d157",
+    "en": "out of pocket",
+    "alt": [],
+    "ko": "선을 넘는, 뜬금없이 부적절한 (미국 구어)",
+    "ex": "That comment was [out of pocket].",
+    "exKo": "그 댓글은 선을 넘었어.",
+    "tag": "genz",
+    "lv": 2
+  },
+  {
+    "id": "d158",
+    "en": "touchy",
+    "alt": [],
+    "ko": "민감한, 건드리기 조심스러운",
+    "ex": "That's a [touchy] subject.",
+    "exKo": "그건 민감한 주제야.",
+    "tag": "conversation",
+    "lv": 2
+  }
 ]

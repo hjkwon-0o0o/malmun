@@ -1,49 +1,1290 @@
 [
-{"id": "b001", "en": "touch base", "alt": [], "ko": "(간단히) 연락하다, 상황을 공유하다", "ex": "Let's [touch base] early next week.", "exKo": "다음 주 초에 한번 이야기 나눠요.", "tag": "business", "lv": 2},
-{"id": "b002", "en": "circle back", "alt": [], "ko": "(나중에) 다시 논의하다", "ex": "Can we [circle back] to this after lunch?", "exKo": "이건 점심 먹고 다시 얘기할까요?", "tag": "business", "lv": 2},
-{"id": "b003", "en": "on the same page", "alt": [], "ko": "같은 이해를 하고 있는, 의견이 일치하는", "ex": "Let's make sure we're all [on the same page] before the launch.", "exKo": "출시 전에 우리 모두 같은 생각인지 확인합시다.", "tag": "business", "lv": 2},
-{"id": "b004", "en": "bring someone up to speed", "alt": ["bring up to speed", "bring me up to speed", "get up to speed"], "ko": "(누구에게) 최신 상황을 알려주다", "ex": "Can you [bring me up to speed] on the project?", "exKo": "그 프로젝트 현재 상황 좀 알려줄래요?", "tag": "business", "lv": 3},
-{"id": "b005", "en": "tight deadline", "alt": [], "ko": "촉박한 마감", "ex": "We're working on a [tight deadline], so let's be quick.", "exKo": "마감이 촉박하니 빨리 진행합시다.", "tag": "business", "lv": 2},
-{"id": "b006", "en": "expedite", "alt": [], "ko": "(일을) 신속히 처리하다, 앞당기다", "ex": "Could you [expedite] the shipping process?", "exKo": "배송 처리를 좀 서둘러 주실 수 있나요?", "tag": "toeic", "lv": 3},
-{"id": "b007", "en": "reimburse", "alt": [], "ko": "(비용을) 상환하다, 환급해 주다", "ex": "The company will [reimburse] your travel expenses.", "exKo": "회사가 출장비를 환급해 드립니다.", "tag": "toeic", "lv": 2},
-{"id": "b008", "en": "tentative", "alt": ["tentatively"], "ko": "잠정적인, 임시의", "ex": "We've set a [tentative] date for the meeting.", "exKo": "회의 날짜를 잠정적으로 정했습니다.", "tag": "toeic", "lv": 3},
-{"id": "b009", "en": "postpone", "alt": ["postponed", "put off", "push back"], "ko": "연기하다, 미루다", "ex": "The meeting has been [postponed] until Friday.", "exKo": "회의가 금요일로 연기됐습니다.", "tag": "toeic", "lv": 2},
-{"id": "b010", "en": "allocate", "alt": [], "ko": "(자원·예산을) 배정하다", "ex": "We need to [allocate] more budget to marketing.", "exKo": "마케팅에 예산을 더 배정해야 합니다.", "tag": "toeic", "lv": 3},
-{"id": "b011", "en": "streamline", "alt": [], "ko": "간소화하다, 효율화하다", "ex": "The new software will [streamline] our workflow.", "exKo": "새 소프트웨어가 업무 흐름을 간소화해 줄 겁니다.", "tag": "toeic", "lv": 3},
-{"id": "b012", "en": "comply with", "alt": ["comply"], "ko": "(규정을) 준수하다", "ex": "All employees must [comply with] the safety regulations.", "exKo": "모든 직원은 안전 규정을 준수해야 합니다.", "tag": "toeic", "lv": 3},
-{"id": "b013", "en": "in accordance with", "alt": ["in line with"], "ko": "~에 따라, ~에 부합하게", "ex": "Refunds are processed [in accordance with] our policy.", "exKo": "환불은 당사 정책에 따라 처리됩니다.", "tag": "toeic", "lv": 3},
-{"id": "b014", "en": "prior to", "alt": [], "ko": "~ 전에 (격식)", "ex": "Please submit the form [prior to] the deadline.", "exKo": "마감 전에 양식을 제출해 주세요.", "tag": "toeic", "lv": 3},
-{"id": "b015", "en": "at your earliest convenience", "alt": [], "ko": "편하실 때 가능한 한 빨리 (이메일 격식)", "ex": "Please reply [at your earliest convenience].", "exKo": "편하실 때 최대한 빨리 회신 부탁드립니다.", "tag": "business", "lv": 2},
-{"id": "b016", "en": "follow up on", "alt": ["follow up"], "ko": "(앞선 건을) 후속 확인하다", "ex": "I'm writing to [follow up on] my previous email.", "exKo": "지난번 메일 관련해 다시 연락드립니다.", "tag": "business", "lv": 2},
-{"id": "b017", "en": "stakeholder", "alt": ["stakeholders"], "ko": "이해관계자", "ex": "We need approval from all [stakeholders].", "exKo": "모든 이해관계자의 승인이 필요합니다.", "tag": "business", "lv": 3},
-{"id": "b018", "en": "leverage", "alt": [], "ko": "(자원·강점을) 활용하다", "ex": "We can [leverage] our existing customer base.", "exKo": "기존 고객층을 활용할 수 있습니다.", "tag": "business", "lv": 3},
-{"id": "b019", "en": "revenue", "alt": ["sales"], "ko": "수익, 매출", "ex": "Quarterly [revenue] rose by 12%.", "exKo": "분기 매출이 12% 증가했습니다.", "tag": "toeic", "lv": 2},
-{"id": "b020", "en": "forecast", "alt": ["projected", "project"], "ko": "예측하다, 전망하다", "ex": "Sales are [forecast] to grow 8% next year.", "exKo": "내년 매출은 8% 성장할 것으로 전망됩니다.", "tag": "toeic", "lv": 3},
-{"id": "b021", "en": "merger", "alt": ["merge"], "ko": "(기업) 합병", "ex": "The [merger] will create the largest airline in Asia.", "exKo": "이번 합병으로 아시아 최대 항공사가 탄생합니다.", "tag": "toeic", "lv": 3},
-{"id": "b022", "en": "outsource", "alt": [], "ko": "외주를 주다", "ex": "We decided to [outsource] customer support.", "exKo": "고객 지원 업무를 외주로 돌리기로 했습니다.", "tag": "toeic", "lv": 3},
-{"id": "b023", "en": "turnover", "alt": ["employee turnover"], "ko": "이직률 (※ 영국식으로 '매출'의 뜻도)", "ex": "High employee [turnover] is costing us money.", "exKo": "높은 이직률 때문에 비용이 들고 있습니다.", "tag": "toeic", "lv": 3},
-{"id": "b024", "en": "counteroffer", "alt": ["counter offer", "counter-offer"], "ko": "역제안", "ex": "They rejected our price and made a [counteroffer].", "exKo": "그쪽이 우리 가격을 거절하고 역제안을 했습니다.", "tag": "business", "lv": 3},
-{"id": "b025", "en": "ballpark figure", "alt": ["ballpark", "ballpark number"], "ko": "대략적인 수치, 어림값", "ex": "Can you give me a [ballpark figure] for the cost?", "exKo": "비용이 대략 얼마쯤인지 알려줄 수 있어요?", "tag": "business", "lv": 2},
-{"id": "b026", "en": "bottom line", "alt": [], "ko": "핵심, 결론 (※ 순이익의 뜻도)", "ex": "The [bottom line] is we need more funding.", "exKo": "결론은 자금이 더 필요하다는 겁니다.", "tag": "business", "lv": 2},
-{"id": "b027", "en": "take the lead on", "alt": ["take the lead"], "ko": "~을 주도하다, 앞장서서 맡다", "ex": "Could you [take the lead on] this project?", "exKo": "이 프로젝트를 주도적으로 맡아 줄 수 있나요?", "tag": "business", "lv": 3},
-{"id": "b028", "en": "drawback", "alt": ["downside"], "ko": "단점, 결점", "ex": "The main [drawback] of this plan is the cost.", "exKo": "이 계획의 주된 단점은 비용입니다.", "tag": "toeic", "lv": 2},
-{"id": "b029", "en": "feasible", "alt": ["viable"], "ko": "실현 가능한", "ex": "Is this timeline [feasible]?", "exKo": "이 일정이 현실적으로 가능할까요?", "tag": "toeic", "lv": 3},
-{"id": "b030", "en": "incentive", "alt": ["incentives"], "ko": "장려책, 인센티브", "ex": "We offer financial [incentives] to top performers.", "exKo": "우수 성과자에게 금전적 인센티브를 제공합니다.", "tag": "toeic", "lv": 3},
-{"id": "b031", "en": "understaffed", "alt": ["short-staffed", "short staffed"], "ko": "인력이 부족한", "ex": "We're [understaffed] during the holiday season.", "exKo": "연휴 시즌에는 인력이 부족합니다.", "tag": "toeic", "lv": 2},
-{"id": "b032", "en": "go over", "alt": ["review"], "ko": "검토하다, 꼼꼼히 살펴보다", "ex": "Let's [go over] the contract one more time.", "exKo": "계약서를 한 번 더 검토합시다.", "tag": "business", "lv": 2},
-{"id": "b033", "en": "set up a meeting", "alt": ["schedule a meeting", "arrange a meeting"], "ko": "회의를 잡다", "ex": "Can we [set up a meeting] for Monday?", "exKo": "월요일로 회의 잡을 수 있을까요?", "tag": "business", "lv": 1},
-{"id": "b034", "en": "deadline", "alt": [], "ko": "마감 (기한)", "ex": "The [deadline] is this Friday.", "exKo": "마감은 이번 주 금요일이에요.", "tag": "business", "lv": 1},
-{"id": "b035", "en": "on time", "alt": [], "ko": "제시간에", "ex": "Please submit the report [on time].", "exKo": "보고서를 제시간에 제출해 주세요.", "tag": "business", "lv": 1},
-{"id": "b036", "en": "in charge of", "alt": ["be in charge of", "responsible for"], "ko": "~을 담당하는", "ex": "Who is [in charge of] this project?", "exKo": "이 프로젝트 담당자가 누구예요?", "tag": "business", "lv": 1},
-{"id": "b037", "en": "day off", "alt": ["a day off"], "ko": "쉬는 날, 휴가 (하루)", "ex": "I'm taking a [day off] tomorrow.", "exKo": "저 내일 하루 쉬어요.", "tag": "business", "lv": 1},
-{"id": "b038", "en": "work from home", "alt": ["wfh", "work remotely"], "ko": "재택근무하다", "ex": "I [work from home] on Fridays.", "exKo": "저는 금요일마다 재택근무해요.", "tag": "business", "lv": 1},
-{"id": "b039", "en": "attach", "alt": ["attached"], "ko": "(파일을) 첨부하다", "ex": "I've [attached] the file to this email.", "exKo": "이 메일에 파일 첨부했어요.", "tag": "business", "lv": 1},
-{"id": "b040", "en": "get back to you", "alt": [], "ko": "(확인 후) 다시 연락드리다", "ex": "Let me check and [get back to you].", "exKo": "확인해 보고 다시 연락드릴게요.", "tag": "business", "lv": 1},
-{"id": "b041", "en": "available", "alt": [], "ko": "시간이 되는, 이용 가능한", "ex": "Are you [available] this afternoon?", "exKo": "오늘 오후에 시간 되세요?", "tag": "business", "lv": 1},
-{"id": "b042", "en": "schedule", "alt": [], "ko": "일정", "ex": "Let me check my [schedule].", "exKo": "제 일정 좀 확인해 볼게요.", "tag": "business", "lv": 1},
-{"id": "b043", "en": "colleague", "alt": ["coworker", "co-worker"], "ko": "(직장) 동료", "ex": "My [colleague] will help you.", "exKo": "제 동료가 도와드릴 거예요.", "tag": "business", "lv": 1},
-{"id": "b044", "en": "salary", "alt": ["pay"], "ko": "급여, 연봉", "ex": "The [salary] is negotiable.", "exKo": "급여는 협의 가능합니다.", "tag": "business", "lv": 1},
-{"id": "b045", "en": "customer", "alt": ["client"], "ko": "고객", "ex": "We value every [customer].", "exKo": "저희는 모든 고객을 소중히 여깁니다.", "tag": "business", "lv": 1},
-{"id": "b046", "en": "sign the contract", "alt": ["sign a contract"], "ko": "계약서에 서명하다", "ex": "We'll [sign the contract] tomorrow.", "exKo": "내일 계약서에 서명할 거예요.", "tag": "business", "lv": 1},
-{"id": "b047", "en": "run out of", "alt": ["ran out of"], "ko": "~이 다 떨어지다", "ex": "We've [run out of] printer paper.", "exKo": "프린터 용지가 다 떨어졌어요.", "tag": "business", "lv": 1}
+  {
+    "id": "b001",
+    "en": "touch base",
+    "alt": [],
+    "ko": "(간단히) 연락하다, 상황을 공유하다",
+    "ex": "Let's [touch base] early next week.",
+    "exKo": "다음 주 초에 한번 이야기 나눠요.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b002",
+    "en": "circle back",
+    "alt": [],
+    "ko": "(나중에) 다시 논의하다",
+    "ex": "Can we [circle back] to this after lunch?",
+    "exKo": "이건 점심 먹고 다시 얘기할까요?",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b003",
+    "en": "on the same page",
+    "alt": [],
+    "ko": "같은 이해를 하고 있는, 의견이 일치하는",
+    "ex": "Let's make sure we're all [on the same page] before the launch.",
+    "exKo": "출시 전에 우리 모두 같은 생각인지 확인합시다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b004",
+    "en": "bring someone up to speed",
+    "alt": [
+      "bring up to speed",
+      "bring me up to speed",
+      "get up to speed"
+    ],
+    "ko": "(누구에게) 최신 상황을 알려주다",
+    "ex": "Can you [bring me up to speed] on the project?",
+    "exKo": "그 프로젝트 현재 상황 좀 알려줄래요?",
+    "tag": "business",
+    "lv": 3
+  },
+  {
+    "id": "b005",
+    "en": "tight deadline",
+    "alt": [],
+    "ko": "촉박한 마감",
+    "ex": "We're working on a [tight deadline], so let's be quick.",
+    "exKo": "마감이 촉박하니 빨리 진행합시다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b006",
+    "en": "expedite",
+    "alt": [],
+    "ko": "(일을) 신속히 처리하다, 앞당기다",
+    "ex": "Could you [expedite] the shipping process?",
+    "exKo": "배송 처리를 좀 서둘러 주실 수 있나요?",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b007",
+    "en": "reimburse",
+    "alt": [],
+    "ko": "(비용을) 상환하다, 환급해 주다",
+    "ex": "The company will [reimburse] your travel expenses.",
+    "exKo": "회사가 출장비를 환급해 드립니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b008",
+    "en": "tentative",
+    "alt": [
+      "tentatively"
+    ],
+    "ko": "잠정적인, 임시의",
+    "ex": "We've set a [tentative] date for the meeting.",
+    "exKo": "회의 날짜를 잠정적으로 정했습니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b009",
+    "en": "postpone",
+    "alt": [
+      "postponed",
+      "put off",
+      "push back"
+    ],
+    "ko": "연기하다, 미루다",
+    "ex": "The meeting has been [postponed] until Friday.",
+    "exKo": "회의가 금요일로 연기됐습니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b010",
+    "en": "allocate",
+    "alt": [],
+    "ko": "(자원·예산을) 배정하다",
+    "ex": "We need to [allocate] more budget to marketing.",
+    "exKo": "마케팅에 예산을 더 배정해야 합니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b011",
+    "en": "streamline",
+    "alt": [],
+    "ko": "간소화하다, 효율화하다",
+    "ex": "The new software will [streamline] our workflow.",
+    "exKo": "새 소프트웨어가 업무 흐름을 간소화해 줄 겁니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b012",
+    "en": "comply with",
+    "alt": [
+      "comply"
+    ],
+    "ko": "(규정을) 준수하다",
+    "ex": "All employees must [comply with] the safety regulations.",
+    "exKo": "모든 직원은 안전 규정을 준수해야 합니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b013",
+    "en": "in accordance with",
+    "alt": [
+      "in line with"
+    ],
+    "ko": "~에 따라, ~에 부합하게",
+    "ex": "Refunds are processed [in accordance with] our policy.",
+    "exKo": "환불은 당사 정책에 따라 처리됩니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b014",
+    "en": "prior to",
+    "alt": [],
+    "ko": "~ 전에 (격식)",
+    "ex": "Please submit the form [prior to] the deadline.",
+    "exKo": "마감 전에 양식을 제출해 주세요.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b015",
+    "en": "at your earliest convenience",
+    "alt": [],
+    "ko": "편하실 때 가능한 한 빨리 (이메일 격식)",
+    "ex": "Please reply [at your earliest convenience].",
+    "exKo": "편하실 때 최대한 빨리 회신 부탁드립니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b016",
+    "en": "follow up on",
+    "alt": [
+      "follow up"
+    ],
+    "ko": "(앞선 건을) 후속 확인하다",
+    "ex": "I'm writing to [follow up on] my previous email.",
+    "exKo": "지난번 메일 관련해 다시 연락드립니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b017",
+    "en": "stakeholder",
+    "alt": [
+      "stakeholders"
+    ],
+    "ko": "이해관계자",
+    "ex": "We need approval from all [stakeholders].",
+    "exKo": "모든 이해관계자의 승인이 필요합니다.",
+    "tag": "business",
+    "lv": 3
+  },
+  {
+    "id": "b018",
+    "en": "leverage",
+    "alt": [],
+    "ko": "(자원·강점을) 활용하다",
+    "ex": "We can [leverage] our existing customer base.",
+    "exKo": "기존 고객층을 활용할 수 있습니다.",
+    "tag": "business",
+    "lv": 3
+  },
+  {
+    "id": "b019",
+    "en": "revenue",
+    "alt": [
+      "sales"
+    ],
+    "ko": "수익, 매출",
+    "ex": "Quarterly [revenue] rose by 12%.",
+    "exKo": "분기 매출이 12% 증가했습니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b020",
+    "en": "forecast",
+    "alt": [
+      "projected",
+      "project"
+    ],
+    "ko": "예측하다, 전망하다",
+    "ex": "Sales are [forecast] to grow 8% next year.",
+    "exKo": "내년 매출은 8% 성장할 것으로 전망됩니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b021",
+    "en": "merger",
+    "alt": [
+      "merge"
+    ],
+    "ko": "(기업) 합병",
+    "ex": "The [merger] will create the largest airline in Asia.",
+    "exKo": "이번 합병으로 아시아 최대 항공사가 탄생합니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b022",
+    "en": "outsource",
+    "alt": [],
+    "ko": "외주를 주다",
+    "ex": "We decided to [outsource] customer support.",
+    "exKo": "고객 지원 업무를 외주로 돌리기로 했습니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b023",
+    "en": "turnover",
+    "alt": [
+      "employee turnover"
+    ],
+    "ko": "이직률 (※ 영국식으로 '매출'의 뜻도)",
+    "ex": "High employee [turnover] is costing us money.",
+    "exKo": "높은 이직률 때문에 비용이 들고 있습니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b024",
+    "en": "counteroffer",
+    "alt": [
+      "counter offer",
+      "counter-offer"
+    ],
+    "ko": "역제안",
+    "ex": "They rejected our price and made a [counteroffer].",
+    "exKo": "그쪽이 우리 가격을 거절하고 역제안을 했습니다.",
+    "tag": "business",
+    "lv": 3
+  },
+  {
+    "id": "b025",
+    "en": "ballpark figure",
+    "alt": [
+      "ballpark",
+      "ballpark number"
+    ],
+    "ko": "대략적인 수치, 어림값",
+    "ex": "Can you give me a [ballpark figure] for the cost?",
+    "exKo": "비용이 대략 얼마쯤인지 알려줄 수 있어요?",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b026",
+    "en": "bottom line",
+    "alt": [],
+    "ko": "핵심, 결론 (※ 순이익의 뜻도)",
+    "ex": "The [bottom line] is we need more funding.",
+    "exKo": "결론은 자금이 더 필요하다는 겁니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b027",
+    "en": "take the lead on",
+    "alt": [
+      "take the lead"
+    ],
+    "ko": "~을 주도하다, 앞장서서 맡다",
+    "ex": "Could you [take the lead on] this project?",
+    "exKo": "이 프로젝트를 주도적으로 맡아 줄 수 있나요?",
+    "tag": "business",
+    "lv": 3
+  },
+  {
+    "id": "b028",
+    "en": "drawback",
+    "alt": [
+      "downside"
+    ],
+    "ko": "단점, 결점",
+    "ex": "The main [drawback] of this plan is the cost.",
+    "exKo": "이 계획의 주된 단점은 비용입니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b029",
+    "en": "feasible",
+    "alt": [
+      "viable"
+    ],
+    "ko": "실현 가능한",
+    "ex": "Is this timeline [feasible]?",
+    "exKo": "이 일정이 현실적으로 가능할까요?",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b030",
+    "en": "incentive",
+    "alt": [
+      "incentives"
+    ],
+    "ko": "장려책, 인센티브",
+    "ex": "We offer financial [incentives] to top performers.",
+    "exKo": "우수 성과자에게 금전적 인센티브를 제공합니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b031",
+    "en": "understaffed",
+    "alt": [
+      "short-staffed",
+      "short staffed"
+    ],
+    "ko": "인력이 부족한",
+    "ex": "We're [understaffed] during the holiday season.",
+    "exKo": "연휴 시즌에는 인력이 부족합니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b032",
+    "en": "go over",
+    "alt": [
+      "review"
+    ],
+    "ko": "검토하다, 꼼꼼히 살펴보다",
+    "ex": "Let's [go over] the contract one more time.",
+    "exKo": "계약서를 한 번 더 검토합시다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b033",
+    "en": "set up a meeting",
+    "alt": [
+      "schedule a meeting",
+      "arrange a meeting"
+    ],
+    "ko": "회의를 잡다",
+    "ex": "Can we [set up a meeting] for Monday?",
+    "exKo": "월요일로 회의 잡을 수 있을까요?",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b034",
+    "en": "deadline",
+    "alt": [],
+    "ko": "마감 (기한)",
+    "ex": "The [deadline] is this Friday.",
+    "exKo": "마감은 이번 주 금요일이에요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b035",
+    "en": "on time",
+    "alt": [],
+    "ko": "제시간에",
+    "ex": "Please submit the report [on time].",
+    "exKo": "보고서를 제시간에 제출해 주세요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b036",
+    "en": "in charge of",
+    "alt": [
+      "be in charge of",
+      "responsible for"
+    ],
+    "ko": "~을 담당하는",
+    "ex": "Who is [in charge of] this project?",
+    "exKo": "이 프로젝트 담당자가 누구예요?",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b037",
+    "en": "day off",
+    "alt": [
+      "a day off"
+    ],
+    "ko": "쉬는 날, 휴가 (하루)",
+    "ex": "I'm taking a [day off] tomorrow.",
+    "exKo": "저 내일 하루 쉬어요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b038",
+    "en": "work from home",
+    "alt": [
+      "wfh",
+      "work remotely"
+    ],
+    "ko": "재택근무하다",
+    "ex": "I [work from home] on Fridays.",
+    "exKo": "저는 금요일마다 재택근무해요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b039",
+    "en": "attach",
+    "alt": [
+      "attached"
+    ],
+    "ko": "(파일을) 첨부하다",
+    "ex": "I've [attached] the file to this email.",
+    "exKo": "이 메일에 파일 첨부했어요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b040",
+    "en": "get back to you",
+    "alt": [],
+    "ko": "(확인 후) 다시 연락드리다",
+    "ex": "Let me check and [get back to you].",
+    "exKo": "확인해 보고 다시 연락드릴게요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b041",
+    "en": "available",
+    "alt": [],
+    "ko": "시간이 되는, 이용 가능한",
+    "ex": "Are you [available] this afternoon?",
+    "exKo": "오늘 오후에 시간 되세요?",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b042",
+    "en": "schedule",
+    "alt": [],
+    "ko": "일정",
+    "ex": "Let me check my [schedule].",
+    "exKo": "제 일정 좀 확인해 볼게요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b043",
+    "en": "colleague",
+    "alt": [
+      "coworker",
+      "co-worker"
+    ],
+    "ko": "(직장) 동료",
+    "ex": "My [colleague] will help you.",
+    "exKo": "제 동료가 도와드릴 거예요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b044",
+    "en": "salary",
+    "alt": [
+      "pay"
+    ],
+    "ko": "급여, 연봉",
+    "ex": "The [salary] is negotiable.",
+    "exKo": "급여는 협의 가능합니다.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b045",
+    "en": "customer",
+    "alt": [
+      "client"
+    ],
+    "ko": "고객",
+    "ex": "We value every [customer].",
+    "exKo": "저희는 모든 고객을 소중히 여깁니다.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b046",
+    "en": "sign the contract",
+    "alt": [
+      "sign a contract"
+    ],
+    "ko": "계약서에 서명하다",
+    "ex": "We'll [sign the contract] tomorrow.",
+    "exKo": "내일 계약서에 서명할 거예요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b047",
+    "en": "run out of",
+    "alt": [
+      "ran out of"
+    ],
+    "ko": "~이 다 떨어지다",
+    "ex": "We've [run out of] printer paper.",
+    "exKo": "프린터 용지가 다 떨어졌어요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b048",
+    "en": "in time",
+    "alt": [],
+    "ko": "늦기 전에, 필요한 시간 내에",
+    "ex": "We arrived [in time] for the meeting.",
+    "exKo": "회의에 늦지 않게 도착했습니다.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b049",
+    "en": "just in time",
+    "alt": [],
+    "ko": "아슬아슬하게 늦기 직전에",
+    "ex": "The file arrived [just in time].",
+    "exKo": "파일이 아슬아슬하게 제때 도착했습니다.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b050",
+    "en": "ahead of schedule",
+    "alt": [],
+    "ko": "예정보다 앞서",
+    "ex": "We finished [ahead of schedule].",
+    "exKo": "예정보다 일찍 끝냈습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b051",
+    "en": "behind schedule",
+    "alt": [],
+    "ko": "예정보다 늦어진",
+    "ex": "We're [behind schedule].",
+    "exKo": "일정이 밀리고 있습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b052",
+    "en": "on track",
+    "alt": [],
+    "ko": "계획대로 진행 중인",
+    "ex": "We're [on track] to finish this month.",
+    "exKo": "이번 달에 계획대로 완료할 예정입니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b053",
+    "en": "meet a deadline",
+    "alt": [
+      "meet the deadline"
+    ],
+    "ko": "마감 기한을 지키다",
+    "ex": "We need to [meet the deadline].",
+    "exKo": "마감 기한을 지켜야 합니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b054",
+    "en": "miss a deadline",
+    "alt": [
+      "miss the deadline"
+    ],
+    "ko": "마감 기한을 넘기다",
+    "ex": "We can't afford to [miss the deadline].",
+    "exKo": "마감을 놓칠 여유가 없습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b055",
+    "en": "due date",
+    "alt": [],
+    "ko": "제출일, 납부 기한",
+    "ex": "What's the [due date] for this invoice?",
+    "exKo": "이 청구서의 납부 기한은 언제인가요?",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b056",
+    "en": "by Friday",
+    "alt": [],
+    "ko": "늦어도 금요일까지",
+    "ex": "Please send it [by Friday].",
+    "exKo": "늦어도 금요일까지 보내 주세요.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b057",
+    "en": "until Friday",
+    "alt": [],
+    "ko": "금요일까지 계속",
+    "ex": "I'll be away [until Friday].",
+    "exKo": "금요일까지 자리를 비웁니다.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b058",
+    "en": "move up",
+    "alt": [],
+    "ko": "일정을 앞당기다",
+    "ex": "Can we [move up] the meeting?",
+    "exKo": "회의를 앞당길 수 있나요?",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b059",
+    "en": "reschedule",
+    "alt": [],
+    "ko": "일정을 다시 잡다",
+    "ex": "Could we [reschedule] our call?",
+    "exKo": "통화 일정을 다시 잡을까요?",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b060",
+    "en": "confirm",
+    "alt": [],
+    "ko": "확정하다, 사실을 확인하다",
+    "ex": "Please [confirm] your attendance.",
+    "exKo": "참석 여부를 확인해 주세요.",
+    "tag": "toeic",
+    "lv": 1
+  },
+  {
+    "id": "b061",
+    "en": "verify",
+    "alt": [],
+    "ko": "정확성이나 사실 여부를 검증하다",
+    "ex": "We need to [verify] the results.",
+    "exKo": "결과를 검증해야 합니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b062",
+    "en": "validate",
+    "alt": [],
+    "ko": "타당성이나 요구사항 충족 여부를 검증하다",
+    "ex": "We must [validate] the model against real data.",
+    "exKo": "실제 데이터로 모델의 타당성을 검증해야 합니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b063",
+    "en": "clarify",
+    "alt": [],
+    "ko": "명확히 설명하다",
+    "ex": "Could you [clarify] the requirements?",
+    "exKo": "요구사항을 명확히 설명해 주시겠어요?",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b064",
+    "en": "specify",
+    "alt": [],
+    "ko": "구체적으로 명시하다",
+    "ex": "Please [specify] the file format.",
+    "exKo": "파일 형식을 명시해 주세요.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b065",
+    "en": "address an issue",
+    "alt": [
+      "address this issue"
+    ],
+    "ko": "문제를 다루거나 해결하기 위해 조치하다",
+    "ex": "We need to [address this issue].",
+    "exKo": "이 문제에 조치해야 합니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b066",
+    "en": "resolve",
+    "alt": [],
+    "ko": "문제를 해결하다",
+    "ex": "We managed to [resolve] the error.",
+    "exKo": "오류를 해결했습니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b067",
+    "en": "workaround",
+    "alt": [],
+    "ko": "임시 우회 해결책",
+    "ex": "We found a [workaround] for the bug.",
+    "exKo": "버그의 우회 해결책을 찾았습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b068",
+    "en": "root cause",
+    "alt": [],
+    "ko": "근본 원인",
+    "ex": "We're investigating the [root cause].",
+    "exKo": "근본 원인을 조사하고 있습니다.",
+    "tag": "business",
+    "lv": 3
+  },
+  {
+    "id": "b069",
+    "en": "bottleneck",
+    "alt": [],
+    "ko": "병목, 진행을 지연시키는 요인",
+    "ex": "Data processing is the main [bottleneck].",
+    "exKo": "데이터 처리가 주된 병목입니다.",
+    "tag": "business",
+    "lv": 3
+  },
+  {
+    "id": "b070",
+    "en": "trade-off",
+    "alt": [
+      "tradeoff"
+    ],
+    "ko": "한 가지를 얻기 위해 다른 것을 포기하는 절충",
+    "ex": "There's a [trade-off] between speed and accuracy.",
+    "exKo": "속도와 정확도 사이에 절충이 필요합니다.",
+    "tag": "business",
+    "lv": 3
+  },
+  {
+    "id": "b071",
+    "en": "viable",
+    "alt": [],
+    "ko": "실제로 유지하거나 성공시킬 수 있는",
+    "ex": "Is this a commercially [viable] solution?",
+    "exKo": "상업적으로 지속 가능한 해결책인가요?",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b072",
+    "en": "practical",
+    "alt": [],
+    "ko": "실용적인, 현실적으로 유용한",
+    "ex": "We need a [practical] solution.",
+    "exKo": "실용적인 해결책이 필요합니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b073",
+    "en": "scope",
+    "alt": [],
+    "ko": "업무 범위",
+    "ex": "That's outside the [scope] of this project.",
+    "exKo": "그건 프로젝트 범위 밖입니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b074",
+    "en": "deliverable",
+    "alt": [
+      "deliverables"
+    ],
+    "ko": "제출해야 할 산출물",
+    "ex": "What are the key [deliverables]?",
+    "exKo": "주요 산출물은 무엇인가요?",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b075",
+    "en": "milestone",
+    "alt": [],
+    "ko": "주요 진행 단계, 이정표",
+    "ex": "We've reached an important [milestone].",
+    "exKo": "중요한 단계에 도달했습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b076",
+    "en": "action item",
+    "alt": [
+      "action items"
+    ],
+    "ko": "회의 후 실행할 과제",
+    "ex": "Let's review the [action items].",
+    "exKo": "후속 실행 과제를 검토합시다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b077",
+    "en": "take ownership",
+    "alt": [],
+    "ko": "책임지고 주도하다",
+    "ex": "I'll [take ownership] of this task.",
+    "exKo": "이 업무를 책임지고 맡겠습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b078",
+    "en": "delegate",
+    "alt": [],
+    "ko": "업무를 위임하다",
+    "ex": "Managers need to [delegate] tasks effectively.",
+    "exKo": "관리자는 업무를 효과적으로 위임해야 합니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b079",
+    "en": "hand over",
+    "alt": [],
+    "ko": "업무나 권한을 넘기다",
+    "ex": "I'll [hand over] the project next week.",
+    "exKo": "다음 주에 프로젝트를 인계하겠습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b080",
+    "en": "sign off on",
+    "alt": [],
+    "ko": "공식적으로 승인하다",
+    "ex": "Legal needs to [sign off on] the contract.",
+    "exKo": "법무팀이 계약서를 승인해야 합니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b081",
+    "en": "pending",
+    "alt": [],
+    "ko": "처리 또는 결정 대기 중인",
+    "ex": "The request is still [pending].",
+    "exKo": "요청은 아직 처리 대기 중입니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b082",
+    "en": "put on hold",
+    "alt": [
+      "put the project on hold"
+    ],
+    "ko": "일시 보류하다",
+    "ex": "We've [put the project on hold].",
+    "exKo": "프로젝트를 일시 보류했습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b083",
+    "en": "roll out",
+    "alt": [],
+    "ko": "제품이나 기능을 단계적으로 출시하다",
+    "ex": "We'll [roll out] the update next week.",
+    "exKo": "다음 주에 업데이트를 배포하겠습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b084",
+    "en": "phase out",
+    "alt": [],
+    "ko": "단계적으로 폐지하다",
+    "ex": "We plan to [phase out] the old system.",
+    "exKo": "기존 시스템을 단계적으로 폐지할 계획입니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b085",
+    "en": "implement",
+    "alt": [],
+    "ko": "계획이나 기능을 구현·시행하다",
+    "ex": "We'll [implement] the changes tomorrow.",
+    "exKo": "내일 변경사항을 구현하겠습니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b086",
+    "en": "deploy",
+    "alt": [],
+    "ko": "시스템을 운영 환경에 배포하다",
+    "ex": "We're ready to [deploy] the new version.",
+    "exKo": "새 버전을 배포할 준비가 됐습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b087",
+    "en": "maintain",
+    "alt": [],
+    "ko": "유지하다, 유지보수하다",
+    "ex": "It's expensive to [maintain] the system.",
+    "exKo": "시스템 유지보수 비용이 많이 듭니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b088",
+    "en": "keep someone in the loop",
+    "alt": [
+      "keep me in the loop"
+    ],
+    "ko": "진행 상황을 계속 공유하다",
+    "ex": "Please [keep me in the loop].",
+    "exKo": "진행 상황을 계속 공유해 주세요.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b089",
+    "en": "heads-up",
+    "alt": [
+      "heads up"
+    ],
+    "ko": "사전 알림, 미리 주는 귀띔",
+    "ex": "Thanks for the [heads-up].",
+    "exKo": "미리 알려 주셔서 감사합니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b090",
+    "en": "FYI",
+    "alt": [],
+    "ko": "참고로, 참고하시라고",
+    "ex": "[FYI], the meeting has been canceled.",
+    "exKo": "참고로 회의가 취소됐습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b091",
+    "en": "as per",
+    "alt": [],
+    "ko": "~에 따라 (업무 문서에서)",
+    "ex": "[As per] your request, I've updated the file.",
+    "exKo": "요청에 따라 파일을 수정했습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b092",
+    "en": "with regard to",
+    "alt": [],
+    "ko": "~에 관하여",
+    "ex": "I'm writing [with regard to] your proposal.",
+    "exKo": "제안서와 관련해 연락드립니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b093",
+    "en": "please find attached",
+    "alt": [],
+    "ko": "첨부 파일을 확인해 주세요 (격식)",
+    "ex": "[Please find attached] the revised report.",
+    "exKo": "수정된 보고서를 첨부하오니 확인 바랍니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b094",
+    "en": "for your reference",
+    "alt": [],
+    "ko": "참고용으로",
+    "ex": "I've included the data [for your reference].",
+    "exKo": "참고용으로 데이터를 포함했습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b095",
+    "en": "take into account",
+    "alt": [],
+    "ko": "~을 고려하다",
+    "ex": "We must [take into account] the cost.",
+    "exKo": "비용을 고려해야 합니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b096",
+    "en": "subject to approval",
+    "alt": [],
+    "ko": "승인을 조건으로 하는",
+    "ex": "The plan is [subject to approval].",
+    "exKo": "계획은 승인을 받아야 확정됩니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b097",
+    "en": "contingency plan",
+    "alt": [],
+    "ko": "비상 대응 계획",
+    "ex": "We need a [contingency plan].",
+    "exKo": "비상 대응 계획이 필요합니다.",
+    "tag": "business",
+    "lv": 3
+  },
+  {
+    "id": "b098",
+    "en": "profit",
+    "alt": [],
+    "ko": "비용을 차감한 이익",
+    "ex": "The company made a [profit].",
+    "exKo": "회사가 이익을 냈습니다.",
+    "tag": "toeic",
+    "lv": 1
+  },
+  {
+    "id": "b099",
+    "en": "gross profit",
+    "alt": [],
+    "ko": "매출총이익",
+    "ex": "[Gross profit] excludes operating expenses.",
+    "exKo": "매출총이익 계산 시 영업비용은 차감하지 않습니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b100",
+    "en": "operating profit",
+    "alt": [],
+    "ko": "영업이익",
+    "ex": "[Operating profit] increased this quarter.",
+    "exKo": "이번 분기 영업이익이 증가했습니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b101",
+    "en": "net profit",
+    "alt": [],
+    "ko": "당기순이익, 순이익",
+    "ex": "[Net profit] fell despite higher sales.",
+    "exKo": "매출 증가에도 순이익은 감소했습니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b102",
+    "en": "quotation",
+    "alt": [],
+    "ko": "견적서, 견적",
+    "ex": "Could you send us a [quotation]?",
+    "exKo": "견적서를 보내 주시겠어요?",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b103",
+    "en": "invoice",
+    "alt": [],
+    "ko": "대금 청구서",
+    "ex": "We've received your [invoice].",
+    "exKo": "청구서를 받았습니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b104",
+    "en": "receipt",
+    "alt": [],
+    "ko": "결제 영수증",
+    "ex": "Please keep the [receipt].",
+    "exKo": "영수증을 보관해 주세요.",
+    "tag": "toeic",
+    "lv": 1
+  },
+  {
+    "id": "b105",
+    "en": "procurement",
+    "alt": [],
+    "ko": "조달, 구매 업무",
+    "ex": "The [procurement] team approved the order.",
+    "exKo": "구매팀이 주문을 승인했습니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b106",
+    "en": "overhead",
+    "alt": [],
+    "ko": "간접 운영비",
+    "ex": "We need to reduce [overhead].",
+    "exKo": "간접비를 줄여야 합니다.",
+    "tag": "toeic",
+    "lv": 3
+  },
+  {
+    "id": "b107",
+    "en": "break even",
+    "alt": [],
+    "ko": "손익분기점에 도달하다",
+    "ex": "We expect to [break even] next year.",
+    "exKo": "내년에 손익분기점에 도달할 전망입니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b108",
+    "en": "cost-effective",
+    "alt": [],
+    "ko": "비용 대비 효과적인",
+    "ex": "This is a more [cost-effective] option.",
+    "exKo": "비용 대비 효과가 더 좋은 선택입니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b109",
+    "en": "performance review",
+    "alt": [],
+    "ko": "인사 성과 평가",
+    "ex": "My [performance review] is next week.",
+    "exKo": "다음 주에 성과 평가가 있습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b110",
+    "en": "constructive feedback",
+    "alt": [],
+    "ko": "개선에 도움이 되는 피드백",
+    "ex": "Thank you for the [constructive feedback].",
+    "exKo": "건설적인 피드백 감사합니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b111",
+    "en": "annual leave",
+    "alt": [],
+    "ko": "연차 휴가",
+    "ex": "I'm taking [annual leave] next week.",
+    "exKo": "다음 주에 연차를 씁니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b112",
+    "en": "sick leave",
+    "alt": [],
+    "ko": "병가",
+    "ex": "She's on [sick leave].",
+    "exKo": "그녀는 병가 중입니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b113",
+    "en": "probation period",
+    "alt": [],
+    "ko": "수습 기간",
+    "ex": "My [probation period] ends next month.",
+    "exKo": "다음 달에 수습 기간이 끝납니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b114",
+    "en": "raise",
+    "alt": [],
+    "ko": "급여 인상 (미국식)",
+    "ex": "I'm going to ask for a [raise].",
+    "exKo": "급여 인상을 요청하려고 합니다.",
+    "tag": "business",
+    "lv": 1
+  },
+  {
+    "id": "b115",
+    "en": "negotiate",
+    "alt": [],
+    "ko": "협상하다",
+    "ex": "We can [negotiate] the terms.",
+    "exKo": "조건을 협상할 수 있습니다.",
+    "tag": "toeic",
+    "lv": 2
+  },
+  {
+    "id": "b116",
+    "en": "mutual agreement",
+    "alt": [],
+    "ko": "상호 합의",
+    "ex": "We reached a [mutual agreement].",
+    "exKo": "상호 합의에 도달했습니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b117",
+    "en": "proceed with",
+    "alt": [],
+    "ko": "~을 진행하다",
+    "ex": "Let's [proceed with] the plan.",
+    "exKo": "계획대로 진행합시다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b118",
+    "en": "revert to",
+    "alt": [],
+    "ko": "이전 상태로 돌아가다",
+    "ex": "We may need to [revert to] the previous version.",
+    "exKo": "이전 버전으로 돌아가야 할 수도 있습니다.",
+    "tag": "business",
+    "lv": 3
+  },
+  {
+    "id": "b119",
+    "en": "keep track of",
+    "alt": [],
+    "ko": "~을 추적하고 관리하다",
+    "ex": "We need to [keep track of] expenses.",
+    "exKo": "지출을 계속 관리해야 합니다.",
+    "tag": "business",
+    "lv": 2
+  },
+  {
+    "id": "b120",
+    "en": "point out",
+    "alt": [],
+    "ko": "지적하다, 짚어 주다",
+    "ex": "I'd like to [point out] one issue.",
+    "exKo": "한 가지 문제를 짚고 싶습니다.",
+    "tag": "business",
+    "lv": 2
+  }
 ]
