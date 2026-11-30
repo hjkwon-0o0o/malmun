@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>말문 · 영어 표현 반복 학습</title>
+<meta name="description" content="한국어를 보고 영어로 바로 말하는 연습. 망각곡선 기반 반복 학습.">
+<meta name="theme-color" content="#2b50ff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" data-go="home" aria-label="홈">말문<i>.</i></button>
+  <nav class="nav">
+    <button data-go="home">학습</button>
+    <button data-go="words">단어장</button>
+    <button data-go="stats">기록</button>
+    <button data-go="settings">설정</button>
+  </nav>
+</header>
+<main id="app" aria-live="polite"><p class="loading">표현을 불러오는 중…</p></main>
+<div id="toast" role="status"></div>
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+<script src="vendor/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
