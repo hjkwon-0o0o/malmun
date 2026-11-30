@@ -48,7 +48,6 @@ try {
   }
 } catch (e) { console.warn(e); }
 const cleanHash = () => { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} };
-const inpStyle = 'width:100%;margin-top:6px;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px';
 let user = null, pushTimer = null, sync = 'idle', lastSync = null;
 
 /* ---------- 저장 ---------- */
@@ -340,7 +339,7 @@ function renderStudy() {
       <button class="btn ghost wide" style="margin-top:8px" data-act="exclude">이미 아는 표현 · 다시 안 보기</button></div>`;
   }
   $app.innerHTML = `<div class="prog"><button data-go="home" aria-label="그만하기">✕</button><div class="bar"><i style="width:${pct}%"></i></div><span>${done}/${total}</span></div>
-    <div class="card">${meta}${prompt}${body}</div>`;
+    <div class="card study-card">${meta}${prompt}${body}</div>`;
   const f = document.getElementById(session.phase === 'ask' ? 'ansInput' : 'nextBtn');
   if (f) f.focus({ preventScroll: true });
 }
@@ -380,7 +379,7 @@ function renderSummary() {
   const n = session.right + session.wrong;
   const pct = n ? Math.round(session.right / n * 100) : 0;
   const uniq = [...new Map(session.wrongList.filter(w => !isEx(w)).map(w => [w.id, w])).values()];
-  $app.innerHTML = `<div class="card pop">
+  $app.innerHTML = `<div class="card study-card pop">
     <p class="sub" style="margin:0">세트 완료 · 첫 시도 정답률</p>
     <p class="big-num">${pct}%</p>
     <p class="sub">${session.right}개 맞힘 · ${session.wrong}개 다시 · 오늘 총 ${S.days[ymd()] || 0}개 · 연속 ${streak()}일째</p>
@@ -425,7 +424,7 @@ function renderStats() {
     </div>
     <h2>학습 달력 · 최근 ${weeks}주</h2>
     <div class="heat" aria-label="학습 달력">${cells}</div>
-    <div class="legend">적게 <i style="background:var(--surface)"></i><i class="l1" style="background:color-mix(in srgb,var(--accent) 30%,var(--surface))"></i><i style="background:color-mix(in srgb,var(--accent) 55%,var(--surface))"></i><i style="background:color-mix(in srgb,var(--accent) 80%,var(--surface))"></i><i style="background:var(--accent)"></i> 많이</div>
+    <div class="legend">적게 <i></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> 많이</div>
     <h2>기억 단계 (${learned}/${all.length - exN} 표현${exN ? ` · 제외 ${exN}` : ''})</h2>
     <div class="boxes">${counts.map((c, b) => `<div class="boxrow"><span>${b === 0 ? '오답' : `${STAGE[b]} 간격`}</span><span class="track"><i style="width:${c / mx * 100}%"></i></span><span class="num">${c}</span></div>`).join('')}</div>
     <h2>오답 노트 (${wrongs.length})</h2>
@@ -554,54 +553,93 @@ function renderMyList() {
 }
 
 /* ---------- 화면: 로그인 ---------- */
+let lastEmail = '';
+function authField(id, label, type, ac, extra = '') {
+  const val = type === 'email' && lastEmail ? ` value="${esc(lastEmail)}"` : '';
+  return `<label class="fl" for="${id}"><span>${label}</span><input id="${id}" class="inp" type="${type}" autocomplete="${ac}" required${val} ${extra}></label>`;
+}
+const authMsg = (msg, ok) => `${msg ? `<p class="auth-msg bad">${esc(msg)}</p>` : ''}${ok ? `<p class="auth-msg ok">${esc(ok)}</p>` : ''}`;
 function renderLogin(msg, info) {
-  $app.innerHTML = `
+  document.querySelector('.nav').style.visibility = 'hidden';
+  $app.innerHTML = `<section class="auth">
     <h1>로그인</h1>
-    <p class="sub">학습 기록은 계정에 저장돼서 폰·PC 어디서든 이어서 할 수 있어요.</p>
     <form class="card" data-form="login" autocomplete="on">
-      <div class="field" style="border:0;display:block"><label for="em">이메일</label>
-        <input id="em" type="email" autocomplete="username" required style="width:100%;margin-top:6px;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px"></div>
-      <div class="field" style="border:0;display:block;padding-top:0"><label for="pw">비밀번호</label>
-        <input id="pw" type="password" autocomplete="current-password" required style="width:100%;margin-top:6px;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px"></div>
-      ${msg ? `<p style="color:var(--bad);margin:0 0 12px">${esc(msg)}</p>` : ''}
-      ${info ? `<p style="color:var(--good);margin:0 0 12px">${esc(info)}</p>` : ''}
+      <p class="card-head">말문<i>.</i></p>
+      ${authField('em', '이메일', 'email', 'username')}
+      ${authField('pw', '비밀번호', 'password', 'current-password')}
+      ${authMsg(msg, info)}
       <button class="btn primary wide" type="submit" id="loginBtn">로그인</button>
-      <button class="btn ghost wide" type="button" data-act="forgot" style="margin-top:8px">비밀번호를 잊었어요</button>
-    </form>
-    <p class="sub" style="margin-top:14px;font-size:14px">계정은 관리자가 Supabase에서 직접 만들어요 (README 참고).</p>`;
+      <button class="btn wide" type="button" data-act="signup">가입하기</button>
+      <button class="btn ghost wide" type="button" data-act="forgot">비밀번호를 잊었어요</button>
+    </form></section>`;
+}
+function renderSignup(msg, ok) {
+  document.querySelector('.nav').style.visibility = 'hidden';
+  $app.innerHTML = `<section class="auth">
+    <h1>가입하기</h1>
+    <form class="card" data-form="signup" autocomplete="on">
+      <p class="card-head">말문<i>.</i></p>
+      ${authField('sem', '이메일', 'email', 'username')}
+      ${authField('sp1', '비밀번호 (6자 이상)', 'password', 'new-password', 'minlength="6"')}
+      ${authField('sp2', '비밀번호 확인', 'password', 'new-password', 'minlength="6"')}
+      ${authMsg(msg, ok)}
+      <button class="btn primary wide" type="submit" id="signupBtn">가입하기</button>
+      <button class="btn ghost wide" type="button" data-act="tologin">이미 계정이 있어요 · 로그인</button>
+    </form></section>`;
 }
 function renderForgot(msg, ok) {
   document.querySelector('.nav').style.visibility = 'hidden';
-  $app.innerHTML = `
+  $app.innerHTML = `<section class="auth">
     <h1>비밀번호 찾기</h1>
-    <p class="sub">가입한 이메일을 입력하면 비밀번호를 새로 정하는 링크를 보내 드려요.</p>
+    <p class="sub">가입한 이메일로 비밀번호를 새로 정하는 링크를 보내 드려요.</p>
     <form class="card" data-form="forgot">
-      <div class="field" style="border:0;display:block"><label for="fem">이메일</label>
-        <input id="fem" type="email" autocomplete="username" required style="${inpStyle}"></div>
-      ${msg ? `<p style="color:var(--bad);margin:0 0 12px">${esc(msg)}</p>` : ''}
-      ${ok ? `<p style="color:var(--good);margin:0 0 12px">${esc(ok)}</p>` : ''}
+      <p class="card-head">말문<i>.</i></p>
+      ${authField('fem', '이메일', 'email', 'username')}
+      ${authMsg(msg, ok)}
       <button class="btn primary wide" type="submit" id="forgotBtn">재설정 링크 보내기</button>
-      <button class="btn ghost wide" type="button" data-act="tologin" style="margin-top:8px">로그인으로 돌아가기</button>
+      <button class="btn ghost wide" type="button" data-act="tologin">로그인으로 돌아가기</button>
     </form>
-    <p class="sub" style="margin-top:14px;font-size:14px">메일이 안 보이면 스팸함을 확인해 주세요. 링크는 한 번만, 짧은 시간 동안만 쓸 수 있어요.</p>`;
+    <p class="sub small">메일이 안 보이면 스팸함을 확인해 주세요.</p></section>`;
 }
 function renderReset(msg, change) {
   document.querySelector('.nav').style.visibility = change ? '' : 'hidden';
-  $app.innerHTML = `
+  $app.innerHTML = `<section class="auth">
     <h1>${change ? '비밀번호 변경' : '새 비밀번호 정하기'}</h1>
-    <p class="sub">${user ? esc(user.email) + ' 계정의 ' : ''}새 비밀번호를 입력해 주세요. 6자 이상이에요.</p>
+    ${user ? `<p class="sub">${esc(user.email)}</p>` : ''}
     <form class="card" data-form="reset" data-change="${change ? 1 : ''}">
-      <div class="field" style="border:0;display:block"><label for="np1">새 비밀번호</label>
-        <input id="np1" type="password" autocomplete="new-password" minlength="6" required style="${inpStyle}"></div>
-      <div class="field" style="border:0;display:block;padding-top:0"><label for="np2">한 번 더</label>
-        <input id="np2" type="password" autocomplete="new-password" minlength="6" required style="${inpStyle}"></div>
-      ${msg ? `<p style="color:var(--bad);margin:0 0 12px">${esc(msg)}</p>` : ''}
+      <p class="card-head">말문<i>.</i></p>
+      ${authField('np1', '새 비밀번호 (6자 이상)', 'password', 'new-password', 'minlength="6"')}
+      ${authField('np2', '한 번 더', 'password', 'new-password', 'minlength="6"')}
+      ${authMsg(msg)}
       <button class="btn primary wide" type="submit" id="resetBtn">비밀번호 저장</button>
-      ${change ? '<button class="btn ghost wide" type="button" data-go="settings" style="margin-top:8px">취소</button>' : ''}
-    </form>`;
+      ${change ? '<button class="btn ghost wide" type="button" data-go="settings">취소</button>' : ''}
+    </form></section>`;
   const f = document.getElementById('np1'); if (f) f.focus();
 }
+async function doSignup(email, p1, p2) {
+  lastEmail = email;
+  if (p1.length < 6) return renderSignup('비밀번호는 6자 이상이어야 해요.');
+  if (p1 !== p2) return renderSignup('두 비밀번호가 서로 달라요.');
+  const btn = document.getElementById('signupBtn'); if (btn) { btn.disabled = true; btn.textContent = '가입 중…'; }
+  try {
+    const { data, error } = await sb.auth.signUp({ email, password: p1, options: { emailRedirectTo: location.origin + location.pathname } });
+    if (error) throw error;
+    if (data.session) { user = data.user; await afterAuth(); toast('가입했어요. 환영해요!'); go('home'); return; }
+    if (data.user && Array.isArray(data.user.identities) && data.user.identities.length === 0)
+      return renderLogin('이미 가입된 이메일이에요. 로그인하거나 비밀번호 찾기를 이용해 주세요.');
+    renderLogin('', '인증 메일을 보냈어요. 메일의 링크를 누르면 가입이 끝나고 바로 로그인돼요.');
+  } catch (e) {
+    const m = String(e && e.message || e);
+    renderSignup(/not allowed|disabled/i.test(m) ? '지금은 가입이 닫혀 있어요. Supabase에서 회원가입을 켜야 해요.'
+      : /already registered|already exists/i.test(m) ? '이미 가입된 이메일이에요. 로그인해 주세요.'
+      : /rate|seconds|too many/i.test(m) ? '요청이 너무 잦아요. 잠시 후 다시 시도해 주세요.'
+      : /weak|at least|password/i.test(m) ? '비밀번호가 너무 짧거나 쉬워요.'
+      : /invalid.*email|email.*invalid/i.test(m) ? '이메일 형식을 확인해 주세요.'
+      : /fetch|network/i.test(m) ? '서버에 연결할 수 없어요. 인터넷 연결이나 Supabase 상태를 확인하세요.' : m);
+  }
+}
 async function doForgot(email) {
+  lastEmail = email;
   const btn = document.getElementById('forgotBtn'); if (btn) { btn.disabled = true; btn.textContent = '보내는 중…'; }
   try {
     const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
@@ -637,6 +675,7 @@ async function afterAuth() {
   try { await pull(); } catch (e) { sync = 'error'; }
 }
 async function doLogin(email, password) {
+  lastEmail = email;
   const btn = document.getElementById('loginBtn'); if (btn) { btn.disabled = true; btn.textContent = '로그인 중…'; }
   try {
     const { data, error } = await sb.auth.signInWithPassword({ email, password });
@@ -724,6 +763,7 @@ document.addEventListener('click', e => {
   else if (act === 'syncnow') { (async () => { try { await pull(); toast('동기화했어요'); } catch (e) { sync = 'error'; syncBadge(); } })(); }
   else if (act === 'logout') doLogout();
   else if (act === 'forgot') renderForgot();
+  else if (act === 'signup') renderSignup();
   else if (act === 'tologin') renderLogin();
   else if (act === 'chpw') renderReset('', true);
   else if (act === 'wedit') { editId = b.dataset.id; pendingDel = null; renderWords(); window.scrollTo(0, 0); }
@@ -764,6 +804,7 @@ document.addEventListener('submit', e => {
     const first = document.querySelector('[name=en]'); if (first) first.focus();
     return;
   }
+  if (e.target.dataset.form === 'signup') { e.preventDefault(); doSignup(document.getElementById('sem').value.trim(), document.getElementById('sp1').value, document.getElementById('sp2').value); return; }
   if (e.target.dataset.form === 'forgot') { e.preventDefault(); doForgot(document.getElementById('fem').value.trim()); return; }
   if (e.target.dataset.form === 'reset') { e.preventDefault(); doReset(document.getElementById('np1').value, document.getElementById('np2').value, !!e.target.dataset.change); return; }
   if (e.target.dataset.form === 'login') {
@@ -807,7 +848,7 @@ async function init() {
       try {
         const { data } = await sb.auth.getSession();
         user = data.session ? data.session.user : null;
-        if (recovering || LINK_ERR) cleanHash();
+        if (recovering || LINK_ERR || HASH_P.get('access_token')) cleanHash();
         if (recovering && user) { renderReset(); return; }          // 재설정 메일 링크로 들어옴
         if (LINK_ERR && !user) { renderLogin('메일 링크가 만료됐거나 이미 사용됐어요. 비밀번호 찾기를 다시 해 주세요.'); document.querySelector('.nav').style.visibility = 'hidden'; return; }
         if (user) { try { await pull(); } catch (e) { sync = 'error'; toast('클라우드 동기화 실패 — 이 기기에 임시 저장 중이에요'); } }
