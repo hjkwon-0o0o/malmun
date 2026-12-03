@@ -4291,5 +4291,120 @@
       "even though",
       "despite of"
     ]
+  },
+  {
+    "id": "d301",
+    "en": "besides",
+    "alt": [],
+    "ko": "~ 말고도, ~ 외에 (+ 명사)",
+    "ex": "[Besides] English, she speaks Japanese and French.",
+    "exKo": "그녀는 영어 말고도 일본어랑 프랑스어를 해.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "besides",
+    "nuance": "+ 명사: \"~ 말고도 (더 있음)\"",
+    "trap": [
+      "beside",
+      "except",
+      "moreover"
+    ]
+  },
+  {
+    "id": "d302",
+    "en": "besides",
+    "alt": [
+      "moreover"
+    ],
+    "ko": "게다가 (문장 앞)",
+    "ex": "I'm too tired to go out. [Besides], it's raining.",
+    "exKo": "나가기엔 너무 피곤해. 게다가 비도 오고.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "besides",
+    "nuance": "문장 앞 \"Besides,\" = 게다가 (구어)",
+    "trap": [
+      "beside",
+      "in addition to",
+      "except"
+    ]
+  },
+  {
+    "id": "d303",
+    "en": "on top of",
+    "alt": [],
+    "ko": "~에다가, ~뿐 아니라 (구어)",
+    "ex": "[On top of] the rent, I have to pay for utilities.",
+    "exKo": "월세에다가 공과금까지 내야 해.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "besides",
+    "nuance": "구어 \"~에다가 (부담 추가)\"",
+    "trap": [
+      "beside",
+      "except for",
+      "moreover"
+    ]
+  },
+  {
+    "id": "d304",
+    "en": "except",
+    "alt": [
+      "except for",
+      "but"
+    ],
+    "ko": "~ 빼고, ~을 제외하고",
+    "ex": "Everyone came to the party [except] Tom.",
+    "exKo": "톰 빼고 다 파티에 왔어.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "besides",
+    "nuance": "반대: \"~ 빼고\" (더하는 게 아님)",
+    "opp": true,
+    "trap": [
+      "besides",
+      "in addition to",
+      "beside"
+    ]
+  },
+  {
+    "id": "d305",
+    "en": "apart from",
+    "alt": [
+      "aside from",
+      "except for"
+    ],
+    "ko": "~ 빼고 / ~ 말고도 (문맥으로)",
+    "ex": "[Apart from] the ending, I loved the movie.",
+    "exKo": "결말 빼고는 영화 정말 좋았어.",
+    "tag": "conversation",
+    "lv": 2,
+    "group": "besides",
+    "nuance": "⚠️ 두 뜻: \"~ 빼고\"(이 예문) / \"~ 말고도\"",
+    "opp": true,
+    "trap": [
+      "beside",
+      "in addition to",
+      "on top of"
+    ]
+  },
+  {
+    "id": "d306",
+    "en": "beside",
+    "alt": [
+      "next to"
+    ],
+    "ko": "~ 옆에 (위치)",
+    "ex": "Come and sit [beside] me.",
+    "exKo": "와서 내 옆에 앉아.",
+    "tag": "conversation",
+    "lv": 1,
+    "group": "besides",
+    "nuance": "⚠️ s 없으면 \"옆에\" (위치)",
+    "confuse": true,
+    "trap": [
+      "besides",
+      "in addition to",
+      "except"
+    ]
   }
 ]

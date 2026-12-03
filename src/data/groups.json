@@ -107,5 +107,9 @@
   "dunno": {
     "title": "몰라 리액션",
     "tip": "Beats me(전혀 모르겠어) · Search me(나한테 물어도 몰라) · For all I know(잘은 모르지만 어쩌면 ~)."
+  },
+  "besides": {
+    "title": "더하기 ↔ 빼기 (beside vs besides)",
+    "tip": "더하기: besides + 명사(~ 말고도) · Besides,(게다가) · in addition to(격식) · on top of(구어) · Moreover,(격식 게다가). 빼기: except (for)(~ 빼고) · apart from / aside from(두 뜻 모두, 문맥으로). ⚠️ beside = ~ 옆에 (위치)."
   }
 }

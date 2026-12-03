@@ -2007,5 +2007,43 @@
       "turn out",
       "turn down"
     ]
+  },
+  {
+    "id": "b157",
+    "en": "in addition to",
+    "alt": [],
+    "ko": "~에 더해, ~뿐 아니라 (+ 명사/-ing, 격식)",
+    "ex": "[In addition to] a salary, you'll get a yearly bonus.",
+    "exKo": "급여에 더해 연간 보너스도 받으실 거예요.",
+    "tag": "business",
+    "lv": 2,
+    "group": "besides",
+    "nuance": "격식 \"~에 더해\" + 명사/-ing",
+    "trap": [
+      "beside",
+      "except for",
+      "moreover"
+    ]
+  },
+  {
+    "id": "b158",
+    "en": "moreover",
+    "alt": [
+      "furthermore",
+      "what's more",
+      "in addition"
+    ],
+    "ko": "게다가, 더욱이 (격식, 문장 앞)",
+    "ex": "The plan is too expensive. [Moreover], it's risky.",
+    "exKo": "그 계획은 너무 비싸요. 게다가 위험하기도 해요.",
+    "tag": "business",
+    "lv": 3,
+    "group": "besides",
+    "nuance": "격식 \"게다가\" (Besides, 의 격식체)",
+    "trap": [
+      "beside",
+      "in addition to",
+      "except"
+    ]
   }
 ]
