@@ -35,8 +35,8 @@
    - **Public** 선택 (Private도 되지만 Public이 설정이 간단해요)
    - **Create repository** 클릭
 3. 새 저장소 화면에서 **uploading an existing file** 링크를 눌러요.
-4. zip을 푼 `malmun` 폴더 **안의 내용물 전체**(index.html, app.js, data 폴더 등)를 드래그해서 올려요.
-   - ⚠️ `malmun` 폴더 자체가 아니라 그 **안의 파일과 폴더**를 올려야 해요. 저장소 첫 화면에 `index.html`이 바로 보이면 성공이에요.
+4. zip을 푼 `malmun` 폴더 **안의 내용물 전체**(`src` 폴더, `docs` 폴더 등)를 드래그해서 올려요. 사이트 파일(index.html, app.js, data 폴더 등)은 `src` 폴더 안에 있어요.
+   - ⚠️ `malmun` 폴더 자체가 아니라 그 **안의 파일과 폴더**를 올려야 해요. 저장소 첫 화면에 `src` 폴더가 보이고, 그 안에 `index.html`이 있으면 성공이에요.
 5. 아래 **Commit changes**를 눌러요.
 
 ## 2단계: Supabase 만들기 (10분)
@@ -51,7 +51,7 @@
 
 ### 2-2. 테이블 만들기
 1. 왼쪽 메뉴 **SQL Editor**를 눌러요.
-2. 이 폴더의 `supabase.sql` 내용을 **전부 복사해서 붙여 넣고 Run**을 눌러요.
+2. 이 폴더의 `src/supabase.sql` 내용을 **전부 복사해서 붙여 넣고 Run**을 눌러요.
 3. `Success. No rows returned`가 나오면 성공이에요.
 
 ### 2-3. 회원가입 설정
@@ -76,7 +76,7 @@
 2. **Project URL**(`https://xxxx.supabase.co`)도 복사해요. Project Settings → **Data API**나 프로젝트 첫 화면의 **Connect** 버튼에서 볼 수 있어요.
 
 ### 2-6. config.js에 붙여 넣기
-1. GitHub 저장소에서 `config.js`를 열고 오른쪽 위 **연필(✏️) 아이콘**을 눌러요.
+1. GitHub 저장소에서 `src/config.js`를 열고 오른쪽 위 **연필(✏️) 아이콘**을 눌러요.
 2. 이렇게 채워요.
    ```js
    window.MALMUN_CONFIG = {
@@ -100,7 +100,7 @@
    | Branch | `main` |
    | Root Directory | 비워 두기 |
    | Build Command | 비워 두기 (입력을 요구하면 `echo ok`) |
-   | Publish Directory | `.` (점 하나) |
+   | Publish Directory | `src` |
 5. **Deploy Static Site**를 누르고 1~2분 기다리면 `https://malmun-xxxx.onrender.com` 주소가 생겨요.
 
 ## 4단계: 사용하기
@@ -115,7 +115,7 @@
 ## 운영하면서 알아둘 것
 
 **단어 추가하기**
-GitHub에서 `data/daily.json` 같은 파일을 열고 ✏️로 수정한 뒤 Commit하면, Render가 1~2분 안에 자동으로 반영해요. 형식은 아래 '단어 데이터 형식'을 보세요.
+GitHub에서 `src/data/daily.json` 같은 파일을 열고 ✏️로 수정한 뒤 Commit하면, Render가 1~2분 안에 자동으로 반영해요. 형식은 아래 '단어 데이터 형식'을 보세요.
 
 **Supabase가 일시 정지되면**
 무료 프로젝트는 **1주일 동안 아무도 쓰지 않으면 일시 정지**돼요. 데이터는 지워지지 않아요.
@@ -186,7 +186,7 @@ GitHub에서 `data/daily.json` 같은 파일을 열고 ✏️로 수정한 뒤 C
 | `confuse` | 뜻은 다른데 **생김새만 비슷한** 말이면 `true`. 예: '혹시' 묶음의 by chance(우연히) |
 | `trap` | '골라 쓰기'에서 보여 줄 **오답 보기** 2~3개. 그 예문에 넣으면 **틀리는** 표현만 넣어요 |
 
-묶음의 제목과 요약 팁은 `data/groups.json`에 적어요.
+묶음의 제목과 요약 팁은 `src/data/groups.json`에 적어요.
 ```json
 "almost": { "title": "‘거의’ 표현", "tip": "정도: more or less < nearly < practically < as good as" }
 ```
@@ -215,16 +215,16 @@ GitHub에서 `data/daily.json` 같은 파일을 열고 ✏️로 수정한 뒤 C
 ## 파일 구조
 
 ```
-index.html / style.css / app.js   사이트 본체
-config.js                         Supabase 연결 정보 (비우면 로그인 없는 로컬 모드)
-supabase.sql                      DB 테이블 + 보안 규칙
-data/*.json                       기본 단어 데이터 (카테고리별)
-data/groups.json                  비슷한 말 묶음 제목·팁
+src/index.html / style.css / app.js   사이트 본체
+src/config.js                         Supabase 연결 정보 (비우면 로그인 없는 로컬 모드)
+src/supabase.sql                      DB 테이블 + 보안 규칙
+src/data/*.json                       기본 단어 데이터 (카테고리별)
+src/data/groups.json                  비슷한 말 묶음 제목·팁
                                   내가 추가한 표현은 학습 기록과 함께 저장 (계정 / 브라우저)
-vendor/supabase.js                Supabase 라이브러리 (v2.119.0, MIT)
-manifest.webmanifest, sw.js, icon.svg   홈 화면 설치 / 오프라인
+src/vendor/supabase.js                Supabase 라이브러리 (v2.119.0, MIT)
+src/manifest.webmanifest, sw.js, icon.svg   홈 화면 설치 / 오프라인
 ```
 
 ## 내 PC에서 미리 보기 (선택)
 
-폴더에서 `python3 -m http.server`를 실행하고 http://localhost:8000 으로 열어요. index.html을 더블클릭하면 데이터를 못 읽어요.
+`src` 폴더에서 `python3 -m http.server`를 실행하고 http://localhost:8000 으로 열어요. index.html을 더블클릭하면 데이터를 못 읽어요.
